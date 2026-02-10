@@ -11,7 +11,13 @@ public class ClientScript : MonoBehaviour
     {
         WrongIngredient = 1,
         Poison = 2,
-        Allergy = 3
+        AcuteAllergy = 3
+    }
+    public enum ResonsOfHalfedCure
+    {
+        SoftAllergy = 1,
+        NotAllSympthomes = 2,
+        WrongIngredient = 3
     }
     
 }

@@ -11,5 +11,9 @@ public class Client : ScriptableObject
 
     public Symptom[] clientSymptom;
 
+    public void CureCheck()
+    {
+
+    }
 
 }
