@@ -24,6 +24,19 @@ public class ClientScript : MonoBehaviour
 
     public void CureCheck(Potion potion)
     {
+       
+    }
 
+
+    bool IngredientCheck(Symptom symptomToCheck, Potion potion)
+    {
+        foreach(var ingridient in symptomToCheck.remedyIngredients)
+        {
+            if(ingridient == potion.firstIngredient.ingredientName || ingridient == potion.secondIngredient.ingredientName)
+            {
+                return true;
+            }
+        }
+        return false;
     }
 }
