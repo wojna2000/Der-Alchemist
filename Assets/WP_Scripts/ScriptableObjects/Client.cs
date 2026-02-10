@@ -4,6 +4,7 @@ using UnityEngine;
 public class Client : ScriptableObject
 {
     public string clientName;
+    public RacesEnum clientRace;
     [SerializeField] string designeNotes;
 
     public Sprite basicClientSprite;
@@ -11,9 +12,6 @@ public class Client : ScriptableObject
 
     public Symptom[] clientSymptom;
 
-    public void CureCheck()
-    {
-
-    }
+ 
 
 }

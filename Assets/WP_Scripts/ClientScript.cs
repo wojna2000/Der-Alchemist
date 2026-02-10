@@ -3,6 +3,8 @@ using UnityEngine;
 
 public class ClientScript : MonoBehaviour
 {
+    Client clientDataSO;
+
     public static Action ClientCured;
     public static Action ClientFailed;
     public static Action ClientHalfCured;
@@ -19,5 +21,9 @@ public class ClientScript : MonoBehaviour
         NotAllSympthomes = 2,
         WrongIngredient = 3
     }
-    
+
+    public void CureCheck(Potion potion)
+    {
+
+    }
 }
