@@ -11,6 +11,7 @@ public class Client : ScriptableObject
     public Sprite sadClientSprite;
 
     public Symptom[] clientSymptom;
+    public Ingredient[] allergyForIngredients;
 
  
 
