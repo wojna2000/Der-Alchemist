@@ -9,4 +9,5 @@ public class Symptom : ScriptableObject
     [SerializeField] string designNotes;
 
     public IngredientsNamesEnum[] remedyIngredients;
+    public bool fatalSymptom;
 }

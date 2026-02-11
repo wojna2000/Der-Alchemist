@@ -24,7 +24,22 @@ public class ClientScript : MonoBehaviour
 
     public void CureCheck(Potion potion)
     {
-       
+        bool allergicForLiquidBase = false;
+        bool allergicForIngredient = false;
+
+        bool fatalMistake = false;
+        bool allSymptomesCured = true;
+        foreach(var symptom in clientDataSO.clientSymptoms)
+        {
+            if(!IngredientCheck(symptom, potion))
+            {
+                allSymptomesCured = false;
+                if (symptom.fatalSymptom = true)
+                {
+                    fatalMistake = true;
+                }
+            }
+        }
     }
 
 
