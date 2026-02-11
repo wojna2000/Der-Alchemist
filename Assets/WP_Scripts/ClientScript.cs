@@ -29,6 +29,8 @@ public class ClientScript : MonoBehaviour
 
         bool fatalMistake = false;
         bool allSymptomesCured = true;
+
+        //Checking for all symptomes, are they cured by potion ingredients
         foreach(var symptom in clientDataSO.clientSymptoms)
         {
             if(!IngredientCheck(symptom, potion))
