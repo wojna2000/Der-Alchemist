@@ -9,20 +9,15 @@ public class ClientScript : MonoBehaviour
     public static Action ClientFailed;
     public static Action ClientHalfCured;
 
-    public enum ResonsOfHalfedCure
-    {
-        SoftAllergy = 1,
-        NotAllSympthomes = 2,
-        WrongIngredient = 3
-    }
-
+    //Function which checks potion after giveing it to the client!
     public void CureCheck(Potion potion)
     {
-        bool allergicForLiquidBase = false;
-        bool allergicForIngredient = false;
+        bool alergicReaction = false;
 
         bool fatalMistake = false;
         bool allSymptomesCured = true;
+
+        int clientSymptomsCuredNum = clientDataSO.clientSumptoms.Count; 
 
         //Checking for all symptomes, are they cured by potion ingredients
         foreach(var symptom in clientDataSO.clientSymptoms)
@@ -30,6 +25,7 @@ public class ClientScript : MonoBehaviour
             if(!IngredientCheck(symptom, potion))
             {
                 allSymptomesCured = false;
+                clientSymptomsCuredNum--;
                 if (symptom.fatalSymptom = true)
                 {
                     fatalMistake = true;
@@ -38,7 +34,7 @@ public class ClientScript : MonoBehaviour
         }
     }
 
-
+    //Function checks are ingredien
     bool IngredientCheck(Symptom symptomToCheck, Potion potion)
     {
         foreach(var ingridient in symptomToCheck.remedyIngredients)
@@ -48,6 +44,11 @@ public class ClientScript : MonoBehaviour
                 return true;
             }
         }
+        return false;
+    }
+    //To do!!!
+    bool AlergiesCheck()
+    {
         return false;
     }
 }
