@@ -9,12 +9,6 @@ public class ClientScript : MonoBehaviour
     public static Action ClientFailed;
     public static Action ClientHalfCured;
 
-    public enum ReasonsOfCureFails
-    {
-        WrongIngredient = 1,
-        Poison = 2,
-        AcuteAllergy = 3
-    }
     public enum ResonsOfHalfedCure
     {
         SoftAllergy = 1,
