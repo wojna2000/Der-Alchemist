@@ -25,6 +25,7 @@ public class ClientScript : MonoBehaviour
             if(!IngredientCheck(symptom, potion))
             {
                 allSymptomesCured = false;
+                //This number is needed to know how many symptoms are cured.
                 clientSymptomsCuredNum--;
                 if (symptom.fatalSymptom = true)
                 {
