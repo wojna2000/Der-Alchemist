@@ -17,7 +17,7 @@ public class ClientScript : MonoBehaviour
         bool fatalMistake = false;
         bool allSymptomesCured = true;
 
-        int clientSymptomsCuredNum = clientDataSO.clientSumptoms.Count; 
+        int clientSymptomsCuredNum = clientDataSO.clientSymptoms.Length; 
 
         //Checking for all symptomes, are they cured by potion ingredients
         foreach(var symptom in clientDataSO.clientSymptoms)
