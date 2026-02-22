@@ -10,12 +10,22 @@ public class PotionHandler : MonoBehaviour
 
     public void CreatPotion()
     {
+        if (currentPotion != null)
+        {
+            Debug.Log("There is another active potion!!!");
+                return;
+        }
         currentPotion = new Potion();
+        Debug.Log("new potion created");
     }
 
     public void AddIngredient(Ingredient newIngredient)
     {
-        if (currentPotion == null || (currentPotion.firstIngredient != null && currentPotion.secondIngredient != null )) return;
+        if (currentPotion == null || (currentPotion.firstIngredient != null && currentPotion.secondIngredient != null))
+        {
+            Debug.Log("No potion or potion full");
+            return;
+        }
 
         if (currentPotion.firstIngredient == null )
         {
@@ -25,15 +35,18 @@ public class PotionHandler : MonoBehaviour
         {
             currentPotion.secondIngredient = newIngredient;
         }
+        Debug.Log("Ingredient added");
     }
     public void PotionUsed()
     {
         currentPotion = null;
+        Debug.Log("Potion Used");
     }
 
     public void GivePotion()
     {
         PotionGive.Invoke(currentPotion);
+        Debug.Log("Potion Given");
         PotionUsed();
     }
 }

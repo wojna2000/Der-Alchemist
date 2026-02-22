@@ -15,6 +15,7 @@ public class ClientScript : MonoBehaviour
     //Function which checks potion after giveing it to the client!
     public void CureCheck(Potion potion)
     {
+        Debug.Log("CureCheck began");
         if (clientDataSO == null)
         {
             Debug.LogError("ClientScript: clientDataSO is null. Call GiveClientData() before CureCheck().");
