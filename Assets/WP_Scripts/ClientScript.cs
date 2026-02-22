@@ -3,7 +3,7 @@ using UnityEngine.Events;
 
 public class ClientScript : MonoBehaviour
 {
-    Client clientDataSO;
+    [SerializeField] Client clientDataSO;
 
     public UnityEvent ClientCured;
     public UnityEvent ClientFailed;
@@ -95,5 +95,11 @@ public class ClientScript : MonoBehaviour
     public void GiveClientData(Client client)
     {
         clientDataSO = client;  
+    }
+
+
+    public void DebugingPotions(string textToDebug)
+    {
+        Debug.Log(textToDebug);
     }
 }

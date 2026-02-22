@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54503e3e1bd202f45951c2a7f8f6d2e2, type: 3}
+  m_Name: Client_Test
+  m_EditorClassIdentifier: Assembly-CSharp::Client
+  clientName: Shregiusz
+  clientRace: 1
+  designeNotes: 
+  basicClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  sadClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  clientSymptoms:
+  - {fileID: 11400000, guid: 36cb4cfdb51dd934593b0fba39fadb18, type: 2}
+  - {fileID: 11400000, guid: 96590cfb81197d148aa6b6af407dd7b6, type: 2}
+  allergyForIngredients: []

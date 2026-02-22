@@ -1,9 +1,12 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class PotionHandler : MonoBehaviour
 {
-    Potion currentPotion = null;
     
+    public Potion currentPotion = null;
+
+    public UnityEvent<Potion> PotionGive;
 
     public void CreatPotion()
     {
@@ -26,5 +29,11 @@ public class PotionHandler : MonoBehaviour
     public void PotionUsed()
     {
         currentPotion = null;
+    }
+
+    public void GivePotion()
+    {
+        PotionGive.Invoke(currentPotion);
+        PotionUsed();
     }
 }
