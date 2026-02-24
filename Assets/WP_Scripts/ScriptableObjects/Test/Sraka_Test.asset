@@ -16,4 +16,4 @@ MonoBehaviour:
   symptomDescription: {fileID: 0}
   designNotes: 
   remedyIngredients: 02000000
-  fatalSymptom: 0
+  fatalSymptom: 1
