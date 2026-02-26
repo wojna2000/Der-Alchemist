@@ -1,4 +1,8 @@
 
+
+
+
+=== NPC_Test ===
 Hi, my stomach hurts, and I am dizzy!
 -> menu
 =menu
