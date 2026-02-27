@@ -1,7 +1,35 @@
 using UnityEngine;
 using TMPro;
+using Ink.Runtime;
 
 public class DialogueUiManager : MonoBehaviour
 {
     [SerializeField] TextMeshProUGUI dialogueTXTWindow;
+
+    [Header("Ink StetUp")]
+    [SerializeField] private TextAsset inkJson;
+
+    private Story story;
+
+    private bool proceedingDialogue = false;
+
+    private void Awake()
+    {
+        story = new Story(inkJson.text);
+    }
+    private void OnEnable()
+    {
+        NarrativeManager.Instance.dialogueEventManager.OnEnterDialogue += EnterDialogue;
+    }
+
+    private void OnDisable()
+    {
+        NarrativeManager.Instance.dialogueEventManager.OnEnterDialogue -= EnterDialogue;
+    }
+    private void EnterDialogue(string knotName)
+    {
+        if (proceedingDialogue) return;
+        proceedingDialogue = true;
+        Debug.Log("Started proceeding dialogue - knotName: " +  knotName);
+    }
 }

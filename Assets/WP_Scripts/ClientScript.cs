@@ -98,9 +98,14 @@ public class ClientScript : MonoBehaviour
         clientDataSO = client;  
     }
 
-
+    // Test functions (Only for first prototype)
     public void DebugingPotions(string textToDebug)
     {
         Debug.Log(textToDebug);
+    }
+
+    public void StartClientDialogue()
+    {
+        NarrativeManager.Instance.dialogueEventManager.EnterDialogue(clientDataSO.DialogueKnotName);
     }
 }

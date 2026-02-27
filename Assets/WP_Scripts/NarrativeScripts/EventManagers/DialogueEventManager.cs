@@ -5,7 +5,7 @@ public class DialogueEventManager
 {
     public event Action<string> OnEnterDialogue;
 
-    public void EneterDialogue(string knotName)
+    public void EnterDialogue(string knotName)
     {
         OnEnterDialogue?.Invoke(knotName);
     }
