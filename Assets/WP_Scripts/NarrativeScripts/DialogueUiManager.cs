@@ -40,5 +40,21 @@ public class DialogueUiManager : MonoBehaviour
         {
             Debug.LogError("Knot Name is empty!!!");
         }
+
+        ContinueOrEndStory();
+    }
+
+    public void ContinueOrEndStory()
+    {
+        if (story.canContinue)
+        {
+            dialogueTXTWindow.text = story.Continue();
+        }
+        else
+        {
+            story.ResetState();
+            proceedingDialogue = false;
+            dialogueTXTWindow.text = "";
+        }
     }
 }

@@ -4,6 +4,7 @@
 
 === NPC_Test ===
 Hi, my stomach hurts, and I am dizzy!
+I need help! Can you help me?
 -> menu
 =menu
 * How long have you felt bad?
