@@ -31,5 +31,14 @@ public class DialogueUiManager : MonoBehaviour
         if (proceedingDialogue) return;
         proceedingDialogue = true;
         Debug.Log("Started proceeding dialogue - knotName: " +  knotName);
+
+        if(!knotName.Equals(""))
+        {
+            story.ChoosePathString(knotName);
+        }
+        else
+        {
+            Debug.LogError("Knot Name is empty!!!");
+        }
     }
 }
