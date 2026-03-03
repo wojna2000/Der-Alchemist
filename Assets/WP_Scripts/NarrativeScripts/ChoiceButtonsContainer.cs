@@ -1,0 +1,61 @@
+using UnityEngine;
+using TMPro;
+using UnityEngine.UI;
+using Ink.Runtime;
+
+public class ChoiceButtonsContainer : MonoBehaviour
+{
+    [SerializeField] Button[] choiceButtons;
+
+    private TMP_Text[] buttonsTXTs;
+    private void Start()
+    {
+        //makeing all buttons inactive on start
+        HideButtons();
+
+        buttonsTXTs = new TMP_Text[choiceButtons.Length];
+
+        for (int i = 0; i < choiceButtons.Length; i++)
+        {
+            buttonsTXTs[i] = choiceButtons[i].GetComponentInChildren<TMP_Text>();
+        }
+    }
+
+    private void OnEnable()
+    {
+        NarrativeManager.Instance.dialogueEventManager.OnChoiceDialogue += ChoiceSetUp;
+    }
+
+    private void OnDisable()
+    {
+        NarrativeManager.Instance.dialogueEventManager.OnChoiceDialogue -= ChoiceSetUp;
+    }
+
+    public void ChoiceSetUp(Choice[] currentChoices)
+    {
+        if ( currentChoices.Length > choiceButtons.Length )
+        {
+            Debug.LogWarning("Not enough ChoiceButtons!!!");
+            return;
+        }
+
+        for (int i = 0;i < currentChoices.Length;i++)
+        {
+            choiceButtons[i].gameObject.SetActive(true);
+            buttonsTXTs[i].text = currentChoices[i].text;
+        }
+    }
+
+    public void MakeChoice(int choiceIndex)
+    {
+        NarrativeManager.Instance.dialogueEventManager.MakeChoice(choiceIndex);
+    }
+
+    public void HideButtons()
+    {
+        foreach (var button in choiceButtons)
+        {
+            button.gameObject.SetActive(false);
+        }
+    }
+}

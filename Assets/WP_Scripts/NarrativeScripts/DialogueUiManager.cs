@@ -20,11 +20,15 @@ public class DialogueUiManager : MonoBehaviour
     private void OnEnable()
     {
         NarrativeManager.Instance.dialogueEventManager.OnEnterDialogue += EnterDialogue;
+
+        NarrativeManager.Instance.dialogueEventManager.OnChoiceMade += ChoiceInDialogue;
     }
 
     private void OnDisable()
     {
         NarrativeManager.Instance.dialogueEventManager.OnEnterDialogue -= EnterDialogue;
+
+        NarrativeManager.Instance.dialogueEventManager.OnChoiceMade -= ChoiceInDialogue;
     }
     private void EnterDialogue(string knotName)
     {
@@ -50,11 +54,27 @@ public class DialogueUiManager : MonoBehaviour
         {
             dialogueTXTWindow.text = story.Continue();
         }
+        else if(story.currentChoices.Count > 0)
+        {
+            Choice[] choices = new Choice[story.currentChoices.Count];
+            for(int i  = 0; i < choices.Length; i++)
+            {
+                choices[i] = story.currentChoices[i];
+            }
+
+            NarrativeManager.Instance.dialogueEventManager.ChoiceDialogue(choices);
+        }
         else
         {
             story.ResetState();
             proceedingDialogue = false;
             dialogueTXTWindow.text = "";
         }
+    }
+
+    private void ChoiceInDialogue(int choiceIndex)
+    {
+        story.ChooseChoiceIndex(choiceIndex);
+        ContinueOrEndStory();
     }
 }
