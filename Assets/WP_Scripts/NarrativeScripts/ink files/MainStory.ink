@@ -11,5 +11,15 @@ I need help! Can you help me?
     I don't know, maybe two months... ->menu
 * Anything else?
     No, I don't think so. -> menu
+*Tell me something about you?
+    What do you want to know ->menu2
 * Ok I know everything what I need!!
     -> END
+
+=menu2
+*How old are you? 
+    33 years old.->menu2
+*What about your sex life? 
+    Wtf?!->menu2
+*That's all.
+    ->menu
