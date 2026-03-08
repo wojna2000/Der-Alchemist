@@ -66,9 +66,7 @@ public class DialogueUiManager : MonoBehaviour
         }
         else
         {
-            story.ResetState();
-            proceedingDialogue = false;
-            dialogueTXTWindow.text = "";
+            EndDialogue(); 
         }
     }
 
@@ -76,5 +74,12 @@ public class DialogueUiManager : MonoBehaviour
     {
         story.ChooseChoiceIndex(choiceIndex);
         ContinueOrEndStory();
+    }
+
+    public void EndDialogue()
+    {
+        story.ResetState();
+        proceedingDialogue = false;
+        dialogueTXTWindow.text = "";
     }
 }
