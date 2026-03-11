@@ -73,6 +73,7 @@ public class ClientScript : MonoBehaviour
         {
             ClientFailed.Invoke();
         }
+        ClientManager.Instance.clientsEvents.NewClient();
     }
 
     //Function checks are ingredient cureing symptoms
