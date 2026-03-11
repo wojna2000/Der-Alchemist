@@ -1,6 +1,7 @@
 using UnityEngine;
 using TMPro;
 using Ink.Runtime;
+using System.Collections;
 
 public class DialogueUiManager : MonoBehaviour
 {
@@ -12,6 +13,7 @@ public class DialogueUiManager : MonoBehaviour
     private Story story;
 
     private bool proceedingDialogue = false;
+    private bool proceedingClient = false;
 
     private void Awake()
     {
@@ -22,6 +24,10 @@ public class DialogueUiManager : MonoBehaviour
         NarrativeManager.Instance.dialogueEventManager.OnEnterDialogue += EnterDialogue;
 
         NarrativeManager.Instance.dialogueEventManager.OnChoiceMade += ChoiceInDialogue;
+
+        ClientManager.Instance.clientsEvents.OnClientFinished += ClientEnded;
+
+        ClientManager.Instance.clientsEvents.OnNewClient += NewClientArrived;
     }
 
     private void OnDisable()
@@ -29,6 +35,10 @@ public class DialogueUiManager : MonoBehaviour
         NarrativeManager.Instance.dialogueEventManager.OnEnterDialogue -= EnterDialogue;
 
         NarrativeManager.Instance.dialogueEventManager.OnChoiceMade -= ChoiceInDialogue;
+
+        ClientManager.Instance.clientsEvents.OnClientFinished -= ClientEnded;
+
+        ClientManager.Instance.clientsEvents.OnNewClient -= NewClientArrived;
     }
     private void EnterDialogue(string knotName)
     {
@@ -66,7 +76,7 @@ public class DialogueUiManager : MonoBehaviour
         }
         else
         {
-            EndDialogue(); 
+            StartCoroutine(WaitForPotionGive());
         }
     }
 
@@ -75,11 +85,25 @@ public class DialogueUiManager : MonoBehaviour
         story.ChooseChoiceIndex(choiceIndex);
         ContinueOrEndStory();
     }
-
+    private IEnumerator WaitForPotionGive()
+    {
+        while(proceedingClient) yield return null;
+        EndDialogue();
+    }
     public void EndDialogue()
     {
         story.ResetState();
         proceedingDialogue = false;
         dialogueTXTWindow.text = "";
+    }
+
+    public void ClientEnded()
+    {
+        proceedingClient = false;
+    }
+
+    public void NewClientArrived()
+    {
+        proceedingClient = true;
     }
 }

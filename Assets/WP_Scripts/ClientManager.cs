@@ -4,6 +4,7 @@ public class ClientManager : MonoBehaviour
 {
 
     public static ClientManager Instance;
+    public ClientsEvents clientsEvents = new ClientsEvents();
 
     [SerializeField] DayClientsList[] dayClientsLists;
     
