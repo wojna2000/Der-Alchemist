@@ -1498,7 +1498,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0442808c87c675f4c82544a0a5ce48d3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClientManager
-  dayClientsLists: []
+  dayClientsLists:
+  - dailyClients:
+    - {fileID: 11400000, guid: ec562aa31cc1dff4f8a7670e4e026fc1, type: 2}
+    - {fileID: 11400000, guid: ec562aa31cc1dff4f8a7670e4e026fc1, type: 2}
+  - dailyClients:
+    - {fileID: 11400000, guid: ec562aa31cc1dff4f8a7670e4e026fc1, type: 2}
+    - {fileID: 11400000, guid: ec562aa31cc1dff4f8a7670e4e026fc1, type: 2}
 --- !u!224 &1165959957 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7511252497158495851, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
