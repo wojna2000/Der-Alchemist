@@ -21,4 +21,29 @@ public class ClientManager : MonoBehaviour
 
     }
 
+    private void OnEnable()
+    {
+        
+    }
+
+    private void OnDisable()
+    {
+        
+    }
+    void NextClient()
+    {
+        clientNumIndex++;
+        if (clientNumIndex >= dayClientsLists[dayIndex].dailyClients.Length) NextDay();
+    }
+    void NextDay()
+    {
+        dayIndex++;
+        clientNumIndex = 0;
+        if(dayIndex >= dayClientsLists.Length)
+        {
+            Debug.Log("That was last client, game restarted!!!");
+            dayIndex = 0;
+        }
+    }
+
 }
