@@ -14,12 +14,12 @@ public class ClientScript : MonoBehaviour
 
     private void OnEnable()
     {
-        
+        ClientManager.Instance.clientsEvents.OnNextClientData += GiveClientData;
     }
 
     private void OnDisable()
     {
-        
+        ClientManager.Instance.clientsEvents.OnNextClientData -= GiveClientData;
     }
 
 
@@ -108,7 +108,8 @@ public class ClientScript : MonoBehaviour
 
     public void GiveClientData(Client client)
     {
-        clientDataSO = client;  
+        clientDataSO = client;
+        Debug.Log("New Client Data has been given.");
     }
 
     // Test functions (Only for first prototype)
