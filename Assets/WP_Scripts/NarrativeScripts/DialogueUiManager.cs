@@ -27,7 +27,7 @@ public class DialogueUiManager : MonoBehaviour
 
         ClientManager.Instance.clientsEvents.OnClientFinished += ClientEnded;
 
-        ClientManager.Instance.clientsEvents.OnNewClient += NewClientArrived;
+
     }
 
     private void OnDisable()
@@ -38,7 +38,7 @@ public class DialogueUiManager : MonoBehaviour
 
         ClientManager.Instance.clientsEvents.OnClientFinished -= ClientEnded;
 
-        ClientManager.Instance.clientsEvents.OnNewClient -= NewClientArrived;
+
     }
     private void EnterDialogue(string knotName)
     {
@@ -102,8 +102,5 @@ public class DialogueUiManager : MonoBehaviour
         proceedingClient = false;
     }
 
-    public void NewClientArrived()
-    {
-        proceedingClient = true;
-    }
+  
 }

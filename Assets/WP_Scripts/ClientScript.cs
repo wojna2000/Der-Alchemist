@@ -12,6 +12,18 @@ public class ClientScript : MonoBehaviour
 
     [SerializeField] int partialCureMarginOfError = 1;
 
+    private void OnEnable()
+    {
+        
+    }
+
+    private void OnDisable()
+    {
+        
+    }
+
+
+
     //Function which checks potion after giveing it to the client!
     public void CureCheck(Potion potion)
     {
