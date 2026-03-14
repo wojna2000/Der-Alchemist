@@ -8,6 +8,8 @@ public class PotionHandler : MonoBehaviour
 
     public UnityEvent<Potion> PotionGive;
 
+    [SerializeField] private Ingredient defaultIngredient;
+
     public void CreatPotion()
     {
         if (currentPotion != null)
@@ -16,22 +18,24 @@ public class PotionHandler : MonoBehaviour
                 return;
         }
         currentPotion = new Potion();
+        currentPotion.firstIngredient = defaultIngredient;
+        currentPotion.secondIngredient = defaultIngredient;
         Debug.Log("new potion created");
     }
 
     public void AddIngredient(Ingredient newIngredient)
     {
-        if (currentPotion == null || (currentPotion.firstIngredient != null && currentPotion.secondIngredient != null))
+        if (currentPotion == null || (currentPotion.firstIngredient != defaultIngredient && currentPotion.secondIngredient != defaultIngredient))
         {
             Debug.Log("No potion or potion full");
             return;
         }
 
-        if (currentPotion.firstIngredient == null )
+        if (currentPotion.firstIngredient == defaultIngredient )
         {
             currentPotion.firstIngredient = newIngredient;
         }
-        else if ( currentPotion.secondIngredient == null )
+        else if ( currentPotion.secondIngredient == defaultIngredient )
         {
             currentPotion.secondIngredient = newIngredient;
         }

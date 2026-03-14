@@ -20,20 +20,25 @@ public class ClientManager : MonoBehaviour
         }
 
     }
+    private void Start()
+    {
+        clientsEvents.NextClientData(dayClientsLists[dayIndex].dailyClients[clientNumIndex]);
+    }
 
     private void OnEnable()
     {
-        
+        clientsEvents.OnClientFinished += NextClient;
     }
 
     private void OnDisable()
     {
-        
+        clientsEvents.OnClientFinished -= NextClient;
     }
     void NextClient()
     {
         clientNumIndex++;
         if (clientNumIndex >= dayClientsLists[dayIndex].dailyClients.Length) NextDay();
+        clientsEvents.NextClientData(dayClientsLists[dayIndex].dailyClients[clientNumIndex]);
     }
     void NextDay()
     {

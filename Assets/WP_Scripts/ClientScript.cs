@@ -93,6 +93,7 @@ public class ClientScript : MonoBehaviour
     {
         foreach(var ingridient in symptomToCheck.remedyIngredients)
         {
+ 
             if(ingridient == potion.firstIngredient.ingredientName || ingridient == potion.secondIngredient.ingredientName)
             {
                 return true;

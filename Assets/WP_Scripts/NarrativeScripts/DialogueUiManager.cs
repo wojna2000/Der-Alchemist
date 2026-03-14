@@ -44,6 +44,7 @@ public class DialogueUiManager : MonoBehaviour
     {
         if (proceedingDialogue) return;
         proceedingDialogue = true;
+        proceedingClient = true;
         Debug.Log("Started proceeding dialogue - knotName: " +  knotName);
 
         if(!knotName.Equals(""))
