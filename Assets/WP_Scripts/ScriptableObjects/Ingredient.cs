@@ -7,10 +7,13 @@ public class Ingredient : ScriptableObject
     public int ingredientID => (int)ingredientName;
 
     public int startingPrize;
-    private int currentPrize = startingPrize;
+    private int currentPrize;
 
     public TextAsset ingredientDescription;
     [SerializeField] string designNotes;
 
-   
+    private void Awake()
+    {
+        currentPrize = startingPrize;
+    }
 }
