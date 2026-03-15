@@ -3,6 +3,10 @@ using UnityEngine;
 public class ResourcesManager : MonoBehaviour
 {
     public static ResourcesManager Instance;
+
+    [SerializeField] private int playerMoneyOnStart;
+    [HideInInspector] public int playerMoney;
+
     private void Awake()
     {
        if (Instance == null)
@@ -13,5 +17,10 @@ public class ResourcesManager : MonoBehaviour
         {
             Destroy(gameObject);
         }
+    }
+
+    private void Start()
+    {
+        playerMoney = playerMoneyOnStart;
     }
 }
