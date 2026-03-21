@@ -1,9 +1,12 @@
 using UnityEngine;
-
+using UnityEngine.InputSystem;
 public class InputManager : MonoBehaviour
 {
     public static InputManager Instance;
-  
+
+    public InputActionReference OnLMBClicked;
+
+    public InputActionReference OnMousePos;
     void Awake()
     {
         if (Instance == null)

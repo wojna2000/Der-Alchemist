@@ -1,0 +1,55 @@
+{
+    "version": 1,
+    "name": "InputActions",
+    "maps": [
+        {
+            "name": "BasicInput",
+            "id": "c5794b5a-4224-4024-ad16-6a926fa088a7",
+            "actions": [
+                {
+                    "name": "OnMouseClickLB",
+                    "type": "Button",
+                    "id": "fb7401f9-90a0-43d0-ab1a-2754e25cd007",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "OnMousePos",
+                    "type": "Value",
+                    "id": "0fd30b84-b501-4c23-b4da-825ffe47b662",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "411f4089-de60-4da3-979c-c42c0e7af752",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "OnMouseClickLB",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7d7cea91-2617-4c7d-8aa1-d75d3eec9dec",
+                    "path": "<Mouse>/position",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "OnMousePos",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
