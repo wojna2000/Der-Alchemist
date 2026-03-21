@@ -7,6 +7,7 @@ public class ResourcesManager : MonoBehaviour
     [SerializeField] private int playerMoneyOnStart;
     [HideInInspector] public int playerMoney;
 
+    public IngredientStock[] ingredientStocks;
     private void Awake()
     {
        if (Instance == null)

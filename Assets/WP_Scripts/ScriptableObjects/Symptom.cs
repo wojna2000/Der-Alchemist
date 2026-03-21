@@ -6,6 +6,8 @@ public class Symptom : ScriptableObject
     public string symptomName;
     public TextAsset symptomDescription;
 
+    
+
     [SerializeField] string designNotes;
 
     public IngredientsNamesEnum[] remedyIngredients;
