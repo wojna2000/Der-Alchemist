@@ -5,7 +5,7 @@ using UnityEngine;
 [System.Serializable]
 public class IngredientStock
 {
-    Ingredient ingredient;
-    int startStockAmount;
-    [HideInInspector] int currentStockAmount;
+    public Ingredient ingredient;
+    [SerializeField] int startStockAmount;
+    [HideInInspector] public int currentStockAmount;
 }

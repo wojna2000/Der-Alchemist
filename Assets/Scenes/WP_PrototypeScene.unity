@@ -1088,6 +1088,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ResourcesManager
   playerMoneyOnStart: 100
   playerMoney: 0
+  ingredientStocks:
+  - ingredient: {fileID: 11400000, guid: 68e11fd0bf6e5d94e97170797ace7e37, type: 2}
+    startStockAmount: 10
+    currentStockAmount: 0
+  - ingredient: {fileID: 11400000, guid: 06681d6efd5d46642819c57802781e46, type: 2}
+    startStockAmount: 10
+    currentStockAmount: 0
 --- !u!1 &690007751
 GameObject:
   m_ObjectHideFlags: 0
