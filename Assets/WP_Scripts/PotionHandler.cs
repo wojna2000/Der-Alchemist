@@ -53,4 +53,18 @@ public class PotionHandler : MonoBehaviour
         Debug.Log("Potion Given");
         PotionUsed();
     }
+
+
+    public void OnTriggerEnter2D(Collider2D collision)
+    {
+        Debug.Log("wykryto kolizje z " + collision.gameObject.name);
+        if (currentPotion == null) return;
+        Debug.Log(collision.gameObject.name + "dotkn¹³ gdy potion nie równa siê null");
+        IngredientObject ingredientObject = collision.gameObject.GetComponent<IngredientObject>();
+        if (ingredientObject != null)
+        {
+            AddIngredient(ingredientObject.ingredient);
+            Destroy(ingredientObject.gameObject);
+        }
+    }
 }
