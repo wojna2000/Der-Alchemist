@@ -10,6 +10,16 @@ public class PotionHandler : MonoBehaviour
 
     [SerializeField] private Ingredient defaultIngredient;
 
+    [SerializeField] Sprite[] handlerSprites;
+
+    SpriteRenderer handlerSpriteRenderer;
+
+    private void Start()
+    {
+        handlerSpriteRenderer = GetComponent<SpriteRenderer>();
+        handlerSpriteRenderer.sprite = handlerSprites[0];
+    }
+
     public void CreatPotion()
     {
         if (currentPotion != null)
@@ -20,6 +30,7 @@ public class PotionHandler : MonoBehaviour
         currentPotion = new Potion();
         currentPotion.firstIngredient = defaultIngredient;
         currentPotion.secondIngredient = defaultIngredient;
+        handlerSpriteRenderer.sprite = handlerSprites[1];
         Debug.Log("new potion created");
     }
 
@@ -34,16 +45,19 @@ public class PotionHandler : MonoBehaviour
         if (currentPotion.firstIngredient == defaultIngredient )
         {
             currentPotion.firstIngredient = newIngredient;
+            handlerSpriteRenderer.sprite = handlerSprites[2];
         }
         else if ( currentPotion.secondIngredient == defaultIngredient )
         {
             currentPotion.secondIngredient = newIngredient;
+            handlerSpriteRenderer.sprite = handlerSprites[3];
         }
         Debug.Log("Ingredient added");
     }
     public void PotionUsed()
     {
         currentPotion = null;
+        handlerSpriteRenderer.sprite = handlerSprites[0];
         Debug.Log("Potion Used");
     }
 

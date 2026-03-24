@@ -3054,6 +3054,11 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   defaultIngredient: {fileID: 11400000, guid: 71fa228ff0644ce448492e2bd8fd17e7, type: 2}
+  handlerSprites:
+  - {fileID: -6853389621908632977, guid: 1e373b7c1bc44a24bb1976c69e2d98e7, type: 3}
+  - {fileID: -2149832493178965900, guid: d0d7af93e7a88124d97a61a1ec4f5517, type: 3}
+  - {fileID: -8861788108994187205, guid: 8d3c35726e31dfb49a8f1b5727df8d6a, type: 3}
+  - {fileID: -2186836228136357020, guid: 979d78343dcb05e49a6e7addb3cb85cf, type: 3}
 --- !u!4 &1798329657
 Transform:
   m_ObjectHideFlags: 0
