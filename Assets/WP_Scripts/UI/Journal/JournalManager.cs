@@ -1,5 +1,6 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 
 public enum PageSide
@@ -17,14 +18,21 @@ public class JournalManager : MonoBehaviour
 
     private void OnEnable()
     {
-        
+        InputManager.Instance.OnRightClicked.action.performed += NextPage;
+        InputManager.Instance.OnLeftClicked.action.performed += PreviousPage;
+
+        InputManager.Instance.OnTABClicked.action.performed += SwitchJournal;
+
     }
 
     private void OnDisable()
     {
-        
+        InputManager.Instance.OnRightClicked.action.performed -= NextPage;
+        InputManager.Instance.OnLeftClicked.action.performed -= PreviousPage;
+
+        nputManager.Instance.OnTABClicked.action.performed -= SwitchJournal;
     }
-    void SwitchJournal()
+    void SwitchJournal(InputAction.CallbackContext context)
     {
         SwitchJournal(!journalOpen);
     }
@@ -41,10 +49,18 @@ public class JournalManager : MonoBehaviour
         }
     }
 
-    
+    void NextPage(InputAction.CallbackContext context)
+    {
+        ChangePage(PageSide.Next);
+    }
 
+    void PreviousPage(InputAction.CallbackContext context)
+    {
+        ChangePage(PageSide.Previous);
+    }
     void ChangePage(PageSide pageSide)
     {
+        if (!journalOpen) return;
         if (pageSide == PageSide.Next)
         {
             lastPageOpened++;
