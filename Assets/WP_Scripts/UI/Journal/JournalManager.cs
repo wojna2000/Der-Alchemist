@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 
@@ -13,7 +14,21 @@ public class JournalManager : MonoBehaviour
     bool journalOpen = false;
 
     int lastPageOpened = 0;
-    void SwitchJournal(bool journalState)
+
+    private void OnEnable()
+    {
+        
+    }
+
+    private void OnDisable()
+    {
+        
+    }
+    void SwitchJournal()
+    {
+        SwitchJournal(!journalOpen);
+    }
+   public void SwitchJournal(bool journalState)
     {
         journalOpen = journalState;
         if (journalOpen)
@@ -25,6 +40,8 @@ public class JournalManager : MonoBehaviour
             
         }
     }
+
+    
 
     void ChangePage(PageSide pageSide)
     {

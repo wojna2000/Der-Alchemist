@@ -7,6 +7,8 @@ public class InputManager : MonoBehaviour
     public InputActionReference OnLMBClicked;
 
     public InputActionReference OnMousePos;
+
+    public InputActionReference OnTABClicked;
     void Awake()
     {
         if (Instance == null)
