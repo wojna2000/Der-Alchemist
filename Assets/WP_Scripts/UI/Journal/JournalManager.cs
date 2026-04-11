@@ -30,7 +30,12 @@ public class JournalManager : MonoBehaviour
         InputManager.Instance.OnRightClicked.action.performed -= NextPage;
         InputManager.Instance.OnLeftClicked.action.performed -= PreviousPage;
 
-        nputManager.Instance.OnTABClicked.action.performed -= SwitchJournal;
+        InputManager.Instance.OnTABClicked.action.performed -= SwitchJournal;
+    }
+
+    private void Start()
+    {
+        HidePages();
     }
     void SwitchJournal(InputAction.CallbackContext context)
     {
@@ -41,11 +46,11 @@ public class JournalManager : MonoBehaviour
         journalOpen = journalState;
         if (journalOpen)
         {
-            
+            journalSites[lastPageOpened].SetActive(true);
         }
         else
         {
-            
+            HidePages();
         }
     }
 
@@ -70,7 +75,8 @@ public class JournalManager : MonoBehaviour
             }
             else
             {
-
+                HidePages();
+                journalSites[lastPageOpened].SetActive(true);
             }
         }
         else
@@ -82,8 +88,17 @@ public class JournalManager : MonoBehaviour
             }
             else 
             {
-            
+                HidePages();
+                journalSites[lastPageOpened].SetActive(true);
             }
+        }
+    }
+
+    void HidePages()
+    {
+        foreach(var page in journalSites)
+        {
+            page.SetActive(false);
         }
     }
 }
