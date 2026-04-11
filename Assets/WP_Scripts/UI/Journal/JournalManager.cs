@@ -1,16 +1,56 @@
 using UnityEngine;
 
+
+public enum PageSide
+{
+    Next, Previous
+}
 public class JournalManager : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+   [SerializeField] GameObject[] journalSites;
+   [SerializeField] int numOfLastPageUnlocked;
+
+    bool journalOpen = false;
+
+    int lastPageOpened = 0;
+    void SwitchJournal(bool journalState)
     {
-        
+        journalOpen = journalState;
+        if (journalOpen)
+        {
+            
+        }
+        else
+        {
+            
+        }
     }
 
-    // Update is called once per frame
-    void Update()
+    void ChangePage(PageSide pageSide)
     {
-        
+        if (pageSide == PageSide.Next)
+        {
+            lastPageOpened++;
+            if(lastPageOpened > numOfLastPageUnlocked)
+            {
+                lastPageOpened = numOfLastPageUnlocked;
+            }
+            else
+            {
+
+            }
+        }
+        else
+        {
+             lastPageOpened--;
+            if (lastPageOpened < 0)
+            {
+                lastPageOpened = 0;
+            }
+            else 
+            {
+            
+            }
+        }
     }
 }
