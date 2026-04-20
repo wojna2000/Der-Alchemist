@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf0ec6f4b4d26874985bded7c553aa23, type: 3}
   m_Name: WaterBase
   m_EditorClassIdentifier: Assembly-CSharp::LiquidBase
-  baseName: 
+  baseName: Water
   baseDescription: {fileID: 0}
-  goodForRaces: 
+  goodForRaces: 010000000500000006000000

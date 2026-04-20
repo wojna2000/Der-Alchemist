@@ -62,6 +62,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   defaultIngredient: {fileID: 11400000, guid: 71fa228ff0644ce448492e2bd8fd17e7, type: 2}
+  defaultBase: {fileID: 11400000, guid: 951fe9a069788b8409ad8e0300d39e87, type: 2}
   handlerSprites:
   - {fileID: -6853389621908632977, guid: 1e373b7c1bc44a24bb1976c69e2d98e7, type: 3}
   - {fileID: -2149832493178965900, guid: d0d7af93e7a88124d97a61a1ec4f5517, type: 3}
