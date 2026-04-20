@@ -9,6 +9,7 @@ public class PotionHandler : MonoBehaviour
     public UnityEvent<Potion> PotionGive;
 
     [SerializeField] private Ingredient defaultIngredient;
+    [SerializeField] private LiquidBase defaultBase;
 
     [SerializeField] Sprite[] handlerSprites;
 
@@ -28,6 +29,7 @@ public class PotionHandler : MonoBehaviour
                 return;
         }
         currentPotion = new Potion();
+        currentPotion.liquidBase = defaultBase;
         currentPotion.firstIngredient = defaultIngredient;
         currentPotion.secondIngredient = defaultIngredient;
         handlerSpriteRenderer.sprite = handlerSprites[1];
@@ -36,6 +38,11 @@ public class PotionHandler : MonoBehaviour
 
     public void AddIngredient(Ingredient newIngredient)
     {
+        if (currentPotion.liquidBase == defaultBase)
+        {
+            Debug.Log("There is not base in potion!!!");
+            return;
+        }
         if (currentPotion == null || (currentPotion.firstIngredient != defaultIngredient && currentPotion.secondIngredient != defaultIngredient))
         {
             Debug.Log("No potion or potion full");
@@ -80,5 +87,11 @@ public class PotionHandler : MonoBehaviour
             AddIngredient(ingredientObject.ingredient);
             Destroy(ingredientObject.gameObject);
         }
+    }
+
+    public void GiveBaseToPotion(LiquidBase newBase)
+    {
+        if (currentPotion == null) return;
+        currentPotion.liquidBase = newBase;
     }
 }
