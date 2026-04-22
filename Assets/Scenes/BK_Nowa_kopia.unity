@@ -396,17 +396,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 159861691}
   m_CullTransparentMesh: 1
---- !u!114 &214873166 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6290801454273285977, guid: 130a3ebbcfa76b04f895c4b8e93a32fa, type: 3}
-  m_PrefabInstance: {fileID: 4348050247083278771}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dbb0c6052821b374a80e64cf0441c74a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::IngredientsStockObject
 --- !u!4 &325041787 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3285395742681077029, guid: 40752b9bd007a6e448c3947bf30285f6, type: 3}
@@ -1633,6 +1622,17 @@ MonoBehaviour:
   - {fileID: 1374461432}
   - {fileID: 1790762736}
   - {fileID: 1165959958}
+--- !u!114 &858548258 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6290801454273285977, guid: 130a3ebbcfa76b04f895c4b8e93a32fa, type: 3}
+  m_PrefabInstance: {fileID: 697151075}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbb0c6052821b374a80e64cf0441c74a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::IngredientsStockObject
 --- !u!114 &886736493
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2946,7 +2946,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 214873166}
+      - m_Target: {fileID: 858548258}
         m_TargetAssemblyTypeName: IngredientsStockObject, Assembly-CSharp
         m_MethodName: SpawnIngredient
         m_Mode: 1
