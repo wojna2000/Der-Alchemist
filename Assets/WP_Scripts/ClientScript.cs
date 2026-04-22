@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.Rendering;
 
 public class ClientScript : MonoBehaviour
 {
@@ -59,15 +60,24 @@ public class ClientScript : MonoBehaviour
                 {
                     fatalMistake = true;
                 }
+                
             }
         }
-
+        //checking alergies
+        foreach (var alergic in clientDataSO.allergyForIngredients)
+        {
+            if (potion.firstIngredient == alergic) alergicReaction = true;
+            if (potion.secondIngredient == alergic) alergicReaction = true;
+        }
+        if (!BaseCheck(potion))
+        {
+            alergicReaction = true;
+            Debug.Log("Wykryto Alergiê z baz¹!!!");
+        }
         if (( !allSymptomesCured && clientSymptomsCuredNum < clientDataSO.clientSymptoms.Length - partialCureMarginOfError) || clientSymptomsCuredNum <= 0)//Checks partial cured condition
         {
             partialCured = false;
         }
-
-        alergicReaction = AlergicReactionCheck();
 
         if (fatalMistake)
         {
@@ -101,16 +111,23 @@ public class ClientScript : MonoBehaviour
         }
         return false;
     }
-    //To do AlergiesCheck!!!
-    bool AlergicReactionCheck()
-    {
-        return false;
-    }
 
     public void GiveClientData(Client client)
     {
         clientDataSO = client;
         Debug.Log("New Client Data has been given.");
+    }
+
+    private bool BaseCheck(Potion potion)
+    {
+        foreach(var race in potion.liquidBase.goodForRaces)
+        {
+            if (race == clientDataSO.clientRace)
+            {
+                return true;
+            }
+        }
+        return false;
     }
 
     // Test functions (Only for first prototype)
@@ -119,6 +136,7 @@ public class ClientScript : MonoBehaviour
         Debug.Log(textToDebug);
     }
 
+    
     public void StartClientDialogue()
     {
         NarrativeManager.Instance.dialogueEventManager.EnterDialogue(clientDataSO.DialogueKnotName);
