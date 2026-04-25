@@ -179,7 +179,7 @@ public class ClientScript : MonoBehaviour
         bool healed = true;
         foreach (var ingerdient in clientDataSO.clientIllnes.remedyIngredients)
         {
-            if (ingerdient != potion.firstIngredient.ingredientName || ingerdient != potion.secondIngredient.ingredientName)
+            if (ingerdient != potion.firstIngredient.ingredientName && ingerdient != potion.secondIngredient.ingredientName)
             {
                 healed = false;
             }
