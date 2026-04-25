@@ -547,6 +547,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::InputManager
   OnLMBClicked: {fileID: 1382229224}
   OnMousePos: {fileID: 886736493}
+  OnTABClicked: {fileID: 0}
+  OnRightClicked: {fileID: 0}
+  OnLeftClicked: {fileID: 0}
 --- !u!1 &353025142
 GameObject:
   m_ObjectHideFlags: 0
@@ -1859,9 +1862,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 214873166}
+      - m_Target: {fileID: 1549133456}
         m_TargetAssemblyTypeName: IngredientsStockObject, Assembly-CSharp
-        m_MethodName: SpawnIngredient
+        m_MethodName: 
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -3598,9 +3601,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 214873166}
+      - m_Target: {fileID: 1527902643}
         m_TargetAssemblyTypeName: IngredientsStockObject, Assembly-CSharp
-        m_MethodName: SpawnIngredient
+        m_MethodName: 
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
