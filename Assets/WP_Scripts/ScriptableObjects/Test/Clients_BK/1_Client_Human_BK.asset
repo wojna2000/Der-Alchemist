@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Client
   clientName: Grzegorz
   clientRace: 1
-  designeNotes: 
+  designeNotes: "Szcz\u0119\u015B\u0107 Bo\u017Ce"
   basicClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
   sadClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
   clientSymptoms:
