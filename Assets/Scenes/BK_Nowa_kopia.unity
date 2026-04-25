@@ -1827,7 +1827,12 @@ MonoBehaviour:
   dayClientsLists:
   - dailyClients:
     - {fileID: 11400000, guid: ec562aa31cc1dff4f8a7670e4e026fc1, type: 2}
-    - {fileID: 11400000, guid: ec562aa31cc1dff4f8a7670e4e026fc1, type: 2}
+    - {fileID: 11400000, guid: 55a4a22676cd567449aa4f7b81ffe3cf, type: 2}
+    - {fileID: 11400000, guid: fab97749d4da2994e8220eda63cb0758, type: 2}
+    - {fileID: 11400000, guid: e4b8cc9291d4d2044aeecf4f3d77901c, type: 2}
+    - {fileID: 11400000, guid: c07a0cfbcb512154d837304c7131cd54, type: 2}
+    - {fileID: 11400000, guid: eacf2f3f8e2e27b4d998b67cd1bca1d6, type: 2}
+    - {fileID: 11400000, guid: 61439d0571e947041b4a29dffbed6164, type: 2}
   - dailyClients:
     - {fileID: 11400000, guid: ec562aa31cc1dff4f8a7670e4e026fc1, type: 2}
     - {fileID: 11400000, guid: ec562aa31cc1dff4f8a7670e4e026fc1, type: 2}
