@@ -7,4 +7,7 @@ public class LiquidBase : ScriptableObject
     public TextAsset baseDescription;
 
     public RacesEnum[] goodForRaces;
+    public bool thirdBase;
+
+    [SerializeField, TextArea(3, 10)] string designNotes;
 }

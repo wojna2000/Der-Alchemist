@@ -10,7 +10,7 @@ public class Ingredient : ScriptableObject
     private int currentPrize;
 
     public TextAsset ingredientDescription;
-    [SerializeField] string designNotes;
+    [SerializeField, TextArea(3, 10)] string designNotes;
 
     private void Awake()
     {

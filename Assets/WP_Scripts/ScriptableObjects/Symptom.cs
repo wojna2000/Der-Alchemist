@@ -6,9 +6,9 @@ public class Symptom : ScriptableObject
     public string symptomName;
     public TextAsset symptomDescription;
 
-    
 
-    [SerializeField] string designNotes;
+
+    [SerializeField, TextArea(3, 10)] string designNotes;
 
     public IngredientsNamesEnum[] remedyIngredients;
     public bool fatalSymptom;

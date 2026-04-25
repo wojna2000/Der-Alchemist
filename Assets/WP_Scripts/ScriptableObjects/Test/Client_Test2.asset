@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54503e3e1bd202f45951c2a7f8f6d2e2, type: 3}
+  m_Name: Client_Test2
+  m_EditorClassIdentifier: Assembly-CSharp::Client
+  clientName: Fiona
+  clientRace: 2
+  designeNotes: 
+  basicClientSprite: {fileID: -8855660099081828241, guid: 46abd8a6c5c9e5442810f69173769f38, type: 3}
+  sadClientSprite: {fileID: -8855660099081828241, guid: 46abd8a6c5c9e5442810f69173769f38, type: 3}
+  clientIllnes: {fileID: 0}
+  clientSymptoms:
+  - {fileID: 11400000, guid: 36cb4cfdb51dd934593b0fba39fadb18, type: 2}
+  allergyForIngredients: []
+  dialogueKnotName: 

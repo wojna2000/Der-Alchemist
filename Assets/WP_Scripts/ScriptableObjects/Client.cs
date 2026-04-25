@@ -13,6 +13,7 @@ public class Client : ScriptableObject
     public Sprite sadClientSprite;
 
     [Header("Informacje o chorobie i alergiach")]
+    public Illness clientIllnes;
     public Symptom[] clientSymptoms;
     public Ingredient[] allergyForIngredients;
 
@@ -23,6 +24,12 @@ public class Client : ScriptableObject
     //tworzenie wersji public do odczytu w innych skryptach
     public string DialogueKnotName => dialogueKnotName;
 
- 
+    private void OnEnable()
+    {
+        if (clientIllnes != null)
+        {
+            clientSymptoms = clientIllnes.illnessSymptoms;
+        }
+    }
 
 }

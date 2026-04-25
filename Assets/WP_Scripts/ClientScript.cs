@@ -13,6 +13,19 @@ public class ClientScript : MonoBehaviour
 
     [SerializeField] int partialCureMarginOfError = 1;
 
+
+    bool alergicReaction = false;
+
+    bool fatalMistake = false;
+    bool allSymptomesCured = true;
+    bool partialCured = true;
+
+    int clientSymptomsCuredNum;
+
+    private void Start()
+    {
+       clientSymptomsCuredNum = clientDataSO.clientSymptoms.Length;
+    }
     private void OnEnable()
     {
         ClientManager.Instance.clientsEvents.OnNextClientData += GiveClientData;
@@ -39,14 +52,12 @@ public class ClientScript : MonoBehaviour
             Debug.LogError("ClientScript: clientSymptoms is null in Client SO.");
             return;
         }
+        alergicReaction = false;
+        fatalMistake = false;
+        allSymptomesCured = true;
+        partialCured = true;
 
-        bool alergicReaction = false;
-
-        bool fatalMistake = false;
-        bool allSymptomesCured = true;
-        bool partialCured = true;
-
-        int clientSymptomsCuredNum = clientDataSO.clientSymptoms.Length; 
+       clientSymptomsCuredNum = clientDataSO.clientSymptoms.Length; 
 
         //Checking for all symptomes, are they cured by potion ingredients
         foreach(var symptom in clientDataSO.clientSymptoms)
@@ -64,16 +75,26 @@ public class ClientScript : MonoBehaviour
             }
         }
         //checking alergies
-        foreach (var alergic in clientDataSO.allergyForIngredients)
-        {
-            if (potion.firstIngredient == alergic) alergicReaction = true;
-            if (potion.secondIngredient == alergic) alergicReaction = true;
-        }
+        AlergiesCheck(potion);
+
         if (!BaseCheck(potion))
         {
             alergicReaction = true;
             Debug.Log("Wykryto Alergiê z baz¹!!!");
         }
+
+        if (clientDataSO.clientIllnes != null)
+        {
+            if (potion.liquidBase.thirdBase == true)
+            {
+                ThirdBaseCheck(potion);
+            }
+            else
+            {
+                allSymptomesCured = false;
+            }
+        }
+
         if (( !allSymptomesCured && clientSymptomsCuredNum < clientDataSO.clientSymptoms.Length - partialCureMarginOfError) || clientSymptomsCuredNum <= 0)//Checks partial cured condition
         {
             partialCured = false;
@@ -136,6 +157,46 @@ public class ClientScript : MonoBehaviour
         Debug.Log(textToDebug);
     }
 
+    void AlergiesCheck(Potion potion)
+    {
+        foreach (var alergic in clientDataSO.allergyForIngredients)
+        {
+            if (potion.firstIngredient == alergic)
+            {
+                alergicReaction = true;
+                Debug.Log("Wykryto alergie na:" + potion.firstIngredient.ingredientName);
+            }
+            if (potion.secondIngredient == alergic)
+            {
+                alergicReaction = true;
+                Debug.Log("Wykryto alergie na:" + potion.secondIngredient.ingredientName);
+            }
+        }
+    }
+
+    void ThirdBaseCheck (Potion potion)
+    {
+        bool healed = true;
+        foreach (var ingerdient in clientDataSO.clientIllnes.remedyIngredients)
+        {
+            if (ingerdient != potion.firstIngredient.ingredientName || ingerdient != potion.secondIngredient.ingredientName)
+            {
+                healed = false;
+            }
+        }
+
+        if (healed)
+        {
+            allSymptomesCured = true;
+            fatalMistake = false;
+        }
+        else
+        {
+            allSymptomesCured = false;
+            if (clientDataSO.clientIllnes.ilnessFatal) fatalMistake = true;
+        }
+        
+    }
     
     public void StartClientDialogue()
     {
