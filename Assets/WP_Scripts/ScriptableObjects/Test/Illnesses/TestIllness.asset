@@ -15,5 +15,7 @@ MonoBehaviour:
   ilnessName: Testowa Choroba
   designNotes: 
   remedyIngredients: 0100000002000000
-  illnessSymptoms: []
+  illnessSymptoms:
+  - {fileID: 11400000, guid: 96590cfb81197d148aa6b6af407dd7b6, type: 2}
+  - {fileID: 11400000, guid: 36cb4cfdb51dd934593b0fba39fadb18, type: 2}
   ilnessFatal: 0

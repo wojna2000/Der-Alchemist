@@ -17,8 +17,9 @@ MonoBehaviour:
   designeNotes: 
   basicClientSprite: {fileID: -8855660099081828241, guid: 46abd8a6c5c9e5442810f69173769f38, type: 3}
   sadClientSprite: {fileID: -8855660099081828241, guid: 46abd8a6c5c9e5442810f69173769f38, type: 3}
-  clientIllnes: {fileID: 0}
+  clientIllnes: {fileID: 11400000, guid: 93f95d163b39f0747bde3993617f3a81, type: 2}
   clientSymptoms:
+  - {fileID: 11400000, guid: 96590cfb81197d148aa6b6af407dd7b6, type: 2}
   - {fileID: 11400000, guid: 36cb4cfdb51dd934593b0fba39fadb18, type: 2}
   allergyForIngredients: []
   dialogueKnotName: 
