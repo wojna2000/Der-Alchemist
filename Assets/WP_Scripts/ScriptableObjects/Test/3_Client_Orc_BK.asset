@@ -10,16 +10,16 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 54503e3e1bd202f45951c2a7f8f6d2e2, type: 3}
-  m_Name: 4_Client_BK
+  m_Name: 3_Client_Orc_BK
   m_EditorClassIdentifier: Assembly-CSharp::Client
-  clientName: "Legob\xF3r"
-  clientRace: 3
+  clientName: Thrall
+  clientRace: 2
   designeNotes: 
   basicClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
   sadClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
   clientSymptoms:
-  - {fileID: 11400000, guid: 36c9500a0fd416a40935838f766c8940, type: 2}
-  - {fileID: 11400000, guid: cf02675c05742904da083c4504e81cf6, type: 2}
+  - {fileID: 11400000, guid: 14a64a42798ae014a9f649aa6a27187f, type: 2}
+  - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
   allergyForIngredients:
   - {fileID: 11400000, guid: 68e11fd0bf6e5d94e97170797ace7e37, type: 2}
   dialogueKnotName: NPC_Test
