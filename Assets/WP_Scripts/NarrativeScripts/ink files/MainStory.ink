@@ -1,5 +1,5 @@
 
-
+INCLUDE NPCs/Pijak_NPC.ink
 
 
 === NPC_Test ===

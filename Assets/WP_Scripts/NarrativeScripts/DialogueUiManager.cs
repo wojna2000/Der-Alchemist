@@ -10,7 +10,9 @@ public class DialogueUiManager : MonoBehaviour
     [Header("Ink StetUp")]
     [SerializeField] private TextAsset inkJson;
 
-    private Story story;
+    private string activeNPCKnot;
+
+    public static Story story;
 
    
     private bool proceedingDialogue = false;
@@ -44,6 +46,8 @@ public class DialogueUiManager : MonoBehaviour
     private void EnterDialogue(string knotName)
     {
         if (proceedingDialogue) return;
+        activeNPCKnot = knotName;
+        NarrativeManager.Instance.UnityToInk(activeNPCKnot);
         GameStatesManager.gameState = GameState.DialogueState;
         proceedingClient = true;
         proceedingDialogue = true;
@@ -97,6 +101,7 @@ public class DialogueUiManager : MonoBehaviour
     }
     public void EndDialogue()
     {
+        NarrativeManager.Instance.InkToUnity(activeNPCKnot);
         story.ResetState();
         proceedingDialogue = false;
         dialogueTXTWindow.text = "";
