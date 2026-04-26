@@ -1602,6 +1602,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d7c84e01898a0d458d4b7934a0f2ae3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NarrativeManager
+  flagsTablesofNPCs:
+  - NPCName: Pijak_NPC
+    NPCiNKFlags:
+    - flagName: Pijak_NPC_firstTime
+      flagValue: 0
 --- !u!114 &760534417 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 869088709630415105, guid: d85beb564b9e156468d88b3075a2679c, type: 3}
