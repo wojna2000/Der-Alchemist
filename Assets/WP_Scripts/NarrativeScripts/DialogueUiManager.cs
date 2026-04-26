@@ -12,6 +12,7 @@ public class DialogueUiManager : MonoBehaviour
 
     private Story story;
 
+   
     private bool proceedingDialogue = false;
     private bool proceedingClient = false;
 
@@ -43,8 +44,10 @@ public class DialogueUiManager : MonoBehaviour
     private void EnterDialogue(string knotName)
     {
         if (proceedingDialogue) return;
-        proceedingDialogue = true;
+        GameStatesManager.gameState = GameState.DialogueState;
         proceedingClient = true;
+        proceedingDialogue = true;
+
         Debug.Log("Started proceeding dialogue - knotName: " +  knotName);
 
         if(!knotName.Equals(""))
@@ -77,6 +80,7 @@ public class DialogueUiManager : MonoBehaviour
         }
         else
         {
+            GameStatesManager.gameState = GameState.PotionMaking;
             StartCoroutine(WaitForPotionGive());
         }
     }

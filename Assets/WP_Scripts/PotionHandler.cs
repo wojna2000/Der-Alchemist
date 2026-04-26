@@ -23,6 +23,11 @@ public class PotionHandler : MonoBehaviour
 
     public void CreatPotion()
     {
+        if (GameStatesManager.gameState != GameState.PotionMaking)
+        {
+            Debug.Log("Stan gry to nie jest PotionMakeing!!!");
+            return;
+        }
         if (currentPotion != null)
         {
             Debug.Log("There is another active potion!!!");
@@ -38,6 +43,11 @@ public class PotionHandler : MonoBehaviour
 
     public void AddIngredient(Ingredient newIngredient)
     {
+        if (GameStatesManager.gameState != GameState.PotionMaking)
+        {
+            Debug.Log("Stan gry to nie jest PotionMakeing!!!");
+            return;
+        }
         if (currentPotion.liquidBase == defaultBase)
         {
             Debug.Log("There is not base in potion!!!");
@@ -70,6 +80,11 @@ public class PotionHandler : MonoBehaviour
 
     public void GivePotion()
     {
+        if (GameStatesManager.gameState != GameState.PotionMaking)
+        {
+            Debug.Log("Stan gry to nie jest PotionMakeing!!!");
+            return;
+        }
         PotionGive.Invoke(currentPotion);
         Debug.Log("Potion Given");
         PotionUsed();
@@ -91,6 +106,11 @@ public class PotionHandler : MonoBehaviour
 
     public void GiveBaseToPotion(LiquidBase newBase)
     {
+        if (GameStatesManager.gameState != GameState.PotionMaking)
+        {
+            Debug.Log("Stan gry to nie jest PotionMakeing!!!");
+            return;
+        }
         if (currentPotion == null) return;
         currentPotion.liquidBase = newBase;
     }
