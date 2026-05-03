@@ -8,6 +8,7 @@ public class NarrativeManager : MonoBehaviour
     public DialogueEventManager dialogueEventManager;
 
     public INKFlagsTable[] flagsTablesofNPCs;
+    public INKVarTable[] varsTablesofNPCs;
 
     void Awake()
     {
@@ -40,11 +41,29 @@ public class NarrativeManager : MonoBehaviour
                 return;
             }
         }
+
+        foreach (var item in varsTablesofNPCs)
+        {
+            if (item.NPCName == npcName)
+            {
+                item.InkToUnity();
+                return;
+            }
+        }
     }
 
     public void UnityToInk(string npcName)
     {
         foreach (var item in flagsTablesofNPCs)
+        {
+            if (item.NPCName == npcName)
+            {
+                item.UnityToInk();
+                return;
+            }
+        }
+
+        foreach (var item in varsTablesofNPCs)
         {
             if (item.NPCName == npcName)
             {
@@ -63,10 +82,22 @@ public class NarrativeManager : MonoBehaviour
                
             
         }
+        foreach (var item in varsTablesofNPCs)
+        {
+
+            item.UnityToInk();
+
+
+        }
     }
     void InkToUnityAll()
     {
         foreach (var item in flagsTablesofNPCs)
+        {
+            item.InkToUnity();
+        }
+
+        foreach (var item in varsTablesofNPCs)
         {
             item.InkToUnity();
         }

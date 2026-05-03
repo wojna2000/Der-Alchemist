@@ -1877,6 +1877,7 @@ MonoBehaviour:
     NPCiNKFlags:
     - flagName: Pijak_NPC_firstTime
       flagValue: 0
+  varsTablesofNPCs: []
 --- !u!114 &760534417 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 869088709630415105, guid: d85beb564b9e156468d88b3075a2679c, type: 3}
