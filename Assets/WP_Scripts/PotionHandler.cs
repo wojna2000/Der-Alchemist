@@ -114,4 +114,20 @@ public class PotionHandler : MonoBehaviour
         if (currentPotion == null) return;
         currentPotion.liquidBase = newBase;
     }
+
+    public void GiveAntyAlergic()
+    {
+        if (GameStatesManager.gameState != GameState.PotionMaking)
+        {
+            Debug.Log("Stan gry to nie jest PotionMakeing!!!");
+            return;
+        }
+        if (currentPotion.liquidBase == defaultBase)
+        {
+            Debug.Log("There is not base in potion!!!");
+            return;
+        }
+
+        currentPotion.antyAllergicIngredient = true;
+    }
 }

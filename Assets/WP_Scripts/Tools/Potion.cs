@@ -6,4 +6,6 @@ public class Potion
 
     public Ingredient firstIngredient;
     public Ingredient secondIngredient;
+
+    public bool antyAllergicIngredient = false;
 }

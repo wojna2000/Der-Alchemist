@@ -77,6 +77,9 @@ public class ClientScript : MonoBehaviour
         //checking alergies
         AlergiesCheck(potion);
 
+        //after allergies test we are chcecking that player add antiallergens
+        if (potion.antyAllergicIngredient == true) alergicReaction = false;
+
         if (!BaseCheck(potion))
         {
             alergicReaction = true;
