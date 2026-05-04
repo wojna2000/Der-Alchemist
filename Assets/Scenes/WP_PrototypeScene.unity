@@ -2006,7 +2006,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ClientManager
   dayClientsLists:
   - dailyClients:
-    - {fileID: 11400000, guid: ec562aa31cc1dff4f8a7670e4e026fc1, type: 2}
+    - {fileID: 11400000, guid: fab97749d4da2994e8220eda63cb0758, type: 2}
     - {fileID: 11400000, guid: d1f4876d0ddaece45bc4525b0c3e78c1, type: 2}
   - dailyClients:
     - {fileID: 11400000, guid: d1f4876d0ddaece45bc4525b0c3e78c1, type: 2}
