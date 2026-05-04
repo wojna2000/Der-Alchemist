@@ -17,9 +17,10 @@ MonoBehaviour:
   designeNotes: 
   basicClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
   sadClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  clientIllnes: {fileID: 0}
   clientSymptoms:
   - {fileID: 11400000, guid: 2e6d518f800d98046851aaf0eaed090c, type: 2}
   - {fileID: 11400000, guid: c3577dd17984a4240adae4026f46aafb, type: 2}
   allergyForIngredients:
   - {fileID: 11400000, guid: 68e11fd0bf6e5d94e97170797ace7e37, type: 2}
-  dialogueKnotName: NPC_Test
+  dialogueKnotName: Test_NPC_2

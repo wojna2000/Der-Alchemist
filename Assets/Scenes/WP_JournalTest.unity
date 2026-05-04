@@ -119,6 +119,20 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!114 &341091018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc1515ab76e54f068e2f2207940fab32, type: 3}
+  m_Name: BasicInput/TABClicked
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionReference
+  m_Asset: {fileID: -944628639613478452, guid: ca46a95065da43c4aaa4843dd3288ee2, type: 3}
+  m_ActionId: 19eb09e7-d3b5-48e3-a5fb-eda95142446f
 --- !u!1 &691607174
 GameObject:
   m_ObjectHideFlags: 0
@@ -257,7 +271,7 @@ PrefabInstance:
     - target: {fileID: 3341784775891067596, guid: 40752b9bd007a6e448c3947bf30285f6, type: 3}
       propertyPath: OnTABClicked
       value: 
-      objectReference: {fileID: 923228616}
+      objectReference: {fileID: 341091018}
     - target: {fileID: 3341784775891067596, guid: 40752b9bd007a6e448c3947bf30285f6, type: 3}
       propertyPath: OnLeftClicked
       value: 
@@ -275,20 +289,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 40752b9bd007a6e448c3947bf30285f6, type: 3}
---- !u!114 &923228616
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fc1515ab76e54f068e2f2207940fab32, type: 3}
-  m_Name: BasicInput/TABClicked
-  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionReference
-  m_Asset: {fileID: -944628639613478452, guid: ca46a95065da43c4aaa4843dd3288ee2, type: 3}
-  m_ActionId: 19eb09e7-d3b5-48e3-a5fb-eda95142446f
 --- !u!114 &981068565
 MonoBehaviour:
   m_ObjectHideFlags: 0

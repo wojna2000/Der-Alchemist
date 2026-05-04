@@ -5,5 +5,5 @@ public enum IngredientsNamesEnum
     ElvishBerry = 1,
     BirchBark = 2,
     Bezoar = 3,
-    WildCherry = 4
+    WildCherry = 4,
 }
