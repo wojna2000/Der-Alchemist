@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 2513671093178909842}
   - component: {fileID: 396460390689103442}
   m_Layer: 0
-  m_Name: Skladnik 1
+  m_Name: Krwawnik Szkarlatny
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -86,7 +86,7 @@ SpriteRenderer:
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.9433962, g: 0.52954787, b: 0.52954787, a: 1}
+  m_Color: {r: 0.06341223, g: 0.24414027, b: 0.7075472, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -165,7 +165,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a05c9707967baf64a9131def17be425b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IngredientObject
-  ingredient: {fileID: 11400000, guid: 4446e72f316107646ad1c5748031bc54, type: 2}
+  ingredient: {fileID: 11400000, guid: b473f8f4e8d3d5046a14e83cbf50159f, type: 2}
 --- !u!50 &396460390689103442
 Rigidbody2D:
   serializedVersion: 5

@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 2844507385242101495}
   - component: {fileID: 6337027489969694855}
   m_Layer: 0
-  m_Name: Spawner Skladnik 4
+  m_Name: Spawner_PRP
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
