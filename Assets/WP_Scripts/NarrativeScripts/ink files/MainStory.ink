@@ -6,6 +6,7 @@ INCLUDE NPCs/Lizard_NPC_Standard.ink
 INCLUDE NPCs/Orc_NPC_Standard.ink
 INCLUDE NPCs/Elf_NPC_Standard.ink
 INCLUDE NPCs/Dwarf_NPC_Standard.ink
+INCLUDE NPCs/Halfling_NPC_Standard.ink
 
 
 === NPC_Test ===
