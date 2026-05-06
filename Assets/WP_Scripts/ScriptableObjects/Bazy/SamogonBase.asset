@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: cf0ec6f4b4d26874985bded7c553aa23, type: 3}
-  m_Name: WaterBase
+  m_Name: SamogonBase
   m_EditorClassIdentifier: Assembly-CSharp::LiquidBase
   baseName: Water
   baseDescription: {fileID: 0}
