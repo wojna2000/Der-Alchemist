@@ -1,6 +1,7 @@
 
 INCLUDE NPCs/Pijak_NPC.ink
 INCLUDE NPCs/Test_NPC_2.ink
+INCLUDE NPCs/Human_NPC_Standard.ink
 
 
 === NPC_Test ===
