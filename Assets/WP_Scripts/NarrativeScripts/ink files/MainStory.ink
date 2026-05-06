@@ -5,6 +5,7 @@ INCLUDE NPCs/Human_NPC_Standard.ink
 INCLUDE NPCs/Lizard_NPC_Standard.ink
 INCLUDE NPCs/Orc_NPC_Standard.ink
 INCLUDE NPCs/Elf_NPC_Standard.ink
+INCLUDE NPCs/Dwarf_NPC_Standard.ink
 
 
 === NPC_Test ===
