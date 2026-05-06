@@ -165,7 +165,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a05c9707967baf64a9131def17be425b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IngredientObject
-  ingredient: {fileID: 11400000, guid: 4446e72f316107646ad1c5748031bc54, type: 2}
+  ingredient: {fileID: 11400000, guid: b473f8f4e8d3d5046a14e83cbf50159f, type: 2}
 --- !u!50 &396460390689103442
 Rigidbody2D:
   serializedVersion: 5
