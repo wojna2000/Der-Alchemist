@@ -7,5 +7,6 @@ Odnotowuję niepokojące perturbacjue w moim błędniku oraz gwałtowną rewolt�
 * Czy masz jakieś uczulenia?
 Akt agresji biologicznej wywołują u mnie banany. -> Human_NPC_Standard_menu
 * Coś jeszcze?
-To wszystko, kłaniam się nisko.
+To wszystko, kłaniam się nisko. -> Human_NPC_Standard_menu
+* Wiem wszystko, biorę się do roboty.
 -> END

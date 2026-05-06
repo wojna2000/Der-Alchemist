@@ -7,5 +7,6 @@ W głowie mi ssssyczy. -> Lizard_NPC_Standard_menu
 * Czy masz jakieś uczulenia?
 Sssssrebro. -> Lizard_NPC_Standard_menu
 * Coś jeszcze?
-Non sssstop mnie czyśśśści.
+Non sssstop mnie czyśśśści. -> Lizard_NPC_Standard_menu
+* Wiem wszystko, biorę się do roboty.
 -> END

@@ -7,5 +7,6 @@ Krew pulsuje jak przed bitwą. -> Dwarf_NPC_Standard_menu
 * Czy masz jakieś uczulenia?
 Ino po jagodach dostaję wysypki. -> Dwarf_NPC_Standard_menu
 * Coś jeszcze?
-Ano, czuję jakby mi w łeb kilofem dano.
+Ano, czuję jakby mi w łeb kilofem dano. -> Dwarf_NPC_Standard_menu
+* Wiem wszystko, biorę się do roboty.
 -> END
