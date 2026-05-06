@@ -57,10 +57,23 @@ public class ClientScript : MonoBehaviour
         allSymptomesCured = true;
         partialCured = true;
 
-       clientSymptomsCuredNum = clientDataSO.clientSymptoms.Length; 
+       clientSymptomsCuredNum = clientDataSO.clientSymptoms.Length;
+        if (clientDataSO.clientIllnes != null || potion.liquidBase.thirdBase == true)
+        {
+            if (potion.liquidBase.thirdBase == true)
+            {
+                Debug.Log("Sprawdzam 3 bazê");
+                ThirdBaseCheck(potion);
+                return;
+            }
+            else
+            {
+                allSymptomesCured = false;
+            }
+        }
 
         //Checking for all symptomes, are they cured by potion ingredients
-        foreach(var symptom in clientDataSO.clientSymptoms)
+        foreach (var symptom in clientDataSO.clientSymptoms)
         {
             if(!IngredientCheck(symptom, potion))
             {
@@ -78,31 +91,29 @@ public class ClientScript : MonoBehaviour
         AlergiesCheck(potion);
 
         //after allergies test we are chcecking that player add antiallergens
-        if (potion.antyAllergicIngredient == true) alergicReaction = false;
+        if (potion.antyAllergicIngredient == true)
+        {
+            alergicReaction = false;
+            Debug.Log("Wykryto antyalergen");
+        }
 
         if (!BaseCheck(potion))
         {
             alergicReaction = true;
             Debug.Log("Wykryto Alergiê z baz¹!!!");
         }
-
-        if (clientDataSO.clientIllnes != null)
-        {
-            if (potion.liquidBase.thirdBase == true)
-            {
-                ThirdBaseCheck(potion);
-            }
-            else
-            {
-                allSymptomesCured = false;
-            }
-        }
+ 
 
         if (( !allSymptomesCured && clientSymptomsCuredNum < clientDataSO.clientSymptoms.Length - partialCureMarginOfError) || clientSymptomsCuredNum <= 0)//Checks partial cured condition
         {
             partialCured = false;
         }
 
+        ClientOutcome();
+    }
+
+    void ClientOutcome()
+    {
         if (fatalMistake)
         {
             ClientFatalMistake.Invoke();
@@ -111,7 +122,7 @@ public class ClientScript : MonoBehaviour
         {
             ClientCured.Invoke();
         }
-        else if((allSymptomesCured && alergicReaction) || partialCured )
+        else if ((allSymptomesCured && alergicReaction) || partialCured)
         {
             ClientHalfCured.Invoke();
         }
@@ -121,7 +132,6 @@ public class ClientScript : MonoBehaviour
         }
         ClientManager.Instance.clientsEvents.ClientFinished();
     }
-
     //Function checks are ingredient cureing symptoms
     bool IngredientCheck(Symptom symptomToCheck, Potion potion)
     {
@@ -179,6 +189,19 @@ public class ClientScript : MonoBehaviour
 
     void ThirdBaseCheck (Potion potion)
     {
+        if (clientDataSO.clientIllnes == null)
+        {
+            allSymptomesCured = false;
+            partialCured = false;
+            fatalMistake = false;
+
+            foreach (var symptom in clientDataSO.clientSymptoms)
+            {
+                if(symptom.fatalSymptom == true) fatalMistake = true;
+                ClientOutcome();
+                return;
+            }
+        }
         bool healed = true;
         foreach (var ingerdient in clientDataSO.clientIllnes.remedyIngredients)
         {
@@ -198,6 +221,7 @@ public class ClientScript : MonoBehaviour
             allSymptomesCured = false;
             if (clientDataSO.clientIllnes.ilnessFatal) fatalMistake = true;
         }
+        ClientOutcome();
         
     }
     

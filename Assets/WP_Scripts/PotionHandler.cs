@@ -1,3 +1,4 @@
+using FMODUnity;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -8,10 +9,13 @@ public class PotionHandler : MonoBehaviour
 
     public UnityEvent<Potion> PotionGive;
 
+    [Header("Domyœlne opcje, czyli puste")]
     [SerializeField] private Ingredient defaultIngredient;
     [SerializeField] private LiquidBase defaultBase;
 
     [SerializeField] Sprite[] handlerSprites;
+
+    [SerializeField] EventReference testSound;
 
     SpriteRenderer handlerSpriteRenderer;
 
@@ -101,6 +105,7 @@ public class PotionHandler : MonoBehaviour
         {
             AddIngredient(ingredientObject.ingredient);
             Destroy(ingredientObject.gameObject);
+            AudioManager.Instance.PlayOneShotSFX(testSound);
         }
     }
 
