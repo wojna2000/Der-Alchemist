@@ -9,6 +9,11 @@ public class IngredientStock
     [SerializeField] int startStockAmount;
     [HideInInspector] public int currentStockAmount;
 
+
+    void Start()
+    {
+        currentStockAmount = startStockAmount;
+    }
     public void ChangeStockAmount(int amount)
     {
         currentStockAmount += amount;
