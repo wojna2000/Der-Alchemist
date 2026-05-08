@@ -30,8 +30,18 @@ public class ResourcesManager : MonoBehaviour
         }
     }
 
-    public void BuyIngredient()
+    public void BuyIngredient(Ingredient ingredient)
     {
-
+        if (ingredient.currentPrize <= playerMoney)
+        {
+            playerMoney -= ingredient.currentPrize;
+            foreach (var stock in ingredientStocks)
+            {
+                if (stock.ingredient ==  ingredient)
+                {
+                    stock.currentStockAmount++;
+                }
+            }
+        }
     }
 }

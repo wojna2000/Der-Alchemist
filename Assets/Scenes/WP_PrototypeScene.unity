@@ -1517,6 +1517,9 @@ MonoBehaviour:
   - ingredient: {fileID: 11400000, guid: 06681d6efd5d46642819c57802781e46, type: 2}
     startStockAmount: 10
     currentStockAmount: 0
+  - ingredient: {fileID: 11400000, guid: 4446e72f316107646ad1c5748031bc54, type: 2}
+    startStockAmount: 1000
+    currentStockAmount: 0
 --- !u!1 &690007751
 GameObject:
   m_ObjectHideFlags: 0
