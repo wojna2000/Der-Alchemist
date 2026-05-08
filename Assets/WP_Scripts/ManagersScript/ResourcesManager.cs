@@ -29,4 +29,9 @@ public class ResourcesManager : MonoBehaviour
             stock.SetAmount();
         }
     }
+
+    public void BuyIngredient()
+    {
+
+    }
 }
