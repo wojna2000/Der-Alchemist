@@ -23,5 +23,10 @@ public class ResourcesManager : MonoBehaviour
     private void Start()
     {
         playerMoney = playerMoneyOnStart;
+
+        foreach (var stock in ingredientStocks)
+        {
+            stock.SetAmount();
+        }
     }
 }
