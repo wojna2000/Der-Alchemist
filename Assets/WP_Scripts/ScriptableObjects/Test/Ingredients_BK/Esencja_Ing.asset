@@ -10,9 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: efd9d811f262d814ea662e2084d6fd66, type: 3}
-  m_Name: WildCherry_ing
+  m_Name: Esencja_Ing
   m_EditorClassIdentifier: Assembly-CSharp::Ingredient
-  ingredientName: 4
-  startingPrize: 0
+  ingredientName: 2
   ingredientDescription: {fileID: 0}
   designNotes: 

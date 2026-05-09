@@ -22,5 +22,5 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 2e6d518f800d98046851aaf0eaed090c, type: 2}
   - {fileID: 11400000, guid: c3577dd17984a4240adae4026f46aafb, type: 2}
   allergyForIngredients:
-  - {fileID: 11400000, guid: 68e11fd0bf6e5d94e97170797ace7e37, type: 2}
-  dialogueKnotName: Test_NPC_2
+  - {fileID: 11400000, guid: 4b3b4200f5ac6394e8b7a8b72d4070b7, type: 2}
+  dialogueKnotName: Lizard_NPC_Standard

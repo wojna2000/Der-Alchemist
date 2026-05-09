@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 2513671093178909842}
   - component: {fileID: 396460390689103442}
   m_Layer: 0
-  m_Name: Skladnik 2
+  m_Name: Esencja Natury
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -165,7 +165,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a05c9707967baf64a9131def17be425b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IngredientObject
-  ingredient: {fileID: 11400000, guid: 4b3b4200f5ac6394e8b7a8b72d4070b7, type: 2}
+  ingredient: {fileID: 11400000, guid: 4446e72f316107646ad1c5748031bc54, type: 2}
 --- !u!50 &396460390689103442
 Rigidbody2D:
   serializedVersion: 5
