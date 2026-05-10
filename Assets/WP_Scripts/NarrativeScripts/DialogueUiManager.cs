@@ -82,7 +82,7 @@ public class DialogueUiManager : MonoBehaviour
 
             NarrativeManager.Instance.dialogueEventManager.ChoiceDialogue(choices);
         }
-        else
+        if(story.canContinue == false && story.currentChoices.Count <= 0)
         {
             GameStatesManager.gameState = GameState.PotionMaking;
             StartCoroutine(WaitForPotionGive());

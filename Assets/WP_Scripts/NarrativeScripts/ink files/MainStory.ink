@@ -21,8 +21,7 @@ I need help! Can you help me?
 *Tell me something about you?
     What do you want to know ->menu2
 * Ok I know everything what I need!!
-
-    -> END
+Great thank you in advanced. -> END
 
 =menu2
 *How old are you? 
