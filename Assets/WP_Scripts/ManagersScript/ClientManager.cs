@@ -1,4 +1,6 @@
 using UnityEngine;
+using UnityEngine.Events;
+
 public class ClientManager : MonoBehaviour
 {
 
@@ -9,6 +11,8 @@ public class ClientManager : MonoBehaviour
     int clientNumIndex = 0;
 
     [SerializeField] DayClientsList[] dayClientsLists;
+
+    public UnityEvent onNextDay;
     
     void Awake()
     {
@@ -47,6 +51,10 @@ public class ClientManager : MonoBehaviour
         {
             Debug.Log("That was last client, game restarted!!!");
             dayIndex = 0;
+        }
+        else
+        {
+            onNextDay.Invoke();
         }
     }
 
