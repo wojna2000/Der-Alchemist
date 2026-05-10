@@ -1,5 +1,4 @@
 using UnityEngine;
-
 public class ClientManager : MonoBehaviour
 {
 
@@ -44,7 +43,7 @@ public class ClientManager : MonoBehaviour
     {
         dayIndex++;
         clientNumIndex = 0;
-        if(dayIndex >= dayClientsLists.Length)
+        if (dayIndex >= dayClientsLists.Length)
         {
             Debug.Log("That was last client, game restarted!!!");
             dayIndex = 0;
