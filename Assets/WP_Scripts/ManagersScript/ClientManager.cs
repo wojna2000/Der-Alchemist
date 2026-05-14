@@ -40,7 +40,7 @@ public class ClientManager : MonoBehaviour
     void NextClient()
     {
         clientNumIndex++;
-        if (clientNumIndex >= dayClientsLists[dayIndex].dailyClients.Length) NextDay();
+        if (clientNumIndex >= dayClientsLists[dayIndex].dailyClients.Count) NextDay();
         clientsEvents.NextClientData(dayClientsLists[dayIndex].dailyClients[clientNumIndex]);
     }
     void NextDay()

@@ -90,12 +90,6 @@ public class ClientScript : MonoBehaviour
         //checking alergies
         AlergiesCheck(potion);
 
-        //after allergies test we are chcecking that player add antiallergens
-        if (potion.antyAllergicIngredient == true)
-        {
-            alergicReaction = false;
-            Debug.Log("Wykryto antyalergen");
-        }
 
         if (!BaseCheck(potion))
         {
@@ -172,17 +166,22 @@ public class ClientScript : MonoBehaviour
 
     void AlergiesCheck(Potion potion)
     {
-        foreach (var alergic in clientDataSO.allergyForIngredients)
+        foreach (var allergie in clientDataSO.clientAllergies)
         {
-            if (potion.firstIngredient == alergic)
+            if (allergie.crossIngredient == potion.firstIngredient || allergie.crossIngredient == potion.secondIngredient)
             {
-                alergicReaction = true;
-                Debug.Log("Wykryto alergie na:" + potion.firstIngredient.ingredientName);
-            }
-            if (potion.secondIngredient == alergic)
-            {
-                alergicReaction = true;
-                Debug.Log("Wykryto alergie na:" + potion.secondIngredient.ingredientName);
+                if (allergie.antyAllergen == 1)
+                {
+                    if (potion.firstAntyAllergicIngredient != true) alergicReaction = true;
+                }
+                if (allergie.antyAllergen == 2)
+                {
+                    if(potion.secondAntyAllergicIngredient != true) alergicReaction = true;
+                }
+                if (allergie.antyAllergen == 3)
+                {
+                    if(potion.thirdAntyAllergicIngredient != true) alergicReaction = true;
+                }
             }
         }
     }

@@ -1,4 +1,5 @@
 using FMODUnity;
+using TMPro.Examples;
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -120,7 +121,7 @@ public class PotionHandler : MonoBehaviour
         currentPotion.liquidBase = newBase;
     }
 
-    public void GiveAntyAlergic()
+    public void GiveAntyAlergic(int index)
     {
         if (GameStatesManager.gameState != GameState.PotionMaking)
         {
@@ -132,7 +133,22 @@ public class PotionHandler : MonoBehaviour
             Debug.Log("There is not base in potion!!!");
             return;
         }
-
-        currentPotion.antyAllergicIngredient = true;
+        if (index > 3 || index < 1)
+        {
+            Debug.Log("Index of antyAllergicIngredient is wrong!!!");
+            return;
+        }
+        if (index == 1)
+        {
+            currentPotion.firstAntyAllergicIngredient = true;
+        }
+        else if(index == 2)
+        {
+            currentPotion.secondAntyAllergicIngredient = true;
+        }
+        else if (index == 3)
+        {
+            currentPotion.thirdAntyAllergicIngredient = true;
+        }
     }
 }
