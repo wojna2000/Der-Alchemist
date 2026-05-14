@@ -57,7 +57,7 @@ public class ClientScript : MonoBehaviour
         allSymptomesCured = true;
         partialCured = true;
 
-       clientSymptomsCuredNum = clientDataSO.clientSymptoms.Length;
+        clientSymptomsCuredNum = clientDataSO.clientSymptoms.Length;
         if (clientDataSO.clientIllnes != null || potion.liquidBase.thirdBase == true)
         {
             if (potion.liquidBase.thirdBase == true)
@@ -75,7 +75,7 @@ public class ClientScript : MonoBehaviour
         //Checking for all symptomes, are they cured by potion ingredients
         foreach (var symptom in clientDataSO.clientSymptoms)
         {
-            if(!IngredientCheck(symptom, potion))
+            if (!IngredientCheck(symptom, potion))
             {
                 allSymptomesCured = false;
                 //This number is needed to know how many symptoms are cured.
@@ -84,12 +84,12 @@ public class ClientScript : MonoBehaviour
                 {
                     fatalMistake = true;
                 }
-                
+
             }
         }
         //checking alergies
         AlergiesCheck(potion);
-
+        if (alergicReaction) Debug.Log("Wykryto Alergie!!!");
 
         if (!BaseCheck(potion))
         {

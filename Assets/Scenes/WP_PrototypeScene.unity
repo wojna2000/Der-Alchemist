@@ -2063,6 +2063,9 @@ MonoBehaviour:
   - ingredient: {fileID: 11400000, guid: 4446e72f316107646ad1c5748031bc54, type: 2}
     startStockAmount: 1000
     currentStockAmount: 0
+  - ingredient: {fileID: 11400000, guid: b473f8f4e8d3d5046a14e83cbf50159f, type: 2}
+    startStockAmount: 1000
+    currentStockAmount: 0
 --- !u!1 &690007751
 GameObject:
   m_ObjectHideFlags: 0
@@ -2596,6 +2599,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ClientManager
   dayClientsLists:
   - dailyClients:
+    - {fileID: 11400000, guid: c8c1baaafe307e24ca290ef1668432ab, type: 2}
     - {fileID: 11400000, guid: ec562aa31cc1dff4f8a7670e4e026fc1, type: 2}
     - {fileID: 11400000, guid: d1f4876d0ddaece45bc4525b0c3e78c1, type: 2}
   - dailyClients:
@@ -6425,6 +6429,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 869088709630415105, guid: d85beb564b9e156468d88b3075a2679c, type: 3}
+      propertyPath: ingredientPrefab
+      value: 
+      objectReference: {fileID: 8498754131183269724, guid: 1ffd05a4162567646afb4b8d7720e24c, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
