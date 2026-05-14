@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef31e461d3f9144458f4579628b7d5d4, type: 3}
   m_Name: Orc_Straw_Prof
   m_EditorClassIdentifier: Assembly-CSharp::Allergy
-  nameAllergy: 4
+  nameAllergy: 1
   crossIngredient: {fileID: 11400000, guid: b473f8f4e8d3d5046a14e83cbf50159f, type: 2}
   race: 2
   antyAllergen: 1

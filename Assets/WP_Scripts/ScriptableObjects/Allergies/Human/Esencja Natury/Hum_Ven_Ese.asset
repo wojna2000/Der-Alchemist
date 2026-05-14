@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef31e461d3f9144458f4579628b7d5d4, type: 3}
   m_Name: Hum_Ven_Ese
   m_EditorClassIdentifier: Assembly-CSharp::Allergy
-  nameAllergy: 4
+  nameAllergy: 3
   crossIngredient: {fileID: 11400000, guid: 4446e72f316107646ad1c5748031bc54, type: 2}
   race: 1
   antyAllergen: 1
