@@ -14,7 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Symptom
   symptomName: Cough
   symptomDescription: {fileID: 0}
-  designNotes: I have the shakes | I'm trembling all over | Can't stop shivering
-    | I've got the chills | I'm quivering
+  designNotes: 
   remedyIngredients: 03000000
   fatalSymptom: 0

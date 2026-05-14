@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a41c01dd1d6e263459dce99110d784b7, type: 3}
   m_Name: Rash_Sympt
   m_EditorClassIdentifier: Assembly-CSharp::Symptom
-  symptomName: High blood pressure
+  symptomName: Rash
   symptomDescription: {fileID: 0}
   designNotes: 
   remedyIngredients: 02000000

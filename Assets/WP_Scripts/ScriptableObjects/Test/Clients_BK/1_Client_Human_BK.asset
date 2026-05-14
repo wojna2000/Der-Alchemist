@@ -21,5 +21,6 @@ MonoBehaviour:
   clientSymptoms:
   - {fileID: 11400000, guid: 092899a5070ee2f4e9eaa825104b6a25, type: 2}
   - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
-  clientAllergies: []
+  clientAllergies:
+  - {fileID: 11400000, guid: ef1e47c052f469947852cf0a031de937, type: 2}
   dialogueKnotName: Human_NPC_Standard

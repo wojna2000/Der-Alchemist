@@ -21,6 +21,7 @@ MonoBehaviour:
   clientSymptoms:
   - {fileID: 11400000, guid: 14a64a42798ae014a9f649aa6a27187f, type: 2}
   - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
-  allergyForIngredients:
-  - {fileID: 11400000, guid: b473f8f4e8d3d5046a14e83cbf50159f, type: 2}
+  clientAllergies:
+  - {fileID: 11400000, guid: cd208597e2e892e40866bb026b029710, type: 2}
+  - {fileID: 11400000, guid: ee03f45636d3fc6438d463b58e2382ec, type: 2}
   dialogueKnotName: Orc_NPC_Standard
