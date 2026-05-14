@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ef31e461d3f9144458f4579628b7d5d4, type: 3}
-  m_Name: Hum_Dus_Ven
+  m_Name: Hum_Ven_Pior
   m_EditorClassIdentifier: Assembly-CSharp::Allergy
   nameAllergy: 4
-  crossIngredient: {fileID: 11400000, guid: 4446e72f316107646ad1c5748031bc54, type: 2}
+  crossIngredient: {fileID: 11400000, guid: e44e92d5d4bb4a84e82cf6e3e3c850f8, type: 2}
   race: 1
-  antyAllergen: 1
+  antyAllergen: 3
