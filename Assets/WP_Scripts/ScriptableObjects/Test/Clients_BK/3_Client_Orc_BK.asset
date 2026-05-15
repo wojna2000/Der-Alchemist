@@ -17,11 +17,9 @@ MonoBehaviour:
   designeNotes: 
   basicClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
   sadClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
-  clientIllnes: {fileID: 0}
-  clientSymptoms:
-  - {fileID: 11400000, guid: 14a64a42798ae014a9f649aa6a27187f, type: 2}
-  - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
+  clientIllnes: {fileID: 11400000, guid: 12a15dda628221b43b2b8058ee44a3fb, type: 2}
+  clientSymptoms: []
   clientAllergies:
   - {fileID: 11400000, guid: cd208597e2e892e40866bb026b029710, type: 2}
-  - {fileID: 11400000, guid: ee03f45636d3fc6438d463b58e2382ec, type: 2}
+  - {fileID: 11400000, guid: a09985fd91a212f44a4a89d21482a49a, type: 2}
   dialogueKnotName: Orc_NPC_Standard
