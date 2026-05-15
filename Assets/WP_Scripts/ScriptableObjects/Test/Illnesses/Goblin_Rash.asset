@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8113380f10188e74caf7a77bdd8dbe1c, type: 3}
+  m_Name: Goblin_Rash
+  m_EditorClassIdentifier: Assembly-CSharp::Illness
+  ilnessName: Gobilinia Wysypka
+  designNotes: "Przyk\u0142adowy 3ci symptom - ekscytacja na widok z\u0142ota (no
+    bo gobliny kochaj\u0105 z\u0142oto), ale oczywi\u015Bcie mo\u017Cecie wymy\u015Bli\u0107
+    inny jako narracja :) "
+  remedyIngredients: 0100000002000000
+  illnessSymptoms:
+  - {fileID: 11400000, guid: bec5e3994a9a5f94582a4832ee7f4a80, type: 2}
+  - {fileID: 11400000, guid: 36c9500a0fd416a40935838f766c8940, type: 2}
+  ilnessFatal: 0
