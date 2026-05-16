@@ -21,6 +21,7 @@ MonoBehaviour:
   clientSymptoms:
   - {fileID: 11400000, guid: 2e6d518f800d98046851aaf0eaed090c, type: 2}
   - {fileID: 11400000, guid: c3577dd17984a4240adae4026f46aafb, type: 2}
-  allergyForIngredients:
-  - {fileID: 11400000, guid: 4b3b4200f5ac6394e8b7a8b72d4070b7, type: 2}
+  clientAllergies:
+  - {fileID: 11400000, guid: 575ccfe46c11ca44b90923fb06d55e42, type: 2}
+  - {fileID: 11400000, guid: 0f05ad32366e1d147bc8ca64a1ca0343, type: 2}
   dialogueKnotName: Lizard_NPC_Standard

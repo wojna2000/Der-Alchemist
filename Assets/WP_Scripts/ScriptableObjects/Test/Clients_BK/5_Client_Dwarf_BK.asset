@@ -21,6 +21,5 @@ MonoBehaviour:
   clientSymptoms:
   - {fileID: 11400000, guid: bec5e3994a9a5f94582a4832ee7f4a80, type: 2}
   - {fileID: 11400000, guid: 2e6d518f800d98046851aaf0eaed090c, type: 2}
-  allergyForIngredients:
-  - {fileID: 11400000, guid: e44e92d5d4bb4a84e82cf6e3e3c850f8, type: 2}
+  clientAllergies: []
   dialogueKnotName: Dwarf_NPC_Standard

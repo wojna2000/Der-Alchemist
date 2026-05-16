@@ -10,10 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a41c01dd1d6e263459dce99110d784b7, type: 3}
-  m_Name: High_blood_pressure_Sympt
+  m_Name: Cough_Sympt
   m_EditorClassIdentifier: Assembly-CSharp::Symptom
-  symptomName: High blood pressure
+  symptomName: Cough
   symptomDescription: {fileID: 0}
   designNotes: 
-  remedyIngredients: 02000000
+  remedyIngredients: 03000000
   fatalSymptom: 0
