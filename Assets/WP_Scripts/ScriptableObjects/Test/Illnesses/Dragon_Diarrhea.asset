@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8113380f10188e74caf7a77bdd8dbe1c, type: 3}
+  m_Name: Dragon_Diarrhea
+  m_EditorClassIdentifier: Assembly-CSharp::Illness
+  ilnessName: Smocza sraczka
+  designNotes: "Przyk\u0142adowy 3ci symptom - uczucie palenia przy oddychaniu (w
+    sensie takie jak masz jak zjesz ostr\u0105 papryczk\u0119, no bo w ko\u0144cu
+    smocza), ale oczywi\u015Bcie mo\u017Cecie wymy\u015Bli\u0107 inny jako narracja
+    :)\nPytanie do Wojtasa - chyba nie ma potrzeby tworzenia tego 3ciego objawu jako
+    scriptable objectu? Skoro to baza ma leczy\u0107 chorob\u0119, je\u015Bli bym
+    stworzy\u0142 no to musia\u0142bym przypisa\u0107 jaki\u015B sk\u0142adnik, kt\xF3ry
+    go leczy, bo nie da si\u0119 wybra\u0107 bazy z listy remedies. Tylko czy mamy
+    na to check w kodzie zaimplementowany? Bo obecnie nie widz\u0119 r\xF3\u017Cnicy
+    czy podam pacjentowi mikstur\u0119 z Pi\xF3rem i Krwawnikiem i zwyk\u0142\u0105
+    baz\u0105 lub 3ci\u0105 baz\u0105. "
+  remedyIngredients: 0400000003000000
+  illnessSymptoms:
+  - {fileID: 11400000, guid: c3577dd17984a4240adae4026f46aafb, type: 2}
+  - {fileID: 11400000, guid: 092899a5070ee2f4e9eaa825104b6a25, type: 2}
+  ilnessFatal: 0

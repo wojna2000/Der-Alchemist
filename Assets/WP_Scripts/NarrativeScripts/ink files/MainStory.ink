@@ -1,5 +1,12 @@
 
 INCLUDE NPCs/Pijak_NPC.ink
+INCLUDE NPCs/Test_NPC_2.ink
+INCLUDE NPCs/Human_NPC_Standard.ink
+INCLUDE NPCs/Lizard_NPC_Standard.ink
+INCLUDE NPCs/Orc_NPC_Standard.ink
+INCLUDE NPCs/Elf_NPC_Standard.ink
+INCLUDE NPCs/Dwarf_NPC_Standard.ink
+INCLUDE NPCs/Halfling_NPC_Standard.ink
 
 
 === NPC_Test ===
@@ -14,8 +21,7 @@ I need help! Can you help me?
 *Tell me something about you?
     What do you want to know ->menu2
 * Ok I know everything what I need!!
-
-    -> END
+Great thank you in advanced. -> END
 
 =menu2
 *How old are you? 

@@ -23,5 +23,25 @@ public class ResourcesManager : MonoBehaviour
     private void Start()
     {
         playerMoney = playerMoneyOnStart;
+
+        foreach (var stock in ingredientStocks)
+        {
+            stock.SetAmount();
+        }
+    }
+
+    public void BuyIngredient(Ingredient ingredient)
+    {
+        if (ingredient.currentPrize <= playerMoney)
+        {
+            playerMoney -= ingredient.currentPrize;
+            foreach (var stock in ingredientStocks)
+            {
+                if (stock.ingredient ==  ingredient)
+                {
+                    stock.currentStockAmount++;
+                }
+            }
+        }
     }
 }

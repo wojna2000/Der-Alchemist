@@ -57,12 +57,25 @@ public class ClientScript : MonoBehaviour
         allSymptomesCured = true;
         partialCured = true;
 
-       clientSymptomsCuredNum = clientDataSO.clientSymptoms.Length; 
+        clientSymptomsCuredNum = clientDataSO.clientSymptoms.Length;
+        if (clientDataSO.clientIllnes != null || potion.liquidBase.thirdBase == true)
+        {
+            if (potion.liquidBase.thirdBase == true)
+            {
+                Debug.Log("Sprawdzam 3 bazê");
+                ThirdBaseCheck(potion);
+                return;
+            }
+            else
+            {
+                allSymptomesCured = false;
+            }
+        }
 
         //Checking for all symptomes, are they cured by potion ingredients
-        foreach(var symptom in clientDataSO.clientSymptoms)
+        foreach (var symptom in clientDataSO.clientSymptoms)
         {
-            if(!IngredientCheck(symptom, potion))
+            if (!IngredientCheck(symptom, potion))
             {
                 allSymptomesCured = false;
                 //This number is needed to know how many symptoms are cured.
@@ -71,38 +84,30 @@ public class ClientScript : MonoBehaviour
                 {
                     fatalMistake = true;
                 }
-                
+
             }
         }
         //checking alergies
         AlergiesCheck(potion);
-
-        //after allergies test we are chcecking that player add antiallergens
-        if (potion.antyAllergicIngredient == true) alergicReaction = false;
+        if (alergicReaction) Debug.Log("Wykryto Alergie!!!");
 
         if (!BaseCheck(potion))
         {
             alergicReaction = true;
             Debug.Log("Wykryto Alergiê z baz¹!!!");
         }
-
-        if (clientDataSO.clientIllnes != null)
-        {
-            if (potion.liquidBase.thirdBase == true)
-            {
-                ThirdBaseCheck(potion);
-            }
-            else
-            {
-                allSymptomesCured = false;
-            }
-        }
+ 
 
         if (( !allSymptomesCured && clientSymptomsCuredNum < clientDataSO.clientSymptoms.Length - partialCureMarginOfError) || clientSymptomsCuredNum <= 0)//Checks partial cured condition
         {
             partialCured = false;
         }
 
+        ClientOutcome();
+    }
+
+    void ClientOutcome()
+    {
         if (fatalMistake)
         {
             ClientFatalMistake.Invoke();
@@ -111,7 +116,7 @@ public class ClientScript : MonoBehaviour
         {
             ClientCured.Invoke();
         }
-        else if((allSymptomesCured && alergicReaction) || partialCured )
+        else if ((allSymptomesCured && alergicReaction) || partialCured)
         {
             ClientHalfCured.Invoke();
         }
@@ -121,7 +126,6 @@ public class ClientScript : MonoBehaviour
         }
         ClientManager.Instance.clientsEvents.ClientFinished();
     }
-
     //Function checks are ingredient cureing symptoms
     bool IngredientCheck(Symptom symptomToCheck, Potion potion)
     {
@@ -162,23 +166,41 @@ public class ClientScript : MonoBehaviour
 
     void AlergiesCheck(Potion potion)
     {
-        foreach (var alergic in clientDataSO.allergyForIngredients)
+        foreach (var allergie in clientDataSO.clientAllergies)
         {
-            if (potion.firstIngredient == alergic)
+            if (allergie.crossIngredient == potion.firstIngredient || allergie.crossIngredient == potion.secondIngredient)
             {
-                alergicReaction = true;
-                Debug.Log("Wykryto alergie na:" + potion.firstIngredient.ingredientName);
-            }
-            if (potion.secondIngredient == alergic)
-            {
-                alergicReaction = true;
-                Debug.Log("Wykryto alergie na:" + potion.secondIngredient.ingredientName);
+                if (allergie.antyAllergen == 1)
+                {
+                    if (potion.firstAntyAllergicIngredient != true) alergicReaction = true;
+                }
+                if (allergie.antyAllergen == 2)
+                {
+                    if(potion.secondAntyAllergicIngredient != true) alergicReaction = true;
+                }
+                if (allergie.antyAllergen == 3)
+                {
+                    if(potion.thirdAntyAllergicIngredient != true) alergicReaction = true;
+                }
             }
         }
     }
 
     void ThirdBaseCheck (Potion potion)
     {
+        if (clientDataSO.clientIllnes == null)
+        {
+            allSymptomesCured = false;
+            partialCured = false;
+            fatalMistake = false;
+
+            foreach (var symptom in clientDataSO.clientSymptoms)
+            {
+                if(symptom.fatalSymptom == true) fatalMistake = true;
+                ClientOutcome();
+                return;
+            }
+        }
         bool healed = true;
         foreach (var ingerdient in clientDataSO.clientIllnes.remedyIngredients)
         {
@@ -198,6 +220,7 @@ public class ClientScript : MonoBehaviour
             allSymptomesCured = false;
             if (clientDataSO.clientIllnes.ilnessFatal) fatalMistake = true;
         }
+        ClientOutcome();
         
     }
     

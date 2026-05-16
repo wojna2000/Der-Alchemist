@@ -17,9 +17,10 @@ MonoBehaviour:
   designeNotes: "Szcz\u0119\u015B\u0107 Bo\u017Ce"
   basicClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
   sadClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  clientIllnes: {fileID: 0}
   clientSymptoms:
   - {fileID: 11400000, guid: 092899a5070ee2f4e9eaa825104b6a25, type: 2}
   - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
-  allergyForIngredients:
-  - {fileID: 11400000, guid: 68e11fd0bf6e5d94e97170797ace7e37, type: 2}
-  dialogueKnotName: NPC_Test
+  clientAllergies:
+  - {fileID: 11400000, guid: a2c0a38232b483c4c955b55ebd936b1e, type: 2}
+  dialogueKnotName: Human_NPC_Standard

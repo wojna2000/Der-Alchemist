@@ -15,7 +15,7 @@ public class Client : ScriptableObject
     [Header("Informacje o chorobie i alergiach")]
     public Illness clientIllnes;
     public Symptom[] clientSymptoms;
-    public Ingredient[] allergyForIngredients;
+    public Allergy[] clientAllergies;
 
     [Header("Informacje Narracyjne")]
     [SerializeField] string dialogueKnotName;

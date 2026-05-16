@@ -21,5 +21,6 @@ MonoBehaviour:
   clientSymptoms:
   - {fileID: 11400000, guid: 36cb4cfdb51dd934593b0fba39fadb18, type: 2}
   - {fileID: 11400000, guid: 96590cfb81197d148aa6b6af407dd7b6, type: 2}
-  allergyForIngredients: []
+  allergyForIngredients:
+  - {fileID: 11400000, guid: 68e11fd0bf6e5d94e97170797ace7e37, type: 2}
   dialogueKnotName: NPC_Test

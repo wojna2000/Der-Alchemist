@@ -2,8 +2,8 @@
 public enum IngredientsNamesEnum
 {
     None = 0,
-    ElvishBerry = 1,
-    BirchBark = 2,
-    Bezoar = 3,
-    WildCherry = 4
+    Profenim = 1,
+    Esencja_Natury = 2,
+    Krwawnik_Szkarlatny = 3,
+    Piora_Rajskiego_Ptaka = 4,
 }
