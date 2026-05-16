@@ -1717,7 +1717,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -593}
+  m_AnchoredPosition: {x: 0, y: -431.14}
   m_SizeDelta: {x: 1617.1938, y: 217.7232}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2841501201386792126
@@ -1748,7 +1748,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Lista chor\xF3b i cech dla nich charakterystycznych na kolejnej stronie"
+  m_text: "Pami\u0119taj, \u017Ce ci\u0119\u017Ckie choroby mo\u017Cna wyleczy\u0107
+    jedynie przy pomocy 3 bazy! Mo\u017Cesz jednak z\u0142agodzi\u0107 objawy podstawowe
+    u\u017Cywaj\u0105c w\u0142a\u015Bciwej bazy podstawowej plus sk\u0142adnik\xF3w
+    odpowiednich dla tych objaw\xF3w. "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
