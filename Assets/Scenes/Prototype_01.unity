@@ -2602,6 +2602,19 @@ PrefabInstance:
       propertyPath: m_Name
       value: JournalManager
       objectReference: {fileID: 0}
+    - target: {fileID: 5289105576908642437, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "W naturze organizmy \u017Cywe cz\u0119sto wchodz\u0105 w nieporz\u0105dane
+        reakcje z r\xF3\u017Cnymi substancjami. Wynika to z niekompatybilnych kom\xF3rek
+        organizmy kt\xF3re wchoodz\u0105 w szkodliw\u0105 fuzje z kom\xF3rkami substancji.\n\nW
+        trakcie wa\u017Cenia eliksir\xF3w niekt\xF3re sk\u0142adniki mog\u0105 spowodowa\u0107
+        krzy\u017Cow\u0105 reakcj\u0119 alergiczn\u0105, doprowadzaj\u0105c w ten
+        spos\xF3b do wyrz\u0105dzenia szkody w organi\u017Amie. Poni\u017Cej za\u0142\u0105czono
+        tabele pokazuj\u0105c\u0105 reakcje alergiczn\u0105 na wybrane sk\u0142adniki
+        w zale\u017Ano\u015Bci od rasy, oraz wyst\u0119powania alergii na dan\u0105
+        substancj\u0119. Zamieszczona jest r\xF3wnie\u017C informacja kt\xF3ry z
+        trzech znanych antyalergen\xF3w dzia\u0142a niweluj\u0105co na dane alergie."
+      objectReference: {fileID: 0}
     - target: {fileID: 6486786232049612321, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: -357.8933
