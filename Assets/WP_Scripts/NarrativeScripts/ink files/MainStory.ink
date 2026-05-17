@@ -8,7 +8,10 @@ INCLUDE NPCs/Elf_NPC_Standard.ink
 INCLUDE NPCs/Dwarf_NPC_Standard.ink
 INCLUDE NPCs/Halfling_NPC_Standard.ink
 INCLUDE NPCs/FirstPrototype/JohnWillington.ink
+INCLUDE NPCs/FirstPrototype/TomaszProblem.ink
 
+
+EXTERNAL StartEvent(eventName)
 
 === NPC_Test ===
 Hi, my stomach hurts, and I am dizzy!

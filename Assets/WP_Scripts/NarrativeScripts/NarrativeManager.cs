@@ -6,6 +6,7 @@ public class NarrativeManager : MonoBehaviour
     public static NarrativeManager Instance;
 
     public DialogueEventManager dialogueEventManager;
+    public INKEventsManager INKEventsManager;
 
     public INKFlagsTable[] flagsTablesofNPCs;
     public INKVarTable[] varsTablesofNPCs;

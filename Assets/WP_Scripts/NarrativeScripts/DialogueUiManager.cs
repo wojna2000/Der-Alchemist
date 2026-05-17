@@ -22,6 +22,13 @@ public class DialogueUiManager : MonoBehaviour
     {
         story = new Story(inkJson.text);
     }
+    private void Start()
+    {
+        story.BindExternalFunction("StartEvent", (string eventName) =>
+        {
+            NarrativeManager.Instance.INKEventsManager.TakeINKEvent(eventName);
+        });
+    }
     private void OnEnable()
     {
         NarrativeManager.Instance.dialogueEventManager.OnEnterDialogue += EnterDialogue;

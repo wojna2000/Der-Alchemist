@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Events;
+using System.Collections.Generic;
 
 public class ClientManager : MonoBehaviour
 {
@@ -9,7 +10,8 @@ public class ClientManager : MonoBehaviour
 
     int dayIndex = 0;
     int clientNumIndex = 0;
-
+    [SerializeField] List<Client> clientsToUsePool;
+    List<Client> clientsToUsePoolCurrentState;
     [SerializeField] DayClientsList[] dayClientsLists;
 
     public UnityEvent onNextDay;
@@ -25,6 +27,7 @@ public class ClientManager : MonoBehaviour
     }
     private void Start()
     {
+        clientsToUsePoolCurrentState = new List<Client>(clientsToUsePool);
         clientsEvents.NextClientData(dayClientsLists[dayIndex].dailyClients[clientNumIndex]);
     }
 
@@ -41,6 +44,7 @@ public class ClientManager : MonoBehaviour
     {
         clientNumIndex++;
         if (clientNumIndex >= dayClientsLists[dayIndex].dailyClients.Count) NextDay();
+        if (dayClientsLists[dayIndex].dailyClients[clientNumIndex] == null) TakeClientFromPool();
         clientsEvents.NextClientData(dayClientsLists[dayIndex].dailyClients[clientNumIndex]);
     }
     void NextDay()
@@ -57,5 +61,35 @@ public class ClientManager : MonoBehaviour
             onNextDay.Invoke();
         }
     }
+    void TakeClientFromPool()
+    {
+        if (clientsToUsePoolCurrentState.Count <= 0)
+        {
+            Debug.Log("Gracz zu¿y³ wszystkich klientów w pooli, trzeba zresetowaæ");
+            clientsToUsePoolCurrentState = new List<Client>(clientsToUsePool);
+        }
+        int index = Random.Range(0, clientsToUsePoolCurrentState.Count);
+        dayClientsLists[dayIndex].dailyClients[clientNumIndex] = clientsToUsePoolCurrentState[index];
+        clientsToUsePoolCurrentState.RemoveAt(index);
+    }
 
+   public void PutNextClientInQueue(Client clientData, int numDays)
+    {
+        int tempDay = dayIndex + numDays;
+        while (tempDay >= dayClientsLists.Length)
+        {
+            tempDay--;
+        }
+        if (tempDay == dayIndex) return;
+        for (int i = 0; i < dayClientsLists[tempDay].dailyClients.Count; i++)
+        {
+            if (dayClientsLists[tempDay].dailyClients[i] == null)
+            {
+                dayClientsLists[tempDay].dailyClients[i] = clientData;
+                return;
+            }
+        }
+        dayClientsLists[tempDay].dailyClients.Add(clientData);
+    }
+   
 }
