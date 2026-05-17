@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.Rendering;
+using System.Threading.Tasks;
 
 public class ClientScript : MonoBehaviour
 {
@@ -140,10 +141,13 @@ public class ClientScript : MonoBehaviour
         return false;
     }
 
-    public void GiveClientData(Client client)
+    public async void GiveClientData(Client client)
     {
         clientDataSO = client;
         Debug.Log("New Client Data has been given.");
+        //Poni¿sze funkcje s³u¿¹ jedynie do debugowania w prototypie, musz¹ zrobiæ wyjazd na póŸniejszym etapie produkcji!!!
+        await Task.Delay(3000);
+        PrototypeMenu.Instance.ShowText("New Clients is a " + clientDataSO.clientRace);
     }
 
     private bool BaseCheck(Potion potion)
