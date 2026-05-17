@@ -2161,8 +2161,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d7c84e01898a0d458d4b7934a0f2ae3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NarrativeManager
-  flagsTablesofNPCs: []
-  varsTablesofNPCs: []
+  INKEventsManager:
+    clientTestStage2: {fileID: 11400000, guid: 020a21b25191471429119d677cc6a2a1, type: 2}
+  flagsTablesofNPCs:
+  - NPCName: Test_Klient_Quest_Stage01
+    NPCiNKFlags:
+    - flagName: Test_Klient_Quest_firstTalk
+      flagValue: 0
+  varsTablesofNPCs:
+  - NPCName: Test_Klient_Quest_Stage01
+    NPCiNKVars:
+    - varName: Test_Klient_Quest_var
+      varValue: 2
 --- !u!114 &781630939
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5929,13 +5939,57 @@ PrefabInstance:
       value: ClientManager
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: dayClientsLists.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: clientsToUsePool.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: 'clientsToUsePool.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 419e6d90511870549966a70b97801ca3, type: 2}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: 'clientsToUsePool.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 31d5e13377754174aa2e761595ab9528, type: 2}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: 'clientsToUsePool.Array.data[2]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 419e6d90511870549966a70b97801ca3, type: 2}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: 'clientsToUsePool.Array.data[3]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 31d5e13377754174aa2e761595ab9528, type: 2}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: dayClientsLists.Array.data[0].dailyClients.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: dayClientsLists.Array.data[1].dailyClients.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[0]'
       value: 
-      objectReference: {fileID: 11400000, guid: 419e6d90511870549966a70b97801ca3, type: 2}
+      objectReference: {fileID: 11400000, guid: 020a21b25191471429119d677cc6a2a1, type: 2}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[1]'
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: 'dayClientsLists.Array.data[1].dailyClients.Array.data[0]'
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: 'dayClientsLists.Array.data[1].dailyClients.Array.data[1]'
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
       value: 1

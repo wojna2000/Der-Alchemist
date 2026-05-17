@@ -22,4 +22,4 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
   - {fileID: 11400000, guid: 14a64a42798ae014a9f649aa6a27187f, type: 2}
   clientAllergies: []
-  dialogueKnotName: 
+  dialogueKnotName: Tomasz_Problem_Start

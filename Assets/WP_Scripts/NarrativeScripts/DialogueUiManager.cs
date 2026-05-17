@@ -24,10 +24,7 @@ public class DialogueUiManager : MonoBehaviour
     }
     private void Start()
     {
-        story.BindExternalFunction("StartEvent", (string eventName) =>
-        {
-            NarrativeManager.Instance.INKEventsManager.TakeINKEvent(eventName);
-        });
+        BindINKAcrtions();
     }
     private void OnEnable()
     {
@@ -119,5 +116,12 @@ public class DialogueUiManager : MonoBehaviour
         proceedingClient = false;
     }
 
+    private void BindINKAcrtions()
+    {
+        story.BindExternalFunction("StartEvent", (string eventName) =>
+        {
+            NarrativeManager.Instance.INKEventsManager.TakeINKEvent(eventName);
+        });
+    }
   
 }

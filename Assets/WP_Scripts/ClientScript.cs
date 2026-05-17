@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 
 public class ClientScript : MonoBehaviour
 {
-    [SerializeField] Client clientDataSO;
+    public static Client clientDataSO { get; private set; }
 
     public UnityEvent ClientCured;
     public UnityEvent ClientFailed;
