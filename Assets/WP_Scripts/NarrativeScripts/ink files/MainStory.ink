@@ -7,6 +7,7 @@ INCLUDE NPCs/Orc_NPC_Standard.ink
 INCLUDE NPCs/Elf_NPC_Standard.ink
 INCLUDE NPCs/Dwarf_NPC_Standard.ink
 INCLUDE NPCs/Halfling_NPC_Standard.ink
+INCLUDE NPCs/FirstPrototype/JohnWillington.ink
 
 
 === NPC_Test ===
