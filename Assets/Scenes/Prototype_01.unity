@@ -691,7 +691,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Dzie\u0144 dobry\n\nJest nam bardzi mi\u0142o, \u017Ce uczestniczysz w
     tym super tajnym playte\u015Bcie Projektu \"Fasolka\".\n\nGierka ta w za\u0142o\u017Ceniu
-    ma pozwoli\u0107 wcieli\u015B si\u0119 graczowi w polowego alchemika, leczy\u0107
+    ma pozwoli\u0107 wcieli\u0107 si\u0119 graczowi w polowego alchemika, leczy\u0107
     rannych i chorych w celu zarobienia pieni\u0119dzy.\n\nMikstura sk\u0142ada si\u0119
     z jednej z 3 baz oraz dw\xF3ch sk\u0142adnik\xF3w. \nPAMI\u0118TAJ - mikstury
     mo\u017Cesz tworzy\u0107 dopiero po sko\u0144czeniu rozmowy z klientem. \nNajpierw
@@ -5932,6 +5932,10 @@ PrefabInstance:
       propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 419e6d90511870549966a70b97801ca3, type: 2}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
       value: 1
