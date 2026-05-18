@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54503e3e1bd202f45951c2a7f8f6d2e2, type: 3}
+  m_Name: Kobi_Forest
+  m_EditorClassIdentifier: Assembly-CSharp::Client
+  clientName: Kobi Forest
+  clientRace: 3
+  designeNotes: 
+  basicClientSprite: {fileID: 0}
+  sadClientSprite: {fileID: 0}
+  clientIllnes: {fileID: 0}
+  clientSymptoms:
+  - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
+  - {fileID: 11400000, guid: 36c9500a0fd416a40935838f766c8940, type: 2}
+  clientAllergies:
+  - {fileID: 11400000, guid: 2ec228d289867c74bb4c3323697cd887, type: 2}
+  - {fileID: 11400000, guid: 27027d0ebe752cf4a830ba43fb25cb88, type: 2}
+  dialogueKnotName: 
