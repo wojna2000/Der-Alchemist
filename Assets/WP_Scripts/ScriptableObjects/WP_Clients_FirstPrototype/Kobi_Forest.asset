@@ -24,4 +24,4 @@ MonoBehaviour:
   clientAllergies:
   - {fileID: 11400000, guid: 2ec228d289867c74bb4c3323697cd887, type: 2}
   - {fileID: 11400000, guid: 27027d0ebe752cf4a830ba43fb25cb88, type: 2}
-  dialogueKnotName: 
+  dialogueKnotName: Kobi_Forest_Start

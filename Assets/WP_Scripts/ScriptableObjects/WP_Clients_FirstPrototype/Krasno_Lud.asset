@@ -22,4 +22,4 @@ MonoBehaviour:
   - {fileID: 11400000, guid: cf02675c05742904da083c4504e81cf6, type: 2}
   - {fileID: 11400000, guid: 2e6d518f800d98046851aaf0eaed090c, type: 2}
   clientAllergies: []
-  dialogueKnotName: 
+  dialogueKnotName: Krasno_Lud_Start
