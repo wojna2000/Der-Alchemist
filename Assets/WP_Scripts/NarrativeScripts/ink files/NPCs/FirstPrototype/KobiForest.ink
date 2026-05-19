@@ -1,0 +1,16 @@
+﻿=== Kobi_Forest_Start ===
+[Ozajasz] Witam w czym mogę pomóc?
+[Kobi Forest] Mam nadzieję, że wiesz co robisz.
+-> Kobi_Forest_Menu1
+=== Kobi_Forest_Menu1 ===
+* Czy coś ci dolega?
+[Kobi Forest] Jest mi niedobrze i mam gorączkę.
+-> Kobi_Forest_Menu1
+* Masz na coś alergie?
+[Kobi Forest] Nienawidzę psów.
+-> Kobi_Forest_Menu1
+* Co u ciebie słychać?
+[Kobi Forest] Nie odzywaj się już i daj mi te lekarstwo.
+-> Kobi_Forest_Menu1
+*Wiem już wszystko. Zabieram się do roboty!
+-> END
