@@ -72,6 +72,7 @@ public class DialogueUiManager : MonoBehaviour
 
     public void ContinueOrEndStory()
     {
+        if (!proceedingDialogue) return;
         if (story.canContinue)
         {
             dialogueTXTWindow.text = story.Continue();
@@ -100,12 +101,12 @@ public class DialogueUiManager : MonoBehaviour
     }
     private IEnumerator WaitForPotionGive()
     {
-        while(proceedingClient) yield return null;
+        NarrativeManager.Instance.InkToUnity(activeNPCKnot);
+        while (proceedingClient) yield return null;
         EndDialogue();
     }
     public void EndDialogue()
-    {
-        NarrativeManager.Instance.InkToUnity(activeNPCKnot);
+    {  
         story.ResetState();
         proceedingDialogue = false;
         dialogueTXTWindow.text = "";
