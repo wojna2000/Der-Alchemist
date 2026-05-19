@@ -6228,12 +6228,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: clientsToUsePool.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'clientsToUsePool.Array.data[0]'
       value: 
-      objectReference: {fileID: 11400000, guid: 419e6d90511870549966a70b97801ca3, type: 2}
+      objectReference: {fileID: 11400000, guid: 74eac760b6ba1944e8597fb6948efd12, type: 2}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'clientsToUsePool.Array.data[1]'
       value: 
@@ -6241,7 +6241,7 @@ PrefabInstance:
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'clientsToUsePool.Array.data[2]'
       value: 
-      objectReference: {fileID: 11400000, guid: 419e6d90511870549966a70b97801ca3, type: 2}
+      objectReference: {fileID: 11400000, guid: 74eac760b6ba1944e8597fb6948efd12, type: 2}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'clientsToUsePool.Array.data[3]'
       value: 

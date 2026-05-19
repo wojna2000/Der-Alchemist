@@ -10,7 +10,7 @@ INCLUDE NPCs/Halfling_NPC_Standard.ink
 INCLUDE NPCs/FirstPrototype/JohnWillington.ink
 INCLUDE NPCs/FirstPrototype/TomaszProblem.ink
 INCLUDE NPCs/FirstPrototype/Test_Quest/TestKlient_quest.ink
-
+INCLUDE NPCs/FirstPrototype/UrukHui.ink
 
 EXTERNAL StartEvent(eventName)
 
