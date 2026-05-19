@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4936620751141833743
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6736487911925704068}
+  - component: {fileID: 6299958470491164111}
+  m_Layer: 0
+  m_Name: ClientManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6736487911925704068
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4936620751141833743}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 33.099, y: 36.248657, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6299958470491164111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4936620751141833743}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0442808c87c675f4c82544a0a5ce48d3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClientManager
+  dayClientsLists:
+  - dailyClients:
+    - {fileID: 11400000, guid: 55a4a22676cd567449aa4f7b81ffe3cf, type: 2}
+    - {fileID: 11400000, guid: fab97749d4da2994e8220eda63cb0758, type: 2}
+    - {fileID: 11400000, guid: e4b8cc9291d4d2044aeecf4f3d77901c, type: 2}
+    - {fileID: 11400000, guid: c07a0cfbcb512154d837304c7131cd54, type: 2}
+    - {fileID: 11400000, guid: eacf2f3f8e2e27b4d998b67cd1bca1d6, type: 2}
+    - {fileID: 11400000, guid: 61439d0571e947041b4a29dffbed6164, type: 2}
+  - dailyClients:
+    - {fileID: 11400000, guid: c07a0cfbcb512154d837304c7131cd54, type: 2}
+    - {fileID: 11400000, guid: e4b8cc9291d4d2044aeecf4f3d77901c, type: 2}
+  onNextDay:
+    m_PersistentCalls:
+      m_Calls: []

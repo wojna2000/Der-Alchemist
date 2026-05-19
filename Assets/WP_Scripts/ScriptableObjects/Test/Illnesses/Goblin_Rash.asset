@@ -20,7 +20,10 @@ MonoBehaviour:
     wysypk\u0119 traktowa\u0107 jako ten \"trzeci\" objaw czyli to co leczy 3cia
     baza a zamiast wysypki doda\u0107 jaki\u015B nowy \"podstawowy objaw\" imo.\nBo
     obgadywali\u015Bmy, \u017Ce w\u0142a\u015Bnie przy chorobach tym 3cim objawem
-    mo\u017Ce by\u0107 czasem co\u015B co musisz \"wyczyta\u0107\" ze sprite'a. "
+    mo\u017Ce by\u0107 czasem co\u015B co musisz \"wyczyta\u0107\" ze sprite'a. \n\nKomentarz
+    WP: Ja bym da\u0142 wysypk\u0119 jako podstawowy objaw, ale np. to \u017Ce jest
+    ona zielona to jest specyficzne dla tej choroby - normalnie mo\u017Ce by\u0107
+    czerwona "
   remedyIngredients: 0100000002000000
   illnessSymptoms:
   - {fileID: 11400000, guid: bec5e3994a9a5f94582a4832ee7f4a80, type: 2}

@@ -22,6 +22,10 @@ public class DialogueUiManager : MonoBehaviour
     {
         story = new Story(inkJson.text);
     }
+    private void Start()
+    {
+        BindINKAcrtions();
+    }
     private void OnEnable()
     {
         NarrativeManager.Instance.dialogueEventManager.OnEnterDialogue += EnterDialogue;
@@ -68,6 +72,7 @@ public class DialogueUiManager : MonoBehaviour
 
     public void ContinueOrEndStory()
     {
+        if (!proceedingDialogue) return;
         if (story.canContinue)
         {
             dialogueTXTWindow.text = story.Continue();
@@ -96,12 +101,12 @@ public class DialogueUiManager : MonoBehaviour
     }
     private IEnumerator WaitForPotionGive()
     {
-        while(proceedingClient) yield return null;
+        NarrativeManager.Instance.InkToUnity(activeNPCKnot);
+        while (proceedingClient) yield return null;
         EndDialogue();
     }
     public void EndDialogue()
-    {
-        NarrativeManager.Instance.InkToUnity(activeNPCKnot);
+    {  
         story.ResetState();
         proceedingDialogue = false;
         dialogueTXTWindow.text = "";
@@ -112,5 +117,12 @@ public class DialogueUiManager : MonoBehaviour
         proceedingClient = false;
     }
 
+    private void BindINKAcrtions()
+    {
+        story.BindExternalFunction("StartEvent", (string eventName) =>
+        {
+            NarrativeManager.Instance.INKEventsManager.TakeINKEvent(eventName);
+        });
+    }
   
 }

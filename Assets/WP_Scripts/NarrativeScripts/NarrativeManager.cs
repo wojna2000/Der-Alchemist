@@ -6,6 +6,7 @@ public class NarrativeManager : MonoBehaviour
     public static NarrativeManager Instance;
 
     public DialogueEventManager dialogueEventManager;
+    public INKEventsManager INKEventsManager;
 
     public INKFlagsTable[] flagsTablesofNPCs;
     public INKVarTable[] varsTablesofNPCs;
@@ -38,7 +39,8 @@ public class NarrativeManager : MonoBehaviour
             if (item.NPCName == npcName)
             {
                 item.InkToUnity();
-                return;
+                Debug.Log("Zaktualizowano flagi w Inku dla " + npcName);
+                break;
             }
         }
 
@@ -46,8 +48,9 @@ public class NarrativeManager : MonoBehaviour
         {
             if (item.NPCName == npcName)
             {
+                Debug.Log("Zaktualizowano vary w Inku dla " + npcName);
                 item.InkToUnity();
-                return;
+                break;
             }
         }
     }
@@ -58,8 +61,9 @@ public class NarrativeManager : MonoBehaviour
         {
             if (item.NPCName == npcName)
             {
+                Debug.Log("Zaktualizowano flagi dla " + npcName);
                 item.UnityToInk();
-                return;
+                break;
             }
         }
 
@@ -67,8 +71,9 @@ public class NarrativeManager : MonoBehaviour
         {
             if (item.NPCName == npcName)
             {
+                Debug.Log("Zaktualizowano vary dla " + npcName);
                 item.UnityToInk();
-                return;
+                break;
             }
         }
     }
