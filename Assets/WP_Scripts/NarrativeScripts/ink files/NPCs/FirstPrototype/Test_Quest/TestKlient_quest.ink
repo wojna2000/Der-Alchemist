@@ -1,6 +1,8 @@
-=== Test_Klient_Quest_Stage01 ===
 VAR Test_Klient_Quest_var = 0
 VAR Test_Klient_Quest_firstTalk = false
+
+=== Test_Klient_Quest_Stage01 ===
+
 {Test_Klient_Quest_firstTalk:
 -> Test_Klient_Quest_Stage02
 
