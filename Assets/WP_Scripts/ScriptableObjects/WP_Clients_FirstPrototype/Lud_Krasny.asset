@@ -25,4 +25,4 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 199eba5ac65edd0459375837f86bc6b2, type: 2}
   - {fileID: 11400000, guid: 8d9bc425ec249534587991db2e04e2bc, type: 2}
   - {fileID: 11400000, guid: c85db00339e8e5345983787f297aae1d, type: 2}
-  dialogueKnotName: Lud_krasny_Start
+  dialogueKnotName: Lud_Krasny_Start
