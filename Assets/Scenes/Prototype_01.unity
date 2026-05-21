@@ -298,7 +298,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &127003340
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1626,7 +1626,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5686270656415849660, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5992488872236794353, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
       propertyPath: m_Pivot.x
@@ -2733,6 +2733,10 @@ PrefabInstance:
       propertyPath: m_text
       value: "W\xF3dka:\n\n\n[IKONKA] Orc\n\n[IKONKA] Elf\n\n[IKONKA] Lacertan"
       objectReference: {fileID: 0}
+    - target: {fileID: 1242462306535706654, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontStyle
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1600138371665702559, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
       value: "Profenim\n[GRAFIKA] - Zbija temperatur\u0119 oraz \u0142agodzi b\xF3l
@@ -2744,7 +2748,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1750857582005661363, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1910187169049262182, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
@@ -2826,6 +2830,10 @@ PrefabInstance:
         okaza\u0107 si\u0119 \u015Bmiertelnie toksyczne."
       objectReference: {fileID: 0}
     - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontStyle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_HorizontalAlignment
       value: 8
       objectReference: {fileID: 0}
@@ -2844,7 +2852,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4413378625447309760, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontStyle
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4900408924721644748, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
@@ -2937,6 +2945,10 @@ PrefabInstance:
         Pi\xF3ra Rajskiego Ptaka] + [IKONKA Krwawnik Szkar\u0142atny] = Smocza sraczka\n\nSk\u0142adnik1
         + Sk\u0142adnik4 = Ikonka czaszki (symbolizuje trucizn\u0119)\n\n[Reszta
         In Progress]"
+      objectReference: {fileID: 0}
+    - target: {fileID: 7561324865309331427, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontStyle
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7836610317028044042, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Color.a
