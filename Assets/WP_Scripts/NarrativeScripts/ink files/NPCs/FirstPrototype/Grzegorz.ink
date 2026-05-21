@@ -1,9 +1,9 @@
-﻿=== Grzegorz_Start ===
+=== Grzegorz_Start ===
 [Ozajasz] Co cie tu sprowadza przyjacielu?
-[Grzegorz] Szczęść boże nic mi już nie pomożę... no chyba że masz coś co mi jednak pomoże...
+[Grzegorz] Szczęść boże nic mi już nie pomoże... no chyba że masz coś co mi jednak pomoże...
 -> Grzegorz_Menu1
 === Grzegorz_Menu1 ===
-* A cóż takiego ci doskwiera?
+* Cóż ci doskwiera?
 -> Grzegorz_Menu2
 * Działo się coś ciekawego w rejonie ostatnio?
 [Grzegorz] Jakiś odważny człowiek wparował ostatnio do jednego z budynków kompleksu imperium i zaczął gasić świece jakimś białym pyłem w ramach protestu. 

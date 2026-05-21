@@ -1,4 +1,4 @@
-﻿=== Legobór_Start ===
+=== Legobór_Start ===
 [Ozajasz] Witam w czym mogę pomóc?
 [Legobór] Ork alchemik? A to ci ciekawy widok. Potrzebuje mikstury leczniczej.
 -> Legobór_Menu1

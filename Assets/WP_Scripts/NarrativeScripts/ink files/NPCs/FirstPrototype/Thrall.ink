@@ -1,4 +1,4 @@
-﻿=== Thrall_Start ===
+=== Thrall_Start ===
 [Ozajasz] Oj nie wyglądasz dobrze bracie.
 [Thrall] Wiem wiem po prostu mi pomóż...
 -> Thrall_Menu1
