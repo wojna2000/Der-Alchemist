@@ -3023,7 +3023,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 649669830879590481, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1201871174068832202, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -3052,7 +3052,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1910187169049262182, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1931239082340931577, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Color.a
@@ -3151,7 +3151,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4324269605280828859, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4413378625447309760, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
@@ -3237,7 +3237,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6713636680054629369, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6763826877291136779, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: 'journalSites.Array.data[0]'
