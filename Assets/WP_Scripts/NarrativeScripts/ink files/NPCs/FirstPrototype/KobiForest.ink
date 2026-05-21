@@ -1,4 +1,4 @@
-﻿=== Kobi_Forest_Start ===
+=== Kobi_Forest_Start ===
 [Ozajasz] Witam w czym mogę pomóc?
 [Kobi Forest] Mam nadzieję, że wiesz co robisz.
 -> Kobi_Forest_Menu1

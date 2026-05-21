@@ -1,4 +1,4 @@
-﻿=== Uruk_Hui_Start ===
+=== Uruk_Hui_Start ===
 [Ozajasz] Co cie tu sprowadza przyjacielu?
 [Uruk Hui] Eh… ten… potrzebuję lekarstwa.
 -> Uruk_Hui_Menu1

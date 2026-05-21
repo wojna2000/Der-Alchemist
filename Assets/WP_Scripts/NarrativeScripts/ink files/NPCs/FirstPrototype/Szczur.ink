@@ -1,4 +1,4 @@
-﻿=== Szczur_Start ===
+=== Szczur_Start ===
 [Ozajasz] Witam, co cię tu sprowadza?
 [Szczur] Moje ciało potrzebuje pomocy.
 -> Szczur_Menu1

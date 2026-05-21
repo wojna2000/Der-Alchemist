@@ -1,4 +1,4 @@
-﻿=== Krasno_Lud_Start ===
+=== Krasno_Lud_Start ===
 [Ozajasz] Witam w mojej przyczepie w czym moge pomóc?
 [Krasno Lud] Potrzebuję pomocy alchemika.
 -> Krasno_Lud_Menu1

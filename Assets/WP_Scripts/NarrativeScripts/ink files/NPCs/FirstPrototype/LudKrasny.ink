@@ -1,4 +1,4 @@
-﻿=== Lud_Krasny_Start ===
+=== Lud_Krasny_Start ===
 [Ozajasz] Witam, co cię tu sprowadza?
 [Lud Krasny] Liczę na szybką obsługę.
 -> Lud_Krasny_Menu1

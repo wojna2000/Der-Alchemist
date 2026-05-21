@@ -1,4 +1,4 @@
-﻿=== Stuku_Puku_Start ===
+=== Stuku_Puku_Start ===
 [Ozajasz] Witam w czym mogę pomóc?
 [Stuku Puku] Nie mam czasu długo tu siedzieć.
 -> Stuku_Puku_Menu1

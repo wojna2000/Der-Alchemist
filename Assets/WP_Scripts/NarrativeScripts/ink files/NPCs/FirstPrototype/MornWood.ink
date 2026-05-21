@@ -1,4 +1,4 @@
-﻿=== Morn_Wood_Start ===
+=== Morn_Wood_Start ===
 [Ozajasz] Witam, co cię tu sprowadza?
 [Morn Wood] Zobaczymy  czy twoja wiedza  okaże się dziś użyteczna.
 -> Morn_Wood_Menu1

@@ -1,4 +1,4 @@
-﻿=== Kamil_Rodz_Start ===
+=== Kamil_Rodz_Start ===
 [Ozajasz] Witam co słychać tam na dole?
 [Kamil Rodz] Dzień dobry mistrzu, myślałem że to interesy mi głowę rozsadzają ale chyba to nie to.
 -> Kamil_Rodz_Menu1
