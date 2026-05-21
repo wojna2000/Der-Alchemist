@@ -785,6 +785,144 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3285395742681077029, guid: 40752b9bd007a6e448c3947bf30285f6, type: 3}
   m_PrefabInstance: {fileID: 509212072109155535}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &331937549
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 331937550}
+  - component: {fileID: 331937552}
+  - component: {fileID: 331937551}
+  m_Layer: 5
+  m_Name: Text (TMP) (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &331937550
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 331937549}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 836236335}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 25.711, y: 308}
+  m_SizeDelta: {x: 1327.4, y: 112.34}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &331937551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 331937549}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "Sk\u0142adniki wejd\u0105 w prawid\u0142ow\u0105 reakcj\u0119 magiczn\u0105
+    z dan\u0105 baz\u0105 tylko dla poni\u017Cszych ras:"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: -3.7526855, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &331937552
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 331937549}
+  m_CullTransparentMesh: 1
 --- !u!1 &353025142
 GameObject:
   m_ObjectHideFlags: 0
@@ -2136,6 +2274,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionReference
   m_Asset: {fileID: -944628639613478452, guid: ca46a95065da43c4aaa4843dd3288ee2, type: 3}
   m_ActionId: 19eb09e7-d3b5-48e3-a5fb-eda95142446f
+--- !u!224 &836236335 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 4409023103821629475, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+  m_PrefabInstance: {fileID: 996906818}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &842797208
 GameObject:
   m_ObjectHideFlags: 0
@@ -2561,6 +2704,14 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1201871174068832202, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -160
+      objectReference: {fileID: 0}
+    - target: {fileID: 1242462306535706654, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "W\xF3dka:\n\n\n[IKONKA] Orc\n\n[IKONKA] Elf\n\n[IKONKA] Lacertan"
+      objectReference: {fileID: 0}
     - target: {fileID: 1600138371665702559, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
       value: "Profenim\n[GRAFIKA] - Zbija temperatur\u0119 oraz \u0142agodzi b\xF3l
@@ -2574,6 +2725,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2101530480832931584, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_Color.a
+      value: 0.9647059
+      objectReference: {fileID: 0}
     - target: {fileID: 2259404540611411421, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
       value: "Esencja Natury\n[GRAFIKA] - Pomaga przy md\u0142o\u015Bciach. Niweluje
@@ -2583,6 +2738,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3923403357566436654, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -160
+      objectReference: {fileID: 0}
     - target: {fileID: 3927597659355593192, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -2591,10 +2750,23 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4413378625447309760, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Samogon Wi\u015Bniowy:\n\n\n[IKONKA] Human\n\n[IKONKA] Dwarf\n\n[IKONKA]
+        Halfling"
+      objectReference: {fileID: 0}
+    - target: {fileID: 4413378625447309760, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontStyle
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4900408924721644748, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
       value: "Pi\xF3ra Rajskiego Ptaka\n[GRAFIKA] - Leczy problemy trawienne oraz
         \u0142agodzi b\xF3l brzucha."
+      objectReference: {fileID: 0}
+    - target: {fileID: 5131808514633624060, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5289105576908642437, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
@@ -2656,7 +2828,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6713636680054629369, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7836610317028044042, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_Color.a
+      value: 0.9647059
       objectReference: {fileID: 0}
     - target: {fileID: 8893159340054569505, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
@@ -2664,7 +2840,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 4409023103821629475, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      insertIndex: 1
+      addedObject: {fileID: 331937550}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
 --- !u!4 &996906819 stripped
