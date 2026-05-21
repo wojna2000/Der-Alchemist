@@ -298,7 +298,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &127003340
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1624,6 +1624,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ResourcePanelConteiner
       objectReference: {fileID: 0}
+    - target: {fileID: 5686270656415849660, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5992488872236794353, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -2737,6 +2741,10 @@ PrefabInstance:
     - target: {fileID: 1750857582005661363, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Name
       value: JournalManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 1750857582005661363, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1910187169049262182, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
@@ -6386,6 +6394,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1573269522}
     m_Modifications:
+    - target: {fileID: 1188475592861602331, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 735
+      objectReference: {fileID: 0}
+    - target: {fileID: 1188475592861602331, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -461
+      objectReference: {fileID: 0}
     - target: {fileID: 2764038067690005156, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
       propertyPath: m_Name
       value: AntyAllergicsButtons
@@ -6470,6 +6486,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5543480946947911353, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 919
+      objectReference: {fileID: 0}
+    - target: {fileID: 5543480946947911353, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -461
+      objectReference: {fileID: 0}
     - target: {fileID: 5917351239874461149, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -6485,6 +6509,14 @@ PrefabInstance:
     - target: {fileID: 6239009484484094617, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: GiveAntyAlergic
+      objectReference: {fileID: 0}
+    - target: {fileID: 7072400630711112766, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 553
+      objectReference: {fileID: 0}
+    - target: {fileID: 7072400630711112766, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -461
       objectReference: {fileID: 0}
     - target: {fileID: 7467210344789117855, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
