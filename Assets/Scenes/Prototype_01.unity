@@ -785,6 +785,144 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3285395742681077029, guid: 40752b9bd007a6e448c3947bf30285f6, type: 3}
   m_PrefabInstance: {fileID: 509212072109155535}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &331937549
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 331937550}
+  - component: {fileID: 331937552}
+  - component: {fileID: 331937551}
+  m_Layer: 5
+  m_Name: Text (TMP) (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &331937550
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 331937549}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 836236335}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 25.711, y: 308}
+  m_SizeDelta: {x: 1327.4, y: 112.34}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &331937551
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 331937549}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "Sk\u0142adniki wejd\u0105 w prawid\u0142ow\u0105 reakcj\u0119 magiczn\u0105
+    z dan\u0105 baz\u0105 tylko dla poni\u017Cszych ras:"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: -3.7526855, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &331937552
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 331937549}
+  m_CullTransparentMesh: 1
 --- !u!1 &353025142
 GameObject:
   m_ObjectHideFlags: 0
@@ -1474,6 +1612,81 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 531073175}
   m_CullTransparentMesh: 1
+--- !u!1 &533471705
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 533471706}
+  - component: {fileID: 533471708}
+  - component: {fileID: 533471707}
+  m_Layer: 5
+  m_Name: EssenceImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &533471706
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 533471705}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1006021947}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -845, y: 53}
+  m_SizeDelta: {x: 158.2319, y: 142.3505}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &533471707
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 533471705}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 6673716905755652078, guid: ae73b3dbe86ea5d40a9979881142fd06, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &533471708
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 533471705}
+  m_CullTransparentMesh: 1
 --- !u!1001 &542303171
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1485,6 +1698,10 @@ PrefabInstance:
     - target: {fileID: 5686270656415849660, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
       propertyPath: m_Name
       value: ResourcePanelConteiner
+      objectReference: {fileID: 0}
+    - target: {fileID: 5686270656415849660, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5992488872236794353, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
       propertyPath: m_Pivot.x
@@ -1607,6 +1824,156 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dbb0c6052821b374a80e64cf0441c74a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IngredientsStockObject
+--- !u!1 &600695902
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 600695903}
+  - component: {fileID: 600695905}
+  - component: {fileID: 600695904}
+  m_Layer: 5
+  m_Name: ProfenimImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &600695903
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 600695902}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1006021947}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -845, y: 270}
+  m_SizeDelta: {x: 158.2319, y: 142.3505}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &600695904
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 600695902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -4032155325262834093, guid: dad39f9ed013ee947bf2709af0b76b74, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &600695905
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 600695902}
+  m_CullTransparentMesh: 1
+--- !u!1 &641236143
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 641236144}
+  - component: {fileID: 641236146}
+  - component: {fileID: 641236145}
+  m_Layer: 5
+  m_Name: PrpImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &641236144
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 641236143}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1006021947}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -845, y: -408}
+  m_SizeDelta: {x: 158.2319, y: 142.3505}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &641236145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 641236143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 5718326910120622872, guid: 80ddead0b4a8c774688d2f35d60146c7, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &641236146
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 641236143}
+  m_CullTransparentMesh: 1
 --- !u!1 &647807383
 GameObject:
   m_ObjectHideFlags: 0
@@ -2136,6 +2503,91 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionReference
   m_Asset: {fileID: -944628639613478452, guid: ca46a95065da43c4aaa4843dd3288ee2, type: 3}
   m_ActionId: 19eb09e7-d3b5-48e3-a5fb-eda95142446f
+--- !u!1 &790602200
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 790602201}
+  - component: {fileID: 790602203}
+  - component: {fileID: 790602202}
+  m_Layer: 5
+  m_Name: KrwawImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &790602201
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 790602200}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1006021947}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -845, y: -174}
+  m_SizeDelta: {x: 158.2319, y: 142.3505}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &790602202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 790602200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -2773725496281424059, guid: 70a0183c01ad8de4c837720122583145, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &790602203
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 790602200}
+  m_CullTransparentMesh: 1
+--- !u!1 &836236334 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6713636680054629369, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+  m_PrefabInstance: {fileID: 996906818}
+  m_PrefabAsset: {fileID: 0}
+--- !u!224 &836236335 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 4409023103821629475, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+  m_PrefabInstance: {fileID: 996906818}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &842797208
 GameObject:
   m_ObjectHideFlags: 0
@@ -2557,22 +3009,191 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1548356200}
     m_Modifications:
+    - target: {fileID: 218508611512769312, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -57
+      objectReference: {fileID: 0}
+    - target: {fileID: 499740654572713658, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -360
+      objectReference: {fileID: 0}
+    - target: {fileID: 534309790113165418, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -40
+      objectReference: {fileID: 0}
+    - target: {fileID: 649669830879590481, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1201871174068832202, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -160
+      objectReference: {fileID: 0}
+    - target: {fileID: 1242462306535706654, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "W\xF3dka:\n\n\n[IKONKA] Orc\n\n[IKONKA] Elf\n\n[IKONKA] Lacertan"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1242462306535706654, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontStyle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1600138371665702559, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Profenim\n                  \n                 Zbija temperatur\u0119
+        oraz \u0142agodzi b\xF3l g\u0142owy."
+      objectReference: {fileID: 0}
     - target: {fileID: 1750857582005661363, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Name
       value: JournalManager
       objectReference: {fileID: 0}
+    - target: {fileID: 1750857582005661363, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1910187169049262182, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1931239082340931577, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_Color.a
+      value: 0.9647059
+      objectReference: {fileID: 0}
+    - target: {fileID: 1989006675999660864, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Smocza Sraczka\nCharakteryzuje si\u0119 ostrym rozwolnieniem oraz nieustaj\u0105cymi
+        zawrotami g\u0142owy. Pacjenci dodatkowo skar\u017C\u0105 si\u0119 na uczucie
+        palenia w grdyce, szczeg\xF3lnie przy oddychaniu.\n\nGoblinia Wysypka\ncz\u0119sto
+        mylona z osp\u0105 wietrzn\u0105, kt\xF3ra r\xF3wnie\u017C objawia si\u0119
+        gor\u0105czk\u0105 oraz wysypk\u0105. Jednak w przypadku tej niezwykle gro\u017Anej
+        choroby, wysypka przybiera jasnozielony, niemal fluorescencyjny kolor."
+      objectReference: {fileID: 0}
+    - target: {fileID: 1989006675999660864, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontStyle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1989006675999660864, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2101530480832931584, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_Color.a
+      value: 0.9647059
+      objectReference: {fileID: 0}
+    - target: {fileID: 2259404540611411421, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Esencja Natury\n\n                 Pomaga przy md\u0142o\u015Bciach.
+        Niweluje zmiany sk\xF3rne."
+      objectReference: {fileID: 0}
+    - target: {fileID: 2713174450863835331, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2743406625198382733, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_Color.a
+      value: 0.9647059
+      objectReference: {fileID: 0}
+    - target: {fileID: 3149790476462524493, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Gdy u pacjenta wyst\u0119puj\u0105 niezwykle silne lub niespotykane
+        symptomy, to znak \u017Ce cierpi on na ci\u0119\u017Ck\u0105 chorob\u0119.\n\nAby
+        mie\u0107 szans\u0119 na jej pokonanie, niezb\u0119dne jest skorzystanie
+        z Wywaru z zi\xF3\u0142 ksi\u0119\u017Cyca. Kuracja przy u\u017Cyciu baz
+        podstawowych jest wci\u0105\u017C mo\u017Cliwa, jednak takie leczenie z\u0142agodzi
+        jedynie objawy."
+      objectReference: {fileID: 0}
+    - target: {fileID: 3149790476462524493, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontStyle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3171466687513811698, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -374
+      objectReference: {fileID: 0}
+    - target: {fileID: 3643426288136889803, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 228
+      objectReference: {fileID: 0}
+    - target: {fileID: 3744086917935274972, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -360
+      objectReference: {fileID: 0}
+    - target: {fileID: 3923403357566436654, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -160
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927597659355593192, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Wywar z zi\xF3\u0142 pe\u0142ni ksi\u0119\u017Cyca to unikatowa i najci\u0119\u017Csza
+        do pozyskania baza alchemiczna, wykorzystywana przy najrzadszych schorzeniach.
+        Jej magiczne w\u0142a\u015Bciwo\u015Bci doceniaj\u0105 wszystkie ludy \u015Bwiata.\n\nUwaga,
+        niekt\xF3re po\u0142\u0105czenia sk\u0142adnik\xF3w z t\u0105 baz\u0105 mog\u0105
+        okaza\u0107 si\u0119 \u015Bmiertelnie toksyczne."
+      objectReference: {fileID: 0}
+    - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontStyle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4065089356682248848, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_Color.a
+      value: 0.9647059
+      objectReference: {fileID: 0}
+    - target: {fileID: 4225796793500247510, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 88
+      objectReference: {fileID: 0}
+    - target: {fileID: 4324269605280828859, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4413378625447309760, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Samogon Wi\u015Bniowy:\n\n\n[IKONKA] Human\n\n[IKONKA] Dwarf\n\n[IKONKA]
+        Halfling"
+      objectReference: {fileID: 0}
+    - target: {fileID: 4413378625447309760, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontStyle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4900408924721644748, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Pi\xF3ra Rajskiego Ptaka\n\n                 Leczy problemy trawienne
+        oraz \u0142agodzi b\xF3l brzucha."
+      objectReference: {fileID: 0}
+    - target: {fileID: 5072295933114851921, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 251
+      objectReference: {fileID: 0}
+    - target: {fileID: 5131808514633624060, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5289105576908642437, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
-      value: "W naturze organizmy \u017Cywe cz\u0119sto wchodz\u0105 w nieporz\u0105dane
-        reakcje z r\xF3\u017Cnymi substancjami. Wynika to z niekompatybilnych kom\xF3rek
-        organizmy kt\xF3re wchoodz\u0105 w szkodliw\u0105 fuzje z kom\xF3rkami substancji.\n\nW
-        trakcie wa\u017Cenia eliksir\xF3w niekt\xF3re sk\u0142adniki mog\u0105 spowodowa\u0107
-        krzy\u017Cow\u0105 reakcj\u0119 alergiczn\u0105, doprowadzaj\u0105c w ten
-        spos\xF3b do wyrz\u0105dzenia szkody w organi\u017Amie. Poni\u017Cej za\u0142\u0105czono
-        tabele pokazuj\u0105c\u0105 reakcje alergiczn\u0105 na wybrane sk\u0142adniki
-        w zale\u017Ano\u015Bci od rasy, oraz wyst\u0119powania alergii na dan\u0105
-        substancj\u0119. Zamieszczona jest r\xF3wnie\u017C informacja kt\xF3ry z
-        trzech znanych antyalergen\xF3w dzia\u0142a niweluj\u0105co na dane alergie."
+      value: "W trakcie wa\u017Cenia eliksir\xF3w niekt\xF3re sk\u0142adniki mog\u0105
+        spowodowa\u0107 krzy\u017Cow\u0105 reakcj\u0119 alergiczn\u0105, doprowadzaj\u0105c
+        w ten spos\xF3b do wyrz\u0105dzenia szkody w organi\u017Amie. Poni\u017Cej
+        za\u0142\u0105czono tabele pokazuj\u0105c\u0105 reakcje alergiczn\u0105 na
+        wybrane sk\u0142adniki w zale\u017Ano\u015Bci od rasy, oraz wyst\u0119powania
+        alergii na dan\u0105 substancj\u0119. Zamieszczona jest r\xF3wnie\u017C informacja,
+        kt\xF3ry z trzech znanych antyalergen\xF3w dzia\u0142a niweluj\u0105co na
+        dane alergie."
+      objectReference: {fileID: 0}
+    - target: {fileID: 5297607460167127268, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Krwawnik Szkar\u0142atny\n\n                 Poprawia odkrztuszanie
+        oraz zapobiega zawrotom g\u0142owy."
+      objectReference: {fileID: 0}
+    - target: {fileID: 5685430413039044135, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -119
       objectReference: {fileID: 0}
     - target: {fileID: 6486786232049612321, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2614,14 +3235,82 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6713636680054629369, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6763826877291136779, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: 'journalSites.Array.data[0]'
+      value: 
+      objectReference: {fileID: 836236334}
+    - target: {fileID: 6763826877291136779, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: 'journalSites.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1006021946}
+    - target: {fileID: 7561324865309331427, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: " [IKONKA Profenim] + [IKONKA Esencja Natury] = Goblinia Wysypka\n\n[IKONKA
+        Pi\xF3ra Rajskiego Ptaka] + [IKONKA Krwawnik Szkar\u0142atny] = Smocza sraczka\n\nSk\u0142adnik1
+        + Sk\u0142adnik4 = Ikonka czaszki (symbolizuje trucizn\u0119)\n\n[Reszta
+        In Progress]"
+      objectReference: {fileID: 0}
+    - target: {fileID: 7561324865309331427, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontStyle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7836610317028044042, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_Color.a
+      value: 0.9647059
+      objectReference: {fileID: 0}
+    - target: {fileID: 8815879519604597749, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -143
+      objectReference: {fileID: 0}
+    - target: {fileID: 8893159340054569505, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8901127660563745434, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -40
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 8720082453174504371, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+    - {fileID: 5819455445281049104, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+    - {fileID: 5376451815157788232, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+    - {fileID: 1291627981358852081, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 3487773796427250951, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 600695903}
+    - targetCorrespondingSourceObject: {fileID: 3487773796427250951, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 533471706}
+    - targetCorrespondingSourceObject: {fileID: 3487773796427250951, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 790602201}
+    - targetCorrespondingSourceObject: {fileID: 3487773796427250951, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 641236144}
+    - targetCorrespondingSourceObject: {fileID: 4409023103821629475, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      insertIndex: 1
+      addedObject: {fileID: 331937550}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
 --- !u!4 &996906819 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6486786232049612321, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+  m_PrefabInstance: {fileID: 996906818}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1006021946 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5131808514633624060, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+  m_PrefabInstance: {fileID: 996906818}
+  m_PrefabAsset: {fileID: 0}
+--- !u!224 &1006021947 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 3487773796427250951, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
   m_PrefabInstance: {fileID: 996906818}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1050637726 stripped
@@ -6046,6 +6735,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1573269522}
     m_Modifications:
+    - target: {fileID: 1188475592861602331, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 735
+      objectReference: {fileID: 0}
+    - target: {fileID: 1188475592861602331, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -461
+      objectReference: {fileID: 0}
     - target: {fileID: 2764038067690005156, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
       propertyPath: m_Name
       value: AntyAllergicsButtons
@@ -6130,6 +6827,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5543480946947911353, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 919
+      objectReference: {fileID: 0}
+    - target: {fileID: 5543480946947911353, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -461
+      objectReference: {fileID: 0}
     - target: {fileID: 5917351239874461149, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -6145,6 +6850,14 @@ PrefabInstance:
     - target: {fileID: 6239009484484094617, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: GiveAntyAlergic
+      objectReference: {fileID: 0}
+    - target: {fileID: 7072400630711112766, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 553
+      objectReference: {fileID: 0}
+    - target: {fileID: 7072400630711112766, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -461
       objectReference: {fileID: 0}
     - target: {fileID: 7467210344789117855, guid: f267ad185c2c1ea488b82e88f7bf7c0e, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
