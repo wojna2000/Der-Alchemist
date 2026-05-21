@@ -1,5 +1,7 @@
 using UnityEngine;
 using TMPro;
+using System.Collections;
+using System.Collections.Generic;
 public class DebugText : MonoBehaviour
 {
     [SerializeField] TextMeshProUGUI textDebug;
@@ -11,6 +13,14 @@ public class DebugText : MonoBehaviour
     }
     public void SetText(string text)
     {
+        StopAllCoroutines();
         textDebug.text = text; 
+        StartCoroutine(ResetTXT());
+    }
+
+    IEnumerator ResetTXT()
+    {
+        yield return new WaitForSeconds(5);
+        textDebug.text = "";
     }
 }
