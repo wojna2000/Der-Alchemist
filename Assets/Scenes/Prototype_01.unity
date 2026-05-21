@@ -2723,7 +2723,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1910187169049262182, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2101530480832931584, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Color.a
@@ -2738,6 +2738,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3643426288136889803, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 228
+      objectReference: {fileID: 0}
     - target: {fileID: 3923403357566436654, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -160
@@ -2745,6 +2749,18 @@ PrefabInstance:
     - target: {fileID: 3927597659355593192, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Wywar z zi\xF3\u0142 pe\u0142ni ksi\u0119\u017Cyca to unikatowa i najci\u0119\u017Csza
+        do pozyskania baza alchemiczna, wykorzystywana przy najrzadszych schorzeniach.
+        Jej magiczne w\u0142a\u015Bciwo\u015Bci doceniaj\u0105 wszystkie ludy \u015Bwiata.\n\nUwaga,
+        niekt\xF3re po\u0142\u0105czenia sk\u0142adnik\xF3w z t\u0105 baz\u0105 mog\u0105
+        okaza\u0107 si\u0119 \u015Bmiertelnie toksyczne."
+      objectReference: {fileID: 0}
+    - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 4324269605280828859, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
@@ -2785,6 +2801,10 @@ PrefabInstance:
       propertyPath: m_text
       value: "Krwawnik Szkar\u0142atny\n[GRAFIKA] - Poprawia odkrztuszanie oraz zapobiega
         zawrotom g\u0142owy."
+      objectReference: {fileID: 0}
+    - target: {fileID: 5685430413039044135, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -119
       objectReference: {fileID: 0}
     - target: {fileID: 6486786232049612321, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2828,7 +2848,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6713636680054629369, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7561324865309331427, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: " [IKONKA Profenim] + [IKONKA Esencja Natury] = Goblinia Wysypka\n\n[IKONKA
+        Pi\xF3ra Rajskiego Ptaka] + [IKONKA Krwawnik Szkar\u0142atny] = Smocza sraczka\n\nSk\u0142adnik1
+        + Sk\u0142adnik4 = Ikonka czaszki (symbolizuje trucizn\u0119)\n\n[Reszta
+        In Progress]"
       objectReference: {fileID: 0}
     - target: {fileID: 7836610317028044042, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Color.a
@@ -2839,7 +2866,8 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 8720082453174504371, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4409023103821629475, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       insertIndex: 1
