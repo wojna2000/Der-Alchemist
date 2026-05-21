@@ -2557,9 +2557,44 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1548356200}
     m_Modifications:
+    - target: {fileID: 649669830879590481, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1600138371665702559, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Profenim\n[GRAFIKA] - Zbija temperatur\u0119 oraz \u0142agodzi b\xF3l
+        g\u0142owy."
+      objectReference: {fileID: 0}
     - target: {fileID: 1750857582005661363, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Name
       value: JournalManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 1910187169049262182, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2259404540611411421, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Esencja Natury\n[GRAFIKA] - Pomaga przy md\u0142o\u015Bciach. Niweluje
+        zmiany sk\xF3rne."
+      objectReference: {fileID: 0}
+    - target: {fileID: 2713174450863835331, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3927597659355593192, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4324269605280828859, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4900408924721644748, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Pi\xF3ra Rajskiego Ptaka\n[GRAFIKA] - Leczy problemy trawienne oraz
+        \u0142agodzi b\xF3l brzucha."
       objectReference: {fileID: 0}
     - target: {fileID: 5289105576908642437, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
@@ -2573,6 +2608,11 @@ PrefabInstance:
         w zale\u017Ano\u015Bci od rasy, oraz wyst\u0119powania alergii na dan\u0105
         substancj\u0119. Zamieszczona jest r\xF3wnie\u017C informacja kt\xF3ry z
         trzech znanych antyalergen\xF3w dzia\u0142a niweluj\u0105co na dane alergie."
+      objectReference: {fileID: 0}
+    - target: {fileID: 5297607460167127268, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Krwawnik Szkar\u0142atny\n[GRAFIKA] - Poprawia odkrztuszanie oraz zapobiega
+        zawrotom g\u0142owy."
       objectReference: {fileID: 0}
     - target: {fileID: 6486786232049612321, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2613,6 +2653,14 @@ PrefabInstance:
     - target: {fileID: 6486786232049612321, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6713636680054629369, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8893159340054569505, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
