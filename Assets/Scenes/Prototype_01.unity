@@ -2274,6 +2274,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionReference
   m_Asset: {fileID: -944628639613478452, guid: ca46a95065da43c4aaa4843dd3288ee2, type: 3}
   m_ActionId: 19eb09e7-d3b5-48e3-a5fb-eda95142446f
+--- !u!1 &836236334 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6713636680054629369, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+  m_PrefabInstance: {fileID: 996906818}
+  m_PrefabAsset: {fileID: 0}
 --- !u!224 &836236335 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 4409023103821629475, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
@@ -2700,9 +2705,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1548356200}
     m_Modifications:
+    - target: {fileID: 218508611512769312, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -57
+      objectReference: {fileID: 0}
     - target: {fileID: 649669830879590481, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1201871174068832202, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -2725,6 +2734,27 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1931239082340931577, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_Color.a
+      value: 0.9647059
+      objectReference: {fileID: 0}
+    - target: {fileID: 1989006675999660864, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Smocza Sraczka\nCharakteryzuje si\u0119 ostrym rozwolnieniem oraz nieustaj\u0105cymi
+        zawrotami g\u0142owy. Pacjenci dodatkowo skar\u017C\u0105 si\u0119 na uczucie
+        palenia w grdyce, szczeg\xF3lnie przy oddychaniu.\n\nGoblinia Wysypka\ncz\u0119sto
+        mylona z osp\u0105 wietrzn\u0105, kt\xF3ra r\xF3wnie\u017C objawia si\u0119
+        gor\u0105czk\u0105 oraz wysypk\u0105. Jednak w przypadku tej niezwykle gro\u017Anej
+        choroby, wysypka przybiera jasnozielony, niemal fluorescencyjny kolor."
+      objectReference: {fileID: 0}
+    - target: {fileID: 1989006675999660864, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontStyle
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1989006675999660864, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2101530480832931584, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Color.a
       value: 0.9647059
@@ -2737,6 +2767,23 @@ PrefabInstance:
     - target: {fileID: 2713174450863835331, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2743406625198382733, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_Color.a
+      value: 0.9647059
+      objectReference: {fileID: 0}
+    - target: {fileID: 3149790476462524493, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_text
+      value: "Gdy u pacjenta wyst\u0119puj\u0105 niezwykle silne lub niespotykane
+        symptomy, to znak \u017Ce cierpi on na ci\u0119\u017Ck\u0105 chorob\u0119.\n\nAby
+        mie\u0107 szans\u0119 na jej pokonanie, niezb\u0119dne jest skorzystanie
+        z Wywaru z zi\xF3\u0142 ksi\u0119\u017Cyca. Kuracja przy u\u017Cyciu baz
+        podstawowych jest wci\u0105\u017C mo\u017Cliwa, jednak takie leczenie z\u0142agodzi
+        jedynie objawy."
+      objectReference: {fileID: 0}
+    - target: {fileID: 3149790476462524493, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontStyle
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3643426288136889803, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -2764,7 +2811,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4324269605280828859, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4413378625447309760, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
@@ -2780,9 +2827,13 @@ PrefabInstance:
       value: "Pi\xF3ra Rajskiego Ptaka\n[GRAFIKA] - Leczy problemy trawienne oraz
         \u0142agodzi b\xF3l brzucha."
       objectReference: {fileID: 0}
+    - target: {fileID: 5072295933114851921, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 251
+      objectReference: {fileID: 0}
     - target: {fileID: 5131808514633624060, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5289105576908642437, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
@@ -2848,8 +2899,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6713636680054629369, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6763826877291136779, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: 'journalSites.Array.data[0]'
+      value: 
+      objectReference: {fileID: 836236334}
+    - target: {fileID: 6763826877291136779, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: 'journalSites.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1006021946}
     - target: {fileID: 7561324865309331427, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
       value: " [IKONKA Profenim] + [IKONKA Esencja Natury] = Goblinia Wysypka\n\n[IKONKA
@@ -2868,6 +2927,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 8720082453174504371, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+    - {fileID: 5819455445281049104, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 4409023103821629475, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       insertIndex: 1
@@ -2877,6 +2937,11 @@ PrefabInstance:
 --- !u!4 &996906819 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6486786232049612321, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+  m_PrefabInstance: {fileID: 996906818}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1006021946 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5131808514633624060, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
   m_PrefabInstance: {fileID: 996906818}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &1050637726 stripped
