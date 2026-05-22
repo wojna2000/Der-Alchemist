@@ -1,13 +1,13 @@
 === fRODO_Start ===
 [Ozajasz] Co cie tu sprowadza przyjacielu?
-[fRODO] Śmierć, khm, khm... ja chyba umieram. Albo zamieniam się w smoka...
+[fRODO] Śmierć, khm, khm... ja chyba umieram. Albo zamieniam się w smoka... khm, khm!
 -> fRODO_Menu1
 === fRODO_Menu1 ===
 * Jak się czujesz?
-[fRODO] Khm, khm... Ciągle chodze do wychodka i khm, khm... przepraszam, strasznie kręci mi się w głowie.
+[fRODO] Khm, khm... przepraszam, ciągle chodzę do wychodka i khm, khm... strasznie kręci mi się w głowie.
 -> fRODO_Menu2
 * Działo się coś ciekawego w rejonie ostatnio?
-[fRODO] Jeden z klanów orków zdemolował pobliską wioske, khm, khm. Nie znałem nikogo stamtąd, ale smród palonych ciał doleciał aż pod moją chatkę, khm, hkm. do teraz ciężko mi się po tym pozbierać.
+[fRODO] Jeden z klanów orków zdemolował pobliską wioske, khm, khm. Nie znałem nikogo stamtąd, ale smród palonych ciał doleciał aż pod moją chatkę, khm, hkm. Do teraz ciężko mi się po tym pozbierać.
 -> fRODO_Menu1
 *Wiem już wszystko. Zabieram się do roboty!
 -> END
