@@ -883,12 +883,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Smocza Sraczka\nCharakteryzuje si\u0119 ostrym rozwolnieniem oraz nieustaj\u0105cymi
-    zawrotami g\u0142owy. Pacjenci dodatkowo skar\u017C\u0105 si\u0119 na uczucie
-    palenia w grdyce, szczeg\xF3lnie przy oddychaniu.\n\nGoblinia Wysypka\nCz\u0119sto
-    mylona z osp\u0105 wietrzn\u0105, kt\xF3ra r\xF3wnie\u017C objawia si\u0119 gor\u0105czk\u0105
-    oraz wysypk\u0105. Jednak w przypadku tej niezwykle gro\u017Anej choroby, wysypka
-    przybiera jasnozielony, niemal fluorescencyjny kolor."
+  m_text: "Smocza Sraczka\n- Ostre rozwolnienie\n- Nieustaj\u0105ce zawroty g\u0142owy
+    \n- Uczucie palenia w grdyce, szczeg\xF3lnie przy oddychaniu\n\n\nGoblinia Wysypka\n-
+    Wysoka gor\u0105czka\n- Jasnozielona, niemal fluorescencyjna wysypka"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -4714,7 +4711,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3643426288136889803, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 172.58
+      value: 149.99998
       objectReference: {fileID: 0}
     - target: {fileID: 3744086917935274972, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_LocalScale.x
@@ -4754,7 +4751,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontSize
-      value: 28
+      value: 24
       objectReference: {fileID: 0}
     - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontStyle
@@ -4774,7 +4771,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontSizeBase
-      value: 28
+      value: 24
       objectReference: {fileID: 0}
     - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontColor32.rgba
@@ -4846,7 +4843,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4324269605280828859, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4413378625447309760, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
@@ -4912,7 +4909,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5131808514633624060, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5289105576908642437, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
@@ -7609,7 +7606,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 411, y: 172.58}
+  m_AnchoredPosition: {x: 411, y: 150}
   m_SizeDelta: {x: 706.31, y: 234.81}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1456819670
@@ -7663,8 +7660,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 28
-  m_fontSizeBase: 28
+  m_fontSize: 24
+  m_fontSizeBase: 24
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
