@@ -329,10 +329,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -1166,12 +1166,11 @@ MonoBehaviour:
     tym super tajnym playte\u015Bcie Projektu \"Fasolka\".\n\nGierka ta w za\u0142o\u017Ceniu
     ma pozwoli\u0107 wcieli\u0107 si\u0119 graczowi w polowego alchemika, leczy\u0107
     rannych i chorych w celu zarobienia pieni\u0119dzy.\n\nMikstura sk\u0142ada si\u0119
-    z jednej z 3 baz oraz dw\xF3ch sk\u0142adnik\xF3w. \nPAMI\u0118TAJ - mikstury
-    mo\u017Cesz tworzy\u0107 dopiero po sko\u0144czeniu rozmowy z klientem. \nNajpierw
-    musisz doda\u0107 baz\u0119 za nim przejdziesz do dodawania sk\u0142adnik\xF3w.\n\nWszystkie
+    z jednej z 3 baz oraz 2 sk\u0142adnik\xF3w. \nPAMI\u0118TAJ - mikstury mo\u017Cesz
+    tworzy\u0107 dopiero po sko\u0144czeniu rozmowy z klientem. \nNajpierw musisz
+    doda\u0107 baz\u0119, a nast\u0119pnie doda\u0107 sk\u0142adniki.\n\nWszystkie
     informacje konieczne do stworzenia w\u0142a\u015Bciwego eliksiru znajdziesz w
-    swoim dzienniku. Dziennik w\u0142\u0105czasz klikaj\u0105c TAB (zapoznanie si\u0119
-    z dziennikiem na pocz\u0105tku gry jest usilnie zalecane), mi\u0119dzy stronami
+    swoim dzienniku. Dziennik w\u0142\u0105czasz klikaj\u0105c TAB, mi\u0119dzy stronami
     prze\u0142\u0105czasz si\u0119 przy pomocy klawiszy A/S lub lewej i prawej strza\u0142ki.\n\nMi\u0142ej
     Zabawy!"
   m_isRightToLeft: 0
@@ -5162,6 +5161,18 @@ PrefabInstance:
     - target: {fileID: 8901127660563745434, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -249
+      objectReference: {fileID: 0}
+    - target: {fileID: 8940542152598523129, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8940542152598523129, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1920
+      objectReference: {fileID: 0}
+    - target: {fileID: 8940542152598523129, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
