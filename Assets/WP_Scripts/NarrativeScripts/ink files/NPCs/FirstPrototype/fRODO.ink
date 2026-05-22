@@ -6,7 +6,7 @@
 * Jak się czujesz?
 -> fRODO_Menu2
 * Działo się coś ciekawego w rejonie ostatnio?
-[fRODO] Jeden z klanów orków zdemolował pobliską wioske, nie znałem nikogo stamtąd ale smród palonych ciał doleciał aż pod moją chatkę, do teraz ciężko mi się po tym pozbierać.
+[fRODO] Jeden z klanów orków zdemolował pobliską wioske, nie znałem nikogo stamtąd, ale smród palonych ciał doleciał aż pod moją chatkę, do teraz ciężko mi się po tym pozbierać.
 -> fRODO_Menu1
 *Wiem już wszystko. Zabieram się do roboty!
 -> END

@@ -14,7 +14,7 @@
 === Legobór_Menu2 ===
 [Legobór] Na gorączke, od kilku dni moja głowa płonie a na dodatek kaszel dusi mnie co kilka minut.
 * Czy masz jakieś alergie?
-[Legobór] A tak na truskawki. Szkoda bo są takie piękne...
+[Legobór] A tak na truskawki. Szkoda, bo są takie piękne...
 -> Legobór_Menu2
 * "Powrót"
 -> Legobór_Menu1

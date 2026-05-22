@@ -6,7 +6,7 @@
 * W czym mogę pomóc?
 -> Lud_Krasny_Menu2
 * Dzieje się coś ciekawego u was?
-[Lud Krasny] Słyszałem że ceny żelaza znowu pójdą w górę.
+[Lud Krasny] Słyszałem, że ceny żelaza znowu pójdą w górę.
 -> Lud_Krasny_Menu1
 *Wiem już wszystko. Zabieram się do roboty!
 -> END
