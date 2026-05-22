@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.Rendering;
 using System.Threading.Tasks;
+using System.Runtime.InteropServices.WindowsRuntime;
 
 public class ClientScript : MonoBehaviour
 {
@@ -13,6 +14,8 @@ public class ClientScript : MonoBehaviour
     public UnityEvent ClientFatalMistake;
 
     [SerializeField] int partialCureMarginOfError = 1;
+
+    [SerializeField] LiquidBase defaultBase;
 
 
     bool alergicReaction = false;
@@ -103,6 +106,7 @@ public class ClientScript : MonoBehaviour
         {
             partialCured = false;
         }
+        if (clientDataSO.clientSymptoms.Length == 0) allSymptomesCured = true;
 
         ClientOutcome();
     }
@@ -159,6 +163,7 @@ public class ClientScript : MonoBehaviour
                 return true;
             }
         }
+        if (potion.liquidBase == defaultBase) return true;
         return false;
     }
 

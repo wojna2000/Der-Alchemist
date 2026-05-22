@@ -14,18 +14,21 @@ Cześć, jestem klientem testowym, celem mojego życia jest udowodnić, że syst
 Odpowiedz mi proszę na pytanie wolisz kobiety czy mężczyzn?
 *Kobiety
 Dziękuję za twoją odpowiedź.
+Nic mi nie dolega, podaj mi prosze pustą miksturę.
 ~ Test_Klient_Quest_var = 0
 ~ Test_Klient_Quest_firstTalk = true
 ~ StartEvent("test_Event")
 -> END
 *Mężczyzn
 Dziękuję za twoją odpowiedź.
+Nic mi nie dolega, podaj mi prosze pustą miksturę.
 ~ Test_Klient_Quest_var = 1
 ~ Test_Klient_Quest_firstTalk = true
 ~ StartEvent("test_Event")
 -> END
 *Jestem Aseksualny
 Dziękuję za twoją odpowiedź.
+Nic mi nie dolega, podaj mi prosze pustą miksturę.
 ~ Test_Klient_Quest_var = 2
 ~ Test_Klient_Quest_firstTalk = true
 ~ StartEvent("test_Event")
@@ -44,4 +47,5 @@ Cześć, nie wiem czy mnie pamiętasz, ale pytałem cię o twoje upodobania...
 { Test_Klient_Quest_var == 2:
     Powiedziałeś, że jesteś aseksualny.
 }
--> END
+Znów mi nic nie dolega, podaj mi pustą miksturę.
+-> END 

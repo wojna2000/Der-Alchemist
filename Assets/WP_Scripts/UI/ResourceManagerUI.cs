@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class ResourceManagerUI : MonoBehaviour
 {
@@ -9,13 +10,19 @@ public class ResourceManagerUI : MonoBehaviour
     {
         CloseResourceUI();
     }
-    public void ShowResourceUI()
+    public void ShowResourceUI(float delayTime)
     {
-        UIPanel.SetActive(true);
+        StartCoroutine(ShowUI(delayTime));
     }
 
     public void CloseResourceUI()
     {
         UIPanel.SetActive(false);
+    }
+
+    IEnumerator ShowUI(float delayTime)
+    {
+        yield return new WaitForSeconds(delayTime);
+        UIPanel.SetActive(true);
     }
 }

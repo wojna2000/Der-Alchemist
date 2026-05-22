@@ -18,7 +18,10 @@ MonoBehaviour:
   basicClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
   sadClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
   clientIllnes: {fileID: 11400000, guid: ecf573d83054ee04c951c97d516375a7, type: 2}
-  clientSymptoms: []
+  clientSymptoms:
+  - {fileID: 11400000, guid: c3577dd17984a4240adae4026f46aafb, type: 2}
+  - {fileID: 11400000, guid: 092899a5070ee2f4e9eaa825104b6a25, type: 2}
   clientAllergies:
   - {fileID: 11400000, guid: 93593a5e50f946f4796ad962061d48d6, type: 2}
-  dialogueKnotName: Halfling_NPC_Standard
+  - {fileID: 11400000, guid: 2bbb7dd1eb031424fb99ec82d6e6f7da, type: 2}
+  dialogueKnotName: fRODO_Start

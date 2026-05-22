@@ -18,6 +18,12 @@ INCLUDE NPCs/FirstPrototype/LudKrasny.ink
 INCLUDE NPCs/FirstPrototype/MornWood.ink
 INCLUDE NPCs/FirstPrototype/StukuPuku.ink
 INCLUDE NPCs/FirstPrototype/Szczur.ink
+INCLUDE NPCs/FirstPrototype/Grzegorz.ink
+INCLUDE NPCs/FirstPrototype/fRODO.ink
+INCLUDE NPCs/FirstPrototype/Gimli.ink
+INCLUDE NPCs/FirstPrototype/Legobór.ink
+INCLUDE NPCs/FirstPrototype/Thrall.ink
+INCLUDE NPCs/FirstPrototype/Mortimer.ink
 
 EXTERNAL StartEvent(eventName)
 

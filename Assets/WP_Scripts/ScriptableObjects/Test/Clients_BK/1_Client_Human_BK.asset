@@ -23,4 +23,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
   clientAllergies:
   - {fileID: 11400000, guid: a2c0a38232b483c4c955b55ebd936b1e, type: 2}
-  dialogueKnotName: Human_NPC_Standard
+  - {fileID: 11400000, guid: 3982be6b35a1a2846b1b2c8bbda9fd53, type: 2}
+  - {fileID: 11400000, guid: a48a7c509ad92b649848ed12b7b24d88, type: 2}
+  dialogueKnotName: Grzegorz_Start
