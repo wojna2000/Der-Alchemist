@@ -3,7 +3,7 @@
 [Radek Kamionka] Dzień... dobry... mistrzu.
 -> Radek_Kamionka_Menu1
 === Radek_Kamionka_Menu1 ===
-* A o co dokładnie chodzi?
+* Spokojnie, powiedz, proszę, co ci dolega?
 [Radek Kamionka] Świat cały... wiruje i... straszna... biegunka.
 -> Radek_Kamionka_Menu2
 * Dzieje się tu coś ostatnio wartego uwagi?
