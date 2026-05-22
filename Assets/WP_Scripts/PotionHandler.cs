@@ -130,7 +130,16 @@ public class PotionHandler : MonoBehaviour
             onDebugNeeded.Invoke("Przed rozpoczêciem wa¿enia, skoñcz dialog!");
             return;
         }
-        if (currentPotion == null) return;
+        if (currentPotion == null)
+        {
+            onDebugNeeded.Invoke("Najpierw stwórz miksturê!");
+            return;
+        }
+        if (currentPotion.liquidBase == defaultBase)
+        {
+            onDebugNeeded.Invoke("Ju¿ doda³eœ jedn¹ bazê!");
+            return;
+        }
         currentPotion.liquidBase = newBase;
         onDebugNeeded.Invoke("Dodano bazê " + newBase.baseName);
     }
