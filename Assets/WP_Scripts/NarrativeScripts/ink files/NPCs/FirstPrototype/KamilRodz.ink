@@ -13,9 +13,9 @@
 
 
 === Kamil_Rodz_Menu2 ===
-[Kamil Rodz] Od rana biegam do wychodka i jeszcze kręci mi się w głowie.
+[Kamil Rodz] Jak już mówiłem, strasznie kręci mi się w głowie.
 * Coś jeszcze ci przychodzi do głowy?
-[Kamil Rodz] To chyba wszystko, mistrzu.
+[Kamil Rodz] Od rana co chwilę biegam do wychodka, mistrzu.
 -> Kamil_Rodz_Menu2
 * "Powrót"
 -> Kamil_Rodz_Menu1

@@ -12,9 +12,9 @@
 -> END
 
 === Krasno_Lud_Menu2 ===
-[Krasno_Lud] Kaszlę jak stary komin i jeszcze łeb mnie boli. Potrzebuje lekarstwa.
+[Krasno_Lud] Łeb mnie boli. Potrzebuje lekarstwa.
 * Coś jeszcze ci przychodzi do głowy?
-[Krasno Lud] Nie, to wszystko. Pośpiesz się zaraz mi głowa wybuchnie.
+[Krasno Lud] Kaszlę jak stary komin. Pośpiesz się, zaraz mi głowa wybuchnie.
 -> Krasno_Lud_Menu2
 * "Powrót"
 -> Krasno_Lud_Menu1
