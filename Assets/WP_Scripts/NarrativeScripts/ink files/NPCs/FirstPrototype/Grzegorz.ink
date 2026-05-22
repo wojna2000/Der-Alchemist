@@ -14,7 +14,7 @@
 
 === Grzegorz_Menu2 ===
 * Czy masz jakieś alergie?
-[Grzegorz] Nienawidze tych wstrętnych zdradzieckich kotów. Na ich widok odrazu robie się cały czerwony.
+[Grzegorz] Nienawidze tych wstrętnych zdradzieckich kotów. Na ich widok odrazu robię się cały czerwony.
 -> Grzegorz_Menu2
 * "Powrót"
 -> Grzegorz_Menu1

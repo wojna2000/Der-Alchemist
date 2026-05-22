@@ -14,7 +14,7 @@
 
 === Kobi_Forest_Menu2 ===
 * Masz na coś alergie?
-[Kobi Forest] Nienawidzę psów.
+[Kobi Forest] Prycham od wszelkich sierściuchów.
 -> Kobi_Forest_Menu2
 * "Powrót"
 -> Kobi_Forest_Menu1
