@@ -4,6 +4,7 @@
 -> Stuku_Puku_Menu1
 === Stuku_Puku_Menu1 ===
 * Co ci dolega?
+[Stuku Puku] Wszystko mnie swędzi, mam krosty na całej skórze, a do tego gorączkę.
 -> Stuku_Puku_Menu2
 * Dzieje się tu coś ostatnio wartego uwagi?
 [Stuku Puku] W lasach jest coraz mniej zwierzyny. Mój klan zaraz będzie się musiał przerzucić na inne mięso…
@@ -12,7 +13,6 @@
 -> END
 
 === Stuku_Puku_Menu2 ===
-[Stuku Puku] Wszystko mnie swędzi, mam krosty na całej skórze, a do tego gorączkę.
 * Czy masz jakieś alergie?
 [Stuku Puku] Na widok kota mi niedobrze.
 -> Stuku_Puku_Menu2
