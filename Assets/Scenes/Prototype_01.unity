@@ -1167,8 +1167,9 @@ MonoBehaviour:
     tworzy\u0107 dopiero po sko\u0144czeniu rozmowy z klientem. \nNajpierw musisz
     doda\u0107 baz\u0119, a nast\u0119pnie doda\u0107 sk\u0142adniki.\n\nWszystkie
     informacje konieczne do stworzenia w\u0142a\u015Bciwego eliksiru znajdziesz w
-    swoim dzienniku. Dziennik w\u0142\u0105czasz klikaj\u0105c TAB, mi\u0119dzy stronami
-    prze\u0142\u0105czasz si\u0119 przy pomocy klawiszy A/S lub lewej i prawej strza\u0142ki.\n\nMi\u0142ej
+    swoim dzienniku (TIP: przed rozpocz\u0119ciem gry warto go przejrze\u0107). Dziennik
+    w\u0142\u0105czasz klikaj\u0105c TAB, mi\u0119dzy stronami prze\u0142\u0105czasz
+    si\u0119 przy pomocy klawiszy A/S lub lewej i prawej strza\u0142ki.\n\nMi\u0142ej
     Zabawy!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5302535af1044152a457ed104f1f4b91, type: 2}
