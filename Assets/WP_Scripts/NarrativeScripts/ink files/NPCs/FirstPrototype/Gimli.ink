@@ -1,0 +1,19 @@
+=== Gimli_Start ===
+[Gimli] Ojoj alchemiku... potrzebna mi twa pomoc...
+-> Gimli_Menu1
+=== Gimli_Menu1 ===
+* Co się dzieje przyjacielu?
+-> Gimli_Menu2
+* Co słychać tam na dole?
+[Gimli] Chędożony begard się znalazł... wróc proszę do robienia mikstury, dostatecznie dużo już wycierpiałem.
+-> Gimli_Menu1
+*Wiem już wszystko. Zabieram się do roboty!
+-> END
+
+=== Gimli_Menu2 ===
+[Gimli] Mam wysypke na całym ciele, do tego głowa mnie boli, tak jakby przemaszerował po niej imperialny legion.
+* Czy masz jakieś alergie?
+[Gimli] Nie, raczej nie, jestem prawie pewny że nie.
+-> Gimli_Menu2
+* "Powrót"
+-> Gimli_Menu1

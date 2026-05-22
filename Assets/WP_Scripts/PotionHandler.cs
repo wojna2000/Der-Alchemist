@@ -20,6 +20,11 @@ public class PotionHandler : MonoBehaviour
 
     SpriteRenderer handlerSpriteRenderer;
 
+
+    [Header("DebugEvents - zwracaj¹ String")]
+
+    public UnityEvent<string> onDebugNeeded;
+
     private void Start()
     {
         handlerSpriteRenderer = GetComponent<SpriteRenderer>();
@@ -31,12 +36,14 @@ public class PotionHandler : MonoBehaviour
         if (GameStatesManager.gameState != GameState.PotionMaking)
         {
             Debug.Log("Stan gry to nie jest PotionMakeing!!!");
+            onDebugNeeded.Invoke("Przed rozpoczêciem wa¿enia, skoñcz dialog!");
             return;
         }
         if (currentPotion != null)
         {
             Debug.Log("There is another active potion!!!");
-                return;
+            onDebugNeeded.Invoke("Ju¿ zacz¹³eœ zrobiæ inn¹ miksturê!");
+            return;
         }
         currentPotion = new Potion();
         currentPotion.liquidBase = defaultBase;
@@ -51,16 +58,19 @@ public class PotionHandler : MonoBehaviour
         if (GameStatesManager.gameState != GameState.PotionMaking)
         {
             Debug.Log("Stan gry to nie jest PotionMakeing!!!");
+            onDebugNeeded.Invoke("Przed rozpoczêciem wa¿enia, skoñcz dialog!");
             return;
         }
         if (currentPotion.liquidBase == defaultBase)
         {
             Debug.Log("There is not base in potion!!!");
+            onDebugNeeded.Invoke("Najpierw wybierz bazê!");
             return;
         }
         if (currentPotion == null || (currentPotion.firstIngredient != defaultIngredient && currentPotion.secondIngredient != defaultIngredient))
         {
             Debug.Log("No potion or potion full");
+            onDebugNeeded.Invoke("Brak misktury, lub misktura pe³na");
             return;
         }
 
@@ -75,6 +85,7 @@ public class PotionHandler : MonoBehaviour
             handlerSpriteRenderer.sprite = handlerSprites[3];
         }
         Debug.Log("Ingredient added");
+        onDebugNeeded.Invoke("Sk³adnik dodany");
     }
     public void PotionUsed()
     {
@@ -88,6 +99,7 @@ public class PotionHandler : MonoBehaviour
         if (GameStatesManager.gameState != GameState.PotionMaking)
         {
             Debug.Log("Stan gry to nie jest PotionMakeing!!!");
+            onDebugNeeded.Invoke("Przed rozpoczêciem wa¿enia, skoñcz dialog!");
             return;
         }
         PotionGive.Invoke(currentPotion);
@@ -115,10 +127,12 @@ public class PotionHandler : MonoBehaviour
         if (GameStatesManager.gameState != GameState.PotionMaking)
         {
             Debug.Log("Stan gry to nie jest PotionMakeing!!!");
+            onDebugNeeded.Invoke("Przed rozpoczêciem wa¿enia, skoñcz dialog!");
             return;
         }
         if (currentPotion == null) return;
         currentPotion.liquidBase = newBase;
+        onDebugNeeded.Invoke("Dodano bazê " + newBase.baseName);
     }
 
     public void GiveAntyAlergic(int index)
@@ -126,11 +140,13 @@ public class PotionHandler : MonoBehaviour
         if (GameStatesManager.gameState != GameState.PotionMaking)
         {
             Debug.Log("Stan gry to nie jest PotionMakeing!!!");
+            onDebugNeeded.Invoke("Przed rozpoczêciem wa¿enia, skoñcz dialog!");
             return;
         }
         if (currentPotion.liquidBase == defaultBase)
         {
             Debug.Log("There is not base in potion!!!");
+            onDebugNeeded.Invoke("Najpierw dodaj bazê");
             return;
         }
         if (index > 3 || index < 1)
@@ -141,14 +157,17 @@ public class PotionHandler : MonoBehaviour
         if (index == 1)
         {
             currentPotion.firstAntyAllergicIngredient = true;
+            onDebugNeeded.Invoke("Dodano pierwszy AntyAlergen!");
         }
         else if(index == 2)
         {
             currentPotion.secondAntyAllergicIngredient = true;
+            onDebugNeeded.Invoke("Dodano drugi AntyAlergen!");
         }
         else if (index == 3)
         {
             currentPotion.thirdAntyAllergicIngredient = true;
+            onDebugNeeded.Invoke("Dodano trzeci AntyAlergen!");
         }
     }
 }
