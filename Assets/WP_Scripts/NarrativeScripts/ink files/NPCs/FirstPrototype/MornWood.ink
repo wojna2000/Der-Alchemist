@@ -1,6 +1,6 @@
 === Morn_Wood_Start ===
 [Ozajasz] Witam, co cię tu sprowadza?
-[Morn Wood] Zobaczymy  czy twoja wiedza  okaże się dziś użyteczna.
+[Morn Wood] Zobaczymy, czy twoja wiedza okaże się dziś użyteczna.
 -> Morn_Wood_Menu1
 === Morn_Wood_Menu1 ===
 * To w czym mogę pomóc?
@@ -14,7 +14,7 @@
 === Morn_Wood_Menu2 ===
 [Morn Wood] Mam zawroty głowy i mdłości.
 * Coś jeszcze ci przychodzi do głowy?
-[Morn Wood] To wszystko alchemiku.
+[Morn Wood] To wszystko, alchemiku.
 -> Morn_Wood_Menu2
 * "Powrót"
 -> Morn_Wood_Menu1

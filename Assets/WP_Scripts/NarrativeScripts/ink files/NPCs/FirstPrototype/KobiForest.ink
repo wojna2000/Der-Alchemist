@@ -6,7 +6,7 @@
 * Czy coś ci dolega?
 -> Kobi_Forest_Menu2
 * Co u ciebie słychać?
-[Kobi Forest] Nie odzywaj się już i daj mi te lekarstwo.
+[Kobi Forest] Nie odzywaj się już i daj mi to lekarstwo.
 -> Kobi_Forest_Menu1
 *Wiem już wszystko. Zabieram się do roboty!
 -> END

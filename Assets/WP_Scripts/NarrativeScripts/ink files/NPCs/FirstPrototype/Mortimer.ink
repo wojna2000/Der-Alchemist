@@ -1,5 +1,5 @@
 === Mortimer_Start ===
-[Mortimer] Potrzebuje szybkiej pomocy bo zaraz wydalę własne jelita.
+[Mortimer] Potrzebuje szybkiej pomocy, bo zaraz jelita same opuszczą moje ciało.
 -> Mortimer_Menu1
 === Mortimer_Menu1 ===
 * O co dokładnie chodzi?
@@ -11,9 +11,9 @@
 -> END
 
 === Mortimer_Menu2 ===
-[Mortimer] O co może chodzić?!? Cały czas tylko sram a do kompletu boli mnie głowa.
+[Mortimer] O co może chodzić?!? Cały czas tylko latam do wychodka, a do kompletu boli mnie głowa.
 * Czy jesteś na coś uczulony?
-[Mortimer] Ani mi się waż dodawać cokolwiek co miało styczność z orzechami bo mi dupę rozsadzi.
+[Mortimer] Zazwyczaj po orzechach tak mnie goni, dlatego ich unikam.
 -> Mortimer_Menu2
 * "Powrót"
 -> Mortimer_Menu1

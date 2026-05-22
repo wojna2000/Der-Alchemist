@@ -12,7 +12,7 @@
 -> END
 
 === Stuku_Puku_Menu2 ===
-[Stuku Puku] Mam wysypkę i gorączkę.
+[Stuku Puku] Wszystko mnie swędzi, mam krosty na całej skórze, a do tego gorączkę.
 * Czy masz jakieś alergie?
 [Stuku Puku] Na widok kota mi niedobrze.
 -> Stuku_Puku_Menu2
