@@ -417,7 +417,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &127003340
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2676,7 +2676,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5686270656415849660, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5992488872236794353, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
       propertyPath: m_Pivot.x
@@ -4564,7 +4564,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1910187169049262182, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1931239082340931577, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Type
@@ -4847,7 +4847,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4324269605280828859, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4413378625447309760, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
@@ -4913,7 +4913,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5131808514633624060, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5289105576908642437, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
