@@ -24,4 +24,4 @@ MonoBehaviour:
   clientAllergies:
   - {fileID: 11400000, guid: 575ccfe46c11ca44b90923fb06d55e42, type: 2}
   - {fileID: 11400000, guid: 0f05ad32366e1d147bc8ca64a1ca0343, type: 2}
-  dialogueKnotName: Lizard_NPC_Standard
+  dialogueKnotName: Mortimer_Start
