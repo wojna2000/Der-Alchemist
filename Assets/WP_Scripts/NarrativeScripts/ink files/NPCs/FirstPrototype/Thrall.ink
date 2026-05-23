@@ -4,10 +4,10 @@
 -> Thrall_Menu1
 === Thrall_Menu1 ===
 * Co ci dolega?
-[Thrall] A nie widać> Na dodatek od tygodnia czuję jak całe moje ciało płonie.
+[Thrall] A nie widać? Na dodatek od tygodnia czuję jak całe moje ciało płonie.
 -> Thrall_Menu2
 * Co u ciebie słychać?
-[Thrall] Oprócz tego, że wyglądam jak gówno w zielone kropki, to nic ciekawego.
+[Thrall] Oprócz tego, że cały się świecę i wyglądam jak gówno w zielone kropki, to nic ciekawego.
 -> Thrall_Menu1
 *Wiem już wszystko. Zabieram się do roboty!
 -> END
