@@ -4,6 +4,7 @@
 -> Krasno_Lud_Menu1
 === Krasno_Lud_Menu1 ===
 * Co ci dolega?
+[Krasno_Lud] Łeb mnie boli. Potrzebuje lekarstwa.
 -> Krasno_Lud_Menu2
 * Słyszałeś ostatnio coś ciekawego?
 [Krasno Lud] Podobno elfy znowu próbują wykupić kopalnie na północy. Skurwysyny, nigdy nam nie odpuszczą.
@@ -12,7 +13,6 @@
 -> END
 
 === Krasno_Lud_Menu2 ===
-[Krasno_Lud] Łeb mnie boli. Potrzebuje lekarstwa.
 * Coś jeszcze ci przychodzi do głowy?
 [Krasno Lud] Kaszlę jak stary komin. Pośpiesz się, zaraz mi głowa wybuchnie.
 -> Krasno_Lud_Menu2

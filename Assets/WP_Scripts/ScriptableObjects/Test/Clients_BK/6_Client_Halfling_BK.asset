@@ -23,4 +23,5 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 092899a5070ee2f4e9eaa825104b6a25, type: 2}
   clientAllergies:
   - {fileID: 11400000, guid: 93593a5e50f946f4796ad962061d48d6, type: 2}
+  - {fileID: 11400000, guid: 2bbb7dd1eb031424fb99ec82d6e6f7da, type: 2}
   dialogueKnotName: fRODO_Start

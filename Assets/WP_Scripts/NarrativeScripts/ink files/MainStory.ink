@@ -24,6 +24,7 @@ INCLUDE NPCs/FirstPrototype/Gimli.ink
 INCLUDE NPCs/FirstPrototype/Legobór.ink
 INCLUDE NPCs/FirstPrototype/Thrall.ink
 INCLUDE NPCs/FirstPrototype/Mortimer.ink
+INCLUDE NPCs/FirstPrototype/RadekKamion.ink
 
 EXTERNAL StartEvent(eventName)
 

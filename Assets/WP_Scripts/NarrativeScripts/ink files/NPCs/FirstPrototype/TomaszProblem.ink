@@ -6,6 +6,7 @@
 
 === Tomasz_Problem_Menu1 ===
 *Powiedz mi co dokładnie się dzieje?
+[Tomasz Problem] W brzuchu mi się przelewa i odczuwam w nim okropny ból.
 -> Tomasz_Problem_Menu2
 *Jakieś wieści z twoich okolic?
 [Tomasz Problem] Zebrało ci się na pogawędki? Ja tu cierpię...
@@ -14,7 +15,6 @@
 -> END
 
 === Tomasz_Problem_Menu2 ===
-[Tomasz Problem] W brzuchu mi się przelewa i odczuwam w nim okropny ból.
 *Coś jeszcze o czym powinienem wiedzieć?
 [Tomasz Problem] Nieee, pospiesz się, czuję, że zaraz rozsadzi mnie od środka.
 -> Tomasz_Problem_Menu2
