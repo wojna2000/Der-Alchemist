@@ -15,7 +15,7 @@
 
 === Radek_Kamionka_Menu2 ===
 * Coś jeszcze ci przychodzi do głowy?
-[Kamil Rodz] Oddychać... tak ciężko, mistrzu.
+[Radek Kamionka] Oddychać... tak ciężko, mistrzu.
 -> Radek_Kamionka_Menu2
 * [Powrót]
 Na ten moment to chyba wszystko.
