@@ -12,9 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54503e3e1bd202f45951c2a7f8f6d2e2, type: 3}
   m_Name: Radek_Kamionka
   m_EditorClassIdentifier: Assembly-CSharp::Client
-  clientName: Kamil Rodz
+  clientName: Radek Kamionka
   clientRace: 6
   designeNotes: 
+  clientsTags: 
   basicClientSprite: {fileID: 0}
   sadClientSprite: {fileID: 0}
   clientIllnes: {fileID: 11400000, guid: ecf573d83054ee04c951c97d516375a7, type: 2}
