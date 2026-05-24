@@ -3,7 +3,7 @@
 [Radek Kamionka] Dzień... dobry... mistrzu.
 -> Radek_Kamionka_Menu1
 === Radek_Kamionka_Menu1 ===
-* Spokojnie, powiedz proszę, co ci dolega?
+* Powiedz proszę, co ci dolega?
 [Radek Kamionka] Świat cały... wiruje i... straszna... biegunka.
 -> Radek_Kamionka_Menu2
 * Dzieje się tu coś ostatnio wartego uwagi?
@@ -17,5 +17,6 @@
 * Coś jeszcze ci przychodzi do głowy?
 [Kamil Rodz] Oddychać... tak ciężko, mistrzu.
 -> Radek_Kamionka_Menu2
-* "Powrót"
+* [Powrót]
+Na ten moment to chyba wszystko.
 -> Radek_Kamionka_Menu1
