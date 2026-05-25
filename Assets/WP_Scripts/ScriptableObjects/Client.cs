@@ -8,6 +8,8 @@ public class Client : ScriptableObject
     public RacesEnum clientRace;
     [SerializeField] string designeNotes;
 
+    public ClientsTag[] clientsTags;
+
     [Header("Grafiki klienta")]
     public Sprite basicClientSprite;
     public Sprite sadClientSprite;
@@ -32,4 +34,9 @@ public class Client : ScriptableObject
         }
     }
 
+}
+
+public enum ClientsTag
+{
+    noneTag = 0
 }

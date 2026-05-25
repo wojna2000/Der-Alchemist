@@ -3724,7 +3724,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: -965, y: -163}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &842797210
@@ -10782,15 +10782,15 @@ PrefabInstance:
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[0]'
       value: 
-      objectReference: {fileID: 11400000, guid: 020a21b25191471429119d677cc6a2a1, type: 2}
+      objectReference: {fileID: 11400000, guid: 4788223d9e749c644a9839a26e17cb80, type: 2}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[1]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 11400000, guid: 020a21b25191471429119d677cc6a2a1, type: 2}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[2]'
       value: 
-      objectReference: {fileID: 11400000, guid: 4788223d9e749c644a9839a26e17cb80, type: 2}
+      objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[3]'
       value: 
