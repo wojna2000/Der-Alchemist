@@ -330,7 +330,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
   m_UiScaleMode: 1
-  m_ReferencePixelsPerUnit: 100
+  m_ReferencePixelsPerUnit: 32
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
@@ -4573,7 +4573,7 @@ PrefabInstance:
       objectReference: {fileID: 6417177031780147543, guid: f528f86ee2f04344a9fd4a02efbdfa15, type: 3}
     - target: {fileID: 1931239082340931577, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Color.a
-      value: 0.9647059
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1931239082340931577, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Color.b
@@ -4816,7 +4816,7 @@ PrefabInstance:
       objectReference: {fileID: 6417177031780147543, guid: f528f86ee2f04344a9fd4a02efbdfa15, type: 3}
     - target: {fileID: 4065089356682248848, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Color.a
-      value: 0.9647059
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4065089356682248848, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Color.b
@@ -6051,6 +6051,7 @@ GameObject:
   - component: {fileID: 1186954824}
   - component: {fileID: 1186954823}
   - component: {fileID: 1186954826}
+  - component: {fileID: 1186954827}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -6101,7 +6102,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 5.625
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -6176,6 +6177,30 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &1186954827
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1186954822}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c88f5cead0c0b2a4eb05b5900433f8d1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.PixelPerfectCamera
+  m_ComponentVersion: 1
+  m_AssetsPPU: 16
+  m_RefResolutionX: 320
+  m_RefResolutionY: 180
+  m_CropFrame: 1
+  m_GridSnapping: 0
+  m_FilterMode: 0
+  m_UpscaleRT: 0
+  m_PixelSnapping: 0
+  m_CropFrameX: 0
+  m_CropFrameY: 0
+  m_StretchFill: 0
 --- !u!1 &1222518910
 GameObject:
   m_ObjectHideFlags: 0
