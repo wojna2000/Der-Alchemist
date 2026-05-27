@@ -2,6 +2,7 @@ using UnityEngine;
 using TMPro;
 using Ink.Runtime;
 using System.Collections;
+using UnityEngine.InputSystem;
 
 public class DialogueUiManager : MonoBehaviour
 {
@@ -34,6 +35,8 @@ public class DialogueUiManager : MonoBehaviour
 
         ClientManager.Instance.clientsEvents.OnClientFinished += ClientEnded;
 
+        InputManager.Instance.OnLMBClicked.action.performed += ContiniueStoryClick;
+
 
     }
 
@@ -45,13 +48,14 @@ public class DialogueUiManager : MonoBehaviour
 
         ClientManager.Instance.clientsEvents.OnClientFinished -= ClientEnded;
 
+        InputManager.Instance.OnLMBClicked.action.performed -= ContiniueStoryClick;
+
 
     }
     private void EnterDialogue(string knotName)
     {
         if (proceedingDialogue)
         {
-         ContinueOrEndStory();
             return;
         }
         activeNPCKnot = knotName;
@@ -98,6 +102,14 @@ public class DialogueUiManager : MonoBehaviour
         }
     }
 
+    private void ContiniueStoryClick(InputAction.CallbackContext context)
+    {
+        if (!proceedingDialogue)
+        {
+            return;
+        }
+        ContinueOrEndStory();
+    }
     private void ChoiceInDialogue(int choiceIndex)
     {
         story.ChooseChoiceIndex(choiceIndex);
