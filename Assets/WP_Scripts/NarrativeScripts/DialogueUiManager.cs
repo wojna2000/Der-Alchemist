@@ -49,7 +49,11 @@ public class DialogueUiManager : MonoBehaviour
     }
     private void EnterDialogue(string knotName)
     {
-        if (proceedingDialogue) return;
+        if (proceedingDialogue)
+        {
+         ContinueOrEndStory();
+            return;
+        }
         activeNPCKnot = knotName;
         NarrativeManager.Instance.UnityToInk(activeNPCKnot);
         GameStatesManager.gameState = GameState.DialogueState;
