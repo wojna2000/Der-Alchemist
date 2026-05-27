@@ -1,6 +1,7 @@
 using UnityEngine;
 using TMPro;
-
+using System;
+[Serializable]
 public class TypeWriterTool
 {
     public bool typingFinished = true;
