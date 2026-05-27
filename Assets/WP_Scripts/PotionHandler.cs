@@ -33,7 +33,7 @@ public class PotionHandler : MonoBehaviour
 
     public void CreatPotion()
     {
-        if (GameStatesManager.gameState != GameState.PotionMaking)
+        if (GameStatesManager.GameState != GameState.PotionMaking)
         {
             Debug.Log("Stan gry to nie jest PotionMakeing!!!");
             onDebugNeeded.Invoke("Przed rozpoczêciem wa¿enia, skoñcz dialog!");
@@ -55,7 +55,7 @@ public class PotionHandler : MonoBehaviour
 
     public void AddIngredient(Ingredient newIngredient)
     {
-        if (GameStatesManager.gameState != GameState.PotionMaking)
+        if (GameStatesManager.GameState != GameState.PotionMaking)
         {
             Debug.Log("Stan gry to nie jest PotionMakeing!!!");
             onDebugNeeded.Invoke("Przed rozpoczêciem wa¿enia, skoñcz dialog!");
@@ -96,7 +96,7 @@ public class PotionHandler : MonoBehaviour
 
     public void GivePotion()
     {
-        if (GameStatesManager.gameState != GameState.PotionMaking)
+        if (GameStatesManager.GameState != GameState.PotionMaking)
         {
             Debug.Log("Stan gry to nie jest PotionMakeing!!!");
             onDebugNeeded.Invoke("Przed rozpoczêciem wa¿enia, skoñcz dialog!");
@@ -124,7 +124,7 @@ public class PotionHandler : MonoBehaviour
 
     public void GiveBaseToPotion(LiquidBase newBase)
     {
-        if (GameStatesManager.gameState != GameState.PotionMaking)
+        if (GameStatesManager.GameState != GameState.PotionMaking)
         {
             Debug.Log("Stan gry to nie jest PotionMakeing!!!");
             onDebugNeeded.Invoke("Przed rozpoczêciem wa¿enia, skoñcz dialog!");
@@ -146,7 +146,7 @@ public class PotionHandler : MonoBehaviour
 
     public void GiveAntyAlergic(int index)
     {
-        if (GameStatesManager.gameState != GameState.PotionMaking)
+        if (GameStatesManager.GameState != GameState.PotionMaking)
         {
             Debug.Log("Stan gry to nie jest PotionMakeing!!!");
             onDebugNeeded.Invoke("Przed rozpoczêciem wa¿enia, skoñcz dialog!");

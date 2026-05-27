@@ -1,12 +1,28 @@
+using System;
 using UnityEngine;
 
 public class GameStatesManager : MonoBehaviour
 {
     public static GameStatesManager instance;
 
-    public static GameState gameState;
+    private static GameState _gameState;
+
+    public static GameState GameState
+    {
+        get => _gameState;
+        set 
+        {
+        if (_gameState != value)
+            {
+                _gameState = value;
+                OnGameStateChange?.Invoke();
+            }
+        }
+    }
 
     [SerializeField] GameState startGameState;
+
+    public static event Action OnGameStateChange;
 
     private void Awake()
     {
@@ -22,6 +38,6 @@ public class GameStatesManager : MonoBehaviour
 
     public void ChangeGameState(GameState newGameState)
     {
-        gameState = newGameState;
+        _gameState = newGameState;
     }
 }

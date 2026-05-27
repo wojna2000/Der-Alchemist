@@ -60,7 +60,7 @@ public class DialogueUiManager : MonoBehaviour
         }
         activeNPCKnot = knotName;
         NarrativeManager.Instance.UnityToInk(activeNPCKnot);
-        GameStatesManager.gameState = GameState.DialogueState;
+        GameStatesManager.GameState = GameState.DialogueState;
         proceedingClient = true;
         proceedingDialogue = true;
 
@@ -97,7 +97,7 @@ public class DialogueUiManager : MonoBehaviour
         }
         if(story.canContinue == false && story.currentChoices.Count <= 0)
         {
-            GameStatesManager.gameState = GameState.PotionMaking;
+            GameStatesManager.GameState = GameState.PotionMaking;
             StartCoroutine(WaitForPotionGive());
         }
     }
