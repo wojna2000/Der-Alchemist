@@ -15,7 +15,8 @@ public class DialogueUiManager : MonoBehaviour
 
     public static Story story;
 
-   
+    [Header("DialogueTools")]
+    [SerializeField] TypeWriterTool typeWriterTool;
     private bool proceedingDialogue = false;
     private bool proceedingClient = false;
 
@@ -81,9 +82,16 @@ public class DialogueUiManager : MonoBehaviour
     public void ContinueOrEndStory()
     {
         if (!proceedingDialogue) return;
-        if (story.canContinue)
+        if (story.canContinue || typeWriterTool.typingFinished == false)
         {
-            dialogueTXTWindow.text = story.Continue();
+            if (typeWriterTool.typingFinished)
+            {
+                typeWriterTool.typeText(story.Continue());
+            }
+            else
+            {
+                typeWriterTool.SpeedUp();
+            }
         }
         else if(story.currentChoices.Count > 0)
         {

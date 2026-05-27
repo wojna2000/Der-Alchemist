@@ -3683,6 +3683,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameStatesManager
       objectReference: {fileID: 0}
+    - target: {fileID: 8893606431473130814, guid: 292e0ab84edec1d4d8007a3bf9e6a152, type: 3}
+      propertyPath: startGameState
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5978,9 +5982,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.12790698
+    x: 0
     y: 0
-    width: 0.74418604
+    width: 1
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
