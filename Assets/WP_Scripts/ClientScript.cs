@@ -28,7 +28,7 @@ public class ClientScript : MonoBehaviour
 
     private void Start()
     {
-       clientSymptomsCuredNum = clientDataSO.clientSymptoms.Length;
+       
     }
     private void OnEnable()
     {
@@ -45,6 +45,7 @@ public class ClientScript : MonoBehaviour
     //Function which checks potion after giveing it to the client!
     public void CureCheck(Potion potion)
     {
+        clientSymptomsCuredNum = clientDataSO.clientSymptoms.Length;
         Debug.Log("CureCheck began");
         if (clientDataSO == null)
         {
