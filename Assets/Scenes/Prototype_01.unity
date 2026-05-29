@@ -11850,6 +11850,22 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: 819066b884488e84db9c61fc57d19a53, type: 3}
+    - target: {fileID: 6551737646856631768, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: m_Size.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6551737646856631768, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: m_Size.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6551737646856631768, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6551737646856631768, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1.5
+      objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: testSound.Path
       value: event:/click
