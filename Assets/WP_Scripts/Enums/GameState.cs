@@ -3,5 +3,7 @@ using UnityEngine;
 public enum GameState
 {
    DialogueState,
-   PotionMaking
+   PotionMaking,
+   ResourceManagment,
+   WaitingForClient
 }
