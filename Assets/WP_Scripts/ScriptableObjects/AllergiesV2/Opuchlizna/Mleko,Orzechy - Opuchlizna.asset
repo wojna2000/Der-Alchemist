@@ -30,4 +30,4 @@ MonoBehaviour:
       firstIngredient: {fileID: 11400000, guid: 4b3b4200f5ac6394e8b7a8b72d4070b7, type: 2}
       secondIngredient: {fileID: 11400000, guid: e44e92d5d4bb4a84e82cf6e3e3c850f8, type: 2}
     antyAllergensCount: 1
-  antyAllergensIndex: 1
+  antyAllergensIndex: 2
