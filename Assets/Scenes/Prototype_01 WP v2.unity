@@ -10272,10 +10272,12 @@ MonoBehaviour:
   headPlace: {fileID: 269853098}
   bodyPlace: {fileID: 47335994}
   hairPlace: {fileID: 683181879}
-  HumanHeadSpritesSet: []
+  HumanHeadSpritesSet:
+  - headSprite: {fileID: 21300000, guid: f39bab547c5a5134097de2c5e06758a3, type: 3}
+    hairSprite: {fileID: 0}
   ElvesHeadSpritesSet:
-  - headSprite: {fileID: 0}
-    hairSprite: {fileID: 21300000, guid: e07f218c45b92aa4a81b9505a3fd90ca, type: 3}
+  - headSprite: {fileID: 21300000, guid: e07f218c45b92aa4a81b9505a3fd90ca, type: 3}
+    hairSprite: {fileID: 0}
   HalflingHeadSpritesSet:
   - headSprite: {fileID: 21300000, guid: 65ae693a54ff39d4e90caa80bda40b92, type: 3}
     hairSprite: {fileID: 0}
