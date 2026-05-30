@@ -27,12 +27,13 @@ public class ClientScript : MonoBehaviour
 
     int clientSymptomsCuredNum;
 
+    [SerializeField] ClientWindow clientWindow;
 
     [Header("Client queue setup")]
     [SerializeField] float clientDelay;
     private void Start()
     {
-        StartClientDialogue();
+        StartNewClientProcedure();
     }
 
    
@@ -252,6 +253,10 @@ public class ClientScript : MonoBehaviour
 
     IEnumerator ClientProcedure()
     {
+        while (GameStatesManager.GameState != GameState.DialogueState)
+        {
+            yield return null;
+        }
         yield return new WaitForSeconds(clientDelay);
         StartClientDialogue();
     }

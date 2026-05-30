@@ -36,8 +36,33 @@ public class GameStatesManager : MonoBehaviour
         }
     }
 
-    public void ChangeGameState(GameState newGameState)
+    private void Start()
     {
-        _gameState = newGameState;
+        _gameState = startGameState;
+        Debug.Log("Current Game State: " + GameState);
+    }
+    public void ChangeGameState(int enumIndex)
+    {
+        if (enumIndex == 0)
+        {
+           _gameState = GameState.DialogueState;
+        }
+        else if (enumIndex == 1)
+        {
+            _gameState = GameState.PotionMaking;
+        }
+        else if(enumIndex == 2)
+        {
+            _gameState = GameState.ResourceManagment;
+        }
+        else if(enumIndex == 3)
+        {
+            _gameState = GameState.WaitingForClient;
+        }
+        else if(enumIndex == 4)
+        {
+            _gameState = GameState.BeginOfTheGame;
+        }
+        OnGameStateChange?.Invoke();
     }
 }

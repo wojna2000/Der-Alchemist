@@ -4,7 +4,15 @@ public class ClientWindow : MonoBehaviour
 {
     public GameObject headPlace;
     public GameObject bodyPlace;
-    void Start()
+
+    [SerializeField] NPCSpritesSet[] HumanSpritesSet;
+    [SerializeField] NPCSpritesSet[] ElvesSpritesSet;
+    [SerializeField] NPCSpritesSet[] HalflingsSpritesSet;
+    [SerializeField] NPCSpritesSet[] OrcSpritesSet;
+    [SerializeField] NPCSpritesSet[] DwarfSpritesSet;
+    [SerializeField] NPCSpritesSet[] LacertanSpritesSet;
+    
+    private void Start()
     {
         
     }
