@@ -4,7 +4,7 @@ Witam w mojej przyczepie, w czym moge pomóc?
 -> Krasno_Lud_Menu1
 === Krasno_Lud_Menu1 ===
 * Co ci dolega?
-[Krasno_Lud] Łeb mnie boli. Potrzebuje lekarstwa.
+[Krasno Lud] Łeb mnie boli. Potrzebuje lekarstwa.
 -> Krasno_Lud_Menu2
 * Słyszałeś ostatnio coś ciekawego?
 [Krasno Lud] Podobno elfy znowu próbują wykupić kopalnie na północy. Skurwysyny, nigdy nam nie odpuszczą.
