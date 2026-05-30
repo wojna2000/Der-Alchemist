@@ -15,6 +15,7 @@ public class ClientManager : MonoBehaviour
     [SerializeField] DayClientsList[] dayClientsLists;
 
     public UnityEvent onNextDay;
+    public UnityEvent onNextClient;
     
     void Awake()
     {
@@ -46,6 +47,7 @@ public class ClientManager : MonoBehaviour
         if (clientNumIndex >= dayClientsLists[dayIndex].dailyClients.Count) NextDay();
         if (dayClientsLists[dayIndex].dailyClients[clientNumIndex] == null) TakeClientFromPool();
         clientsEvents.NextClientData(dayClientsLists[dayIndex].dailyClients[clientNumIndex]);
+        onNextClient.Invoke();
     }
     void NextDay()
     {

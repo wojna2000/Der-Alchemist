@@ -3,6 +3,7 @@ using UnityEngine.Events;
 using UnityEngine.Rendering;
 using System.Threading.Tasks;
 using System.Runtime.InteropServices.WindowsRuntime;
+using System.Collections;
 
 public class ClientScript : MonoBehaviour
 {
@@ -26,10 +27,15 @@ public class ClientScript : MonoBehaviour
 
     int clientSymptomsCuredNum;
 
+
+    [Header("Client queue setup")]
+    [SerializeField] float clientDelay;
     private void Start()
     {
-       
+        StartClientDialogue();
     }
+
+   
     private void OnEnable()
     {
         ClientManager.Instance.clientsEvents.OnNextClientData += GiveClientData;
@@ -237,5 +243,16 @@ public class ClientScript : MonoBehaviour
     public void StartClientDialogue()
     {
         NarrativeManager.Instance.dialogueEventManager.EnterDialogue(clientDataSO.DialogueKnotName);
+    }
+
+    public void StartNewClientProcedure()
+    {
+        StartCoroutine(ClientProcedure());
+    }
+
+    IEnumerator ClientProcedure()
+    {
+        yield return new WaitForSeconds(clientDelay);
+        StartClientDialogue();
     }
 }
