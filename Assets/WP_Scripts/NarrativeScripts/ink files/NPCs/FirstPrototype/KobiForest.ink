@@ -1,5 +1,5 @@
 === Kobi_Forest_Start ===
-[Ozajasz] Witam w czym mogę pomóc?
+Witam w czym mogę pomóc?
 [Kobi Forest] Mam nadzieję, że wiesz co robisz.
 -> Kobi_Forest_Menu1
 === Kobi_Forest_Menu1 ===
@@ -16,5 +16,6 @@
 * Masz na coś alergie?
 [Kobi Forest] Prycham od wszelkich sierściuchów.
 -> Kobi_Forest_Menu2
-* "Powrót"
+* [Powrót]
+Na ten moment to chyba wszystko.
 -> Kobi_Forest_Menu1
