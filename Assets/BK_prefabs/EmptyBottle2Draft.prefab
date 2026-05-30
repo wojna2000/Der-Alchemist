@@ -31,6 +31,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3490760052257082307}
+  - {fileID: 4323097837355993401}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &7524200847925000922
@@ -92,6 +93,68 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1001 &8431448417231462073
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 7280350891233433679}
+    m_Modifications:
+    - target: {fileID: 5691493564203227008, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5691493564203227008, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5691493564203227008, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5691493564203227008, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5691493564203227008, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5691493564203227008, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5691493564203227008, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5691493564203227008, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 5691493564203227008, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5691493564203227008, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7908232698654002715, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+      propertyPath: m_Name
+      value: SteamParticleSystem
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+--- !u!4 &4323097837355993401 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5691493564203227008, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+  m_PrefabInstance: {fileID: 8431448417231462073}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &9026208790684703395
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -100,6 +163,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7280350891233433679}
     m_Modifications:
+    - target: {fileID: 168805189298636514, guid: 9fde64732f17f3843b44730fd462bb6e, type: 3}
+      propertyPath: looping
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 168805189298636514, guid: 9fde64732f17f3843b44730fd462bb6e, type: 3}
+      propertyPath: playOnAwake
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4076086700402356083, guid: 9fde64732f17f3843b44730fd462bb6e, type: 3}
       propertyPath: m_Name
       value: BottleParticleSystem
