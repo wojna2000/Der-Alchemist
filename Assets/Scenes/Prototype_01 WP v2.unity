@@ -660,8 +660,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "W\xF3dka:\n\n\n[IKONKA] Orc\n\n[IKONKA] Elf\n\n[IKONKA] Lacertan"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1011,8 +1011,8 @@ MonoBehaviour:
     \n- Uczucie palenia w grdyce, szczeg\xF3lnie przy oddychaniu\n\n\nGoblinia Wysypka\n-
     Wysoka gor\u0105czka\n- Jasnozielona, niemal fluorescencyjna wysypka"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1673,8 +1673,8 @@ MonoBehaviour:
   m_text: "Pi\xF3ra Rajskiego Ptaka\n\n                 Leczy problemy trawienne
     oraz \u0142agodzi b\xF3l\n                 brzucha."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2376,8 +2376,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Samogon Wi\u015Bniowy"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4207,8 +4207,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Wywar z zi\xF3\u0142 pe\u0142ni ksi\u0119\u017Cyca"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4345,8 +4345,8 @@ MonoBehaviour:
   m_text: "Sk\u0142adniki wejd\u0105 w prawid\u0142ow\u0105 reakcj\u0119 magiczn\u0105
     z dan\u0105 baz\u0105 tylko dla poni\u017Cszych ras:"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4717,6 +4717,10 @@ PrefabInstance:
       value: 28
       objectReference: {fileID: 0}
     - target: {fileID: 1600138371665702559, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 1600138371665702559, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontColor.b
       value: 0
       objectReference: {fileID: 0}
@@ -4733,8 +4737,16 @@ PrefabInstance:
       value: 28
       objectReference: {fileID: 0}
     - target: {fileID: 1600138371665702559, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 1600138371665702559, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4278190080
+      objectReference: {fileID: 0}
+    - target: {fileID: 1600138371665702559, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1750857582005661363, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Name
@@ -4777,6 +4789,10 @@ PrefabInstance:
       value: 82
       objectReference: {fileID: 0}
     - target: {fileID: 1970707533724918756, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 1970707533724918756, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontColor.b
       value: 0
       objectReference: {fileID: 0}
@@ -4793,8 +4809,16 @@ PrefabInstance:
       value: 82
       objectReference: {fileID: 0}
     - target: {fileID: 1970707533724918756, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 1970707533724918756, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4278190080
+      objectReference: {fileID: 0}
+    - target: {fileID: 1970707533724918756, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1989006675999660864, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
@@ -4940,6 +4964,10 @@ PrefabInstance:
       value: 24
       objectReference: {fileID: 0}
     - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontStyle
       value: 0
       objectReference: {fileID: 0}
@@ -4960,6 +4988,10 @@ PrefabInstance:
       value: 24
       objectReference: {fileID: 0}
     - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4278190080
       objectReference: {fileID: 0}
@@ -4967,10 +4999,18 @@ PrefabInstance:
       propertyPath: m_HorizontalAlignment
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 3931052828065204959, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3935662979130280161, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontSize
       value: 82
       objectReference: {fileID: 0}
+    - target: {fileID: 3935662979130280161, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
     - target: {fileID: 3935662979130280161, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontColor.b
       value: 0
@@ -4988,8 +5028,16 @@ PrefabInstance:
       value: 82
       objectReference: {fileID: 0}
     - target: {fileID: 3935662979130280161, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 3935662979130280161, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4278190080
+      objectReference: {fileID: 0}
+    - target: {fileID: 3935662979130280161, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4065089356682248848, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Type
@@ -5049,6 +5097,10 @@ PrefabInstance:
       value: 82
       objectReference: {fileID: 0}
     - target: {fileID: 4539609629972398951, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 4539609629972398951, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontColor.b
       value: 0
       objectReference: {fileID: 0}
@@ -5065,8 +5117,16 @@ PrefabInstance:
       value: 82
       objectReference: {fileID: 0}
     - target: {fileID: 4539609629972398951, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 4539609629972398951, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4278190080
+      objectReference: {fileID: 0}
+    - target: {fileID: 4539609629972398951, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4714660825266281845, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_SizeDelta.x
@@ -5113,6 +5173,10 @@ PrefabInstance:
       value: 28
       objectReference: {fileID: 0}
     - target: {fileID: 5289105576908642437, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 5289105576908642437, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontStyle
       value: 0
       objectReference: {fileID: 0}
@@ -5133,12 +5197,20 @@ PrefabInstance:
       value: 28
       objectReference: {fileID: 0}
     - target: {fileID: 5289105576908642437, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 5289105576908642437, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4278190080
       objectReference: {fileID: 0}
     - target: {fileID: 5289105576908642437, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_HorizontalAlignment
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5289105576908642437, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5297607460167127268, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_text
@@ -5270,6 +5342,10 @@ PrefabInstance:
       value: 28
       objectReference: {fileID: 0}
     - target: {fileID: 7561324865309331427, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 7561324865309331427, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontStyle
       value: 1
       objectReference: {fileID: 0}
@@ -5290,8 +5366,16 @@ PrefabInstance:
       value: 28
       objectReference: {fileID: 0}
     - target: {fileID: 7561324865309331427, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 7561324865309331427, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4278190080
+      objectReference: {fileID: 0}
+    - target: {fileID: 7561324865309331427, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7836610317028044042, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_Type
@@ -6332,8 +6416,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -6781,8 +6865,8 @@ MonoBehaviour:
   m_text: "Samogon Wi\u015Bniowy:\n\n\n[IKONKA] Human\n\n[IKONKA] Dwarf\n\n[IKONKA]
     Halfling"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -7075,6 +7159,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 842797209}
     m_Modifications:
+    - target: {fileID: 852589474329271265, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 852589474329271265, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 852589474329271265, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2845245295586657159, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
       propertyPath: m_Type
       value: 0
@@ -7396,6 +7492,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 842797209}
     m_Modifications:
+    - target: {fileID: 852589474329271265, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 852589474329271265, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 852589474329271265, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2845245295586657159, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
       propertyPath: m_Type
       value: 0
@@ -7733,8 +7841,8 @@ MonoBehaviour:
     ksi\u0119\u017Cyca. Kuracja przy u\u017Cyciu baz podstawowych jest wci\u0105\u017C
     mo\u017Cliwa, jednak takie leczenie z\u0142agodzi jedynie objawy."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -7870,8 +7978,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Ci\u0119\u017Ckie Choroby Charakterystka"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -8086,8 +8194,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Pi\xF3ra Rajskiego \nPtaka"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -8579,8 +8687,8 @@ MonoBehaviour:
   m_text: "Krwawnik Szkar\u0142atny\n\n                 Poprawia odkrztuszanie oraz
     zapobiega \n                 zawrotom g\u0142owy."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -9088,8 +9196,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Bazy
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -9751,8 +9859,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Krwawnik \nSzkar\u0142atny"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -9837,6 +9945,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 842797209}
     m_Modifications:
+    - target: {fileID: 852589474329271265, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 852589474329271265, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 852589474329271265, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2845245295586657159, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
       propertyPath: m_Type
       value: 0
@@ -10037,8 +10157,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Give potion
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -10368,8 +10488,8 @@ MonoBehaviour:
   m_text: "Esencja Natury\n\n                 Pomaga przy md\u0142o\u015Bciach. Niweluje
     zmiany \n                 sk\xF3rne."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+  m_sharedMaterial: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -11167,6 +11287,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 842797209}
     m_Modifications:
+    - target: {fileID: 852589474329271265, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 852589474329271265, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2140474, guid: 8a89fa14b10d46a99122fd4f73fca9a2, type: 2}
+    - target: {fileID: 852589474329271265, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2845245295586657159, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
       propertyPath: m_Type
       value: 0

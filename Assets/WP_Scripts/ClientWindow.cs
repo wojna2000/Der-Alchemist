@@ -42,7 +42,7 @@ public class ClientWindow : MonoBehaviour
     }
     public void ClientSetUp(Client clientData)
     {
-        if (clientData.npcSpriteSet != null)
+        if (clientData.npcSpriteSet.headSprite != null && clientData.npcSpriteSet.bodySprite != null)
         {
             headPlace.sprite = clientData.npcSpriteSet.headSprite;
             bodyPlace.sprite = clientData.npcSpriteSet.bodySprite;

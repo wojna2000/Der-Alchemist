@@ -165,17 +165,17 @@ public class PotionHandler : MonoBehaviour
         }
         if (index == 1)
         {
-            currentPotion.firstAntyAllergicIngredient = true;
+            currentPotion.firstAntyAllergicIngredient++;
             onDebugNeeded.Invoke("Dodano pierwszy AntyAlergen!");
         }
         else if(index == 2)
         {
-            currentPotion.secondAntyAllergicIngredient = true;
+            currentPotion.secondAntyAllergicIngredient++;
             onDebugNeeded.Invoke("Dodano drugi AntyAlergen!");
         }
         else if (index == 3)
         {
-            currentPotion.thirdAntyAllergicIngredient = true;
+            currentPotion.thirdAntyAllergicIngredient++;
             onDebugNeeded.Invoke("Dodano trzeci AntyAlergen!");
         }
     }
