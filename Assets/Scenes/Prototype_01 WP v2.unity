@@ -10272,42 +10272,40 @@ MonoBehaviour:
   headPlace: {fileID: 269853098}
   bodyPlace: {fileID: 47335994}
   hairPlace: {fileID: 683181879}
-  HumanSpritesSet:
-  - headSprite: {fileID: 21300000, guid: f39bab547c5a5134097de2c5e06758a3, type: 3}
-    bodySprite: {fileID: 21300000, guid: d6b6836a69ec9ee4799763c2738f0bdc, type: 3}
-    hairSprite: {fileID: 0}
-  ElvesSpritesSet:
-  - headSprite: {fileID: 21300000, guid: e07f218c45b92aa4a81b9505a3fd90ca, type: 3}
-    bodySprite: {fileID: 21300000, guid: 21f9bac792948b14693a8d4550937013, type: 3}
-    hairSprite: {fileID: 0}
-  HalflingSpritesSet:
-  - headSprite: {fileID: 21300000, guid: 5ce165b9704f1264aaf148c233c2b8d0, type: 3}
-    bodySprite: {fileID: 21300000, guid: fe2be814cdceba5438818d2918f9ed2f, type: 3}
+  HumanHeadSpritesSet: []
+  ElvesHeadSpritesSet:
+  - headSprite: {fileID: 0}
+    hairSprite: {fileID: 21300000, guid: e07f218c45b92aa4a81b9505a3fd90ca, type: 3}
+  HalflingHeadSpritesSet:
+  - headSprite: {fileID: 21300000, guid: 65ae693a54ff39d4e90caa80bda40b92, type: 3}
     hairSprite: {fileID: 0}
   - headSprite: {fileID: 21300000, guid: 8a0713384531b104f8fd8e759a7c3a35, type: 3}
-    bodySprite: {fileID: 21300000, guid: 113b0f20df36acb4b9118e952a37e47d, type: 3}
     hairSprite: {fileID: 0}
-  - headSprite: {fileID: 21300000, guid: 65ae693a54ff39d4e90caa80bda40b92, type: 3}
-    bodySprite: {fileID: 21300000, guid: fab272efec40365469d383cb6aa2c6ae, type: 3}
-    hairSprite: {fileID: 0}
-  OrcSpritesSet:
+  OrcHeadSpritesSet:
   - headSprite: {fileID: 21300000, guid: 6b27ef9e0c7f23949851778d111a627d, type: 3}
-    bodySprite: {fileID: 21300000, guid: bb5cc5ad03f68804f9e65d139d76d9e4, type: 3}
     hairSprite: {fileID: 0}
-  DwarfSpritesSet:
+  DwarfHeadSpritesSet:
   - headSprite: {fileID: 21300000, guid: 075af855879b12d4fa3007b332967b54, type: 3}
-    bodySprite: {fileID: 21300000, guid: fcee51951decccb42969a5bf95e69f67, type: 3}
     hairSprite: {fileID: 21300000, guid: 28b84732c023fd44db4207fdd4e0085e, type: 3}
   - headSprite: {fileID: 21300000, guid: 4cd0457108d079e41915e95af3c5a541, type: 3}
-    bodySprite: {fileID: 21300000, guid: 6cf76787b86842147a7c83540e22b85d, type: 3}
     hairSprite: {fileID: 0}
-  - headSprite: {fileID: 21300000, guid: a3fa812468fcaeb45af7c490f6b1efb2, type: 3}
-    bodySprite: {fileID: 21300000, guid: beb1265a8a9bf6f45a311e700b2ab1d6, type: 3}
-    hairSprite: {fileID: 0}
-  LacertanSpritesSet:
+  LacertanHeadSpritesSet:
   - headSprite: {fileID: 21300000, guid: 92547c37578cfa447bf684bbc9196757, type: 3}
-    bodySprite: {fileID: 21300000, guid: be8f199f15da92c4d966cceeebc95a19, type: 3}
     hairSprite: {fileID: 0}
+  HumanBodySprites:
+  - {fileID: 21300000, guid: d6b6836a69ec9ee4799763c2738f0bdc, type: 3}
+  ElvesBodySprites:
+  - {fileID: 21300000, guid: 21f9bac792948b14693a8d4550937013, type: 3}
+  HalflingBodySprites:
+  - {fileID: 21300000, guid: 113b0f20df36acb4b9118e952a37e47d, type: 3}
+  - {fileID: 21300000, guid: fab272efec40365469d383cb6aa2c6ae, type: 3}
+  OrcBodySprites:
+  - {fileID: 21300000, guid: bb5cc5ad03f68804f9e65d139d76d9e4, type: 3}
+  DwarfBodySprites:
+  - {fileID: 21300000, guid: fcee51951decccb42969a5bf95e69f67, type: 3}
+  - {fileID: 21300000, guid: 6cf76787b86842147a7c83540e22b85d, type: 3}
+  LacertanBodySprites:
+  - {fileID: 21300000, guid: be8f199f15da92c4d966cceeebc95a19, type: 3}
 --- !u!1 &2048529986
 GameObject:
   m_ObjectHideFlags: 0
