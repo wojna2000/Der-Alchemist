@@ -1,5 +1,5 @@
 === Legobór_Start ===
-[Ozajasz] Witam w czym mogę pomóc?
+Witam w czym mogę pomóc?
 [Legobór] Ork alchemik? A to ci ciekawy widok. Potrzebuje mikstury leczniczej.
 -> Legobór_Menu1
 === Legobór_Menu1 ===
@@ -14,7 +14,8 @@
 
 === Legobór_Menu2 ===
 * Czy masz jakieś alergie?
-[Legobór] A tak na truskawki. Szkoda, bo są takie piękne...
+[Legobór] A tak, przez truskawki puchne. Szkoda, bo są takie piękne...
 -> Legobór_Menu2
-* "Powrót"
+* [Powrót]
+Na ten moment to chyba wszystko.
 -> Legobór_Menu1

@@ -1,5 +1,5 @@
 === Thrall_Start ===
-[Ozajasz] Oj, nie wyglądasz dobrze, bracie.
+Oj, nie wyglądasz dobrze, bracie.
 [Thrall] Wiem wiem, po prostu mi pomóż...
 -> Thrall_Menu1
 === Thrall_Menu1 ===
@@ -14,7 +14,8 @@
 
 === Thrall_Menu2 ===
 * Czy masz jakieś alergie?
-[Thrall] Na kurze jaja, szkoda, bo wyglądają apetycznie...
+[Thrall] Przez jaja kaszle, szkoda, bo wyglądają apetycznie...
 -> Thrall_Menu2
-* "Powrót"
+* [Powrót]
+Na ten moment to chyba wszystko.
 -> Thrall_Menu1

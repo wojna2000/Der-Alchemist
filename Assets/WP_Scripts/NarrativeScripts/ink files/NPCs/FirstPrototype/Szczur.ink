@@ -1,5 +1,5 @@
 === Szczur_Start ===
-[Ozajasz] Witam, co cię tu sprowadza?
+Witam, co cię tu sprowadza?
 [Szczur] Moje ciało potrzebuje pomocy.
 -> Szczur_Menu1
 === Szczur_Menu1 ===
@@ -14,7 +14,8 @@
 
 === Szczur_Menu2 ===
 * Coś więcej powinienem wiedzieć o twoim ciele?
-[Szczur] Po mleku nie schodzę z kibla przez 3 dni.
+[Szczur] Mleko dziwnie wpływa na me ciało, ogon strasznie swędzi.
 -> Szczur_Menu2
-* "Powrót"
+* [Powrót]
+Na ten moment to chyba wszystko.
 -> Szczur_Menu1

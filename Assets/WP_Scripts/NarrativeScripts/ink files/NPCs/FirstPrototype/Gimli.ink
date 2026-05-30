@@ -15,5 +15,6 @@
 * Czy masz jakieś alergie?
 [Gimli] Nie, raczej nie, jestem prawie pewny, że nie.
 -> Gimli_Menu2
-* "Powrót"
+* [Powrót]
+Na ten moment to chyba wszystko.
 -> Gimli_Menu1

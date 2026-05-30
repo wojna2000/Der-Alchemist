@@ -1,7 +1,7 @@
 === Tomasz_Problem_Start ===
-[Ozajasz] Witajcie, w czym mogę Panu pomóc?
+Witajcie, w czym mogę Panu pomóc?
 [Tomasz Problem] Szanowny kleryku, potrzebuję czegoś mocnego na moją przypadłość, byle szybko!
-[Ozajasz] Żaden tam ze mnie kleryk, ale zrobię co mogę by ci ulżyć.
+Żaden tam ze mnie kleryk, ale zrobię co mogę by ci ulżyć.
 -> Tomasz_Problem_Menu1
 
 === Tomasz_Problem_Menu1 ===
@@ -18,6 +18,7 @@
 *Coś jeszcze o czym powinienem wiedzieć?
 [Tomasz Problem] Nieee, pospiesz się, czuję, że zaraz rozsadzi mnie od środka.
 -> Tomasz_Problem_Menu2
-* "Powrót"
+* [Powrót]
+Na ten moment to chyba wszystko.
 -> Tomasz_Problem_Menu1
 
