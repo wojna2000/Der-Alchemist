@@ -1,5 +1,5 @@
 === Uruk_Hui_Start ===
-[Ozajasz] Co cie tu sprowadza przyjacielu?
+Co cie tu sprowadza przyjacielu?
 [Uruk Hui] Eh… ten… potrzebuję lekarstwa.
 -> Uruk_Hui_Menu1
 === Uruk_Hui_Menu1 ===
@@ -14,7 +14,8 @@
 
 === Uruk_Hui_Menu2 ===
 * Czy masz jakieś alergie?
-[Uruk Hui] Nie dawaj mi nic z truskawkami. Raz prawie mnie to zabiło.
+[Uruk Hui] Nie dawaj mi nic z truskawkami. Raz prawie wydłubałem sobie oczy od łzawienia.
 -> Uruk_Hui_Menu2
-* "Powrót"
+* [Powrót]
+Na ten moment to chyba wszystko.
 -> Uruk_Hui_Menu1

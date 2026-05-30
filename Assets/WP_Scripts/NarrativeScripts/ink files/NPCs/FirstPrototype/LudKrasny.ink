@@ -1,5 +1,5 @@
 === Lud_Krasny_Start ===
-[Ozajasz] Witam, co cię tu sprowadza?
+Witam, co cię tu sprowadza?
 [Lud Krasny] Liczę na szybką obsługę.
 -> Lud_Krasny_Menu1
 === Lud_Krasny_Menu1 ===
@@ -14,7 +14,7 @@
 
 === Lud_Krasny_Menu2 ===
 * Czy masz na coś alergie?
-[Lud Krasny] Nie lubię ryb.
+[Lud Krasny] Nie lubię ryb. Wszystko mnie po nich swędzi.
 -> Lud_Krasny_Menu2
-* "Powrót"
+* [Powrót]
 -> Lud_Krasny_Menu1

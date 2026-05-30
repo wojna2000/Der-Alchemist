@@ -1,5 +1,5 @@
 === Stuku_Puku_Start ===
-[Ozajasz] Witam w czym mogę pomóc?
+Witam w czym mogę pomóc?
 [Stuku Puku] Nie mam czasu długo tu siedzieć.
 -> Stuku_Puku_Menu1
 === Stuku_Puku_Menu1 ===
@@ -14,7 +14,8 @@
 
 === Stuku_Puku_Menu2 ===
 * Czy masz jakieś alergie?
-[Stuku Puku] Na widok kota mi niedobrze.
+[Stuku Puku] Na widok kota płacze.
 -> Stuku_Puku_Menu2
-* "Powrót"
+* [Powrót]
+Na ten moment to chyba wszystko.
 -> Stuku_Puku_Menu1
