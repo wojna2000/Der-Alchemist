@@ -258,6 +258,7 @@ public class ClientScript : MonoBehaviour
             yield return null;
         }
         yield return new WaitForSeconds(clientDelay);
+        clientWindow.ClientSetUp(clientDataSO);
         StartClientDialogue();
     }
 }
