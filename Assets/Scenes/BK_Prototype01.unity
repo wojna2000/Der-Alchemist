@@ -2881,6 +2881,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: JournalManager
       objectReference: {fileID: 0}
+    - target: {fileID: 1750857582005661363, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6486786232049612321, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: -357.8933
@@ -7898,11 +7902,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3539729091277184897, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 3539729091277184897, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 3539729091277184897, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: m_LocalScale.z
