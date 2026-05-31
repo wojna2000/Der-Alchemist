@@ -11,13 +11,12 @@ public class Client : ScriptableObject
     public ClientsTag[] clientsTags;
 
     [Header("Grafiki klienta")]
-    public Sprite basicClientSprite;
-    public Sprite sadClientSprite;
+    public NPCSpritesSet npcSpriteSet;
 
     [Header("Informacje o chorobie i alergiach")]
     public Illness clientIllnes;
     public Symptom[] clientSymptoms;
-    public Allergy[] clientAllergies;
+    public AllergyV2[] clientAllergies;
 
     [Header("Informacje Narracyjne")]
     [SerializeField] string dialogueKnotName;

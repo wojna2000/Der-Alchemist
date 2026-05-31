@@ -1,5 +1,5 @@
 === Kamil_Rodz_Start ===
-[Ozajasz] Witam, co słychać tam na dole?
+Witam, co słychać tam na dole?
 [Kamil Rodz] Dzień dobry mistrzu, myślałem że to interesy mi głowę rozsadzają, ale chyba to nie to.
 -> Kamil_Rodz_Menu1
 === Kamil_Rodz_Menu1 ===
@@ -17,5 +17,6 @@
 * Coś jeszcze ci przychodzi do głowy?
 [Kamil Rodz] Od rana co chwilę biegam do wychodka, mistrzu.
 -> Kamil_Rodz_Menu2
-* "Powrót"
+* [Powrót]
+Na ten moment to chyba wszystko.
 -> Kamil_Rodz_Menu1

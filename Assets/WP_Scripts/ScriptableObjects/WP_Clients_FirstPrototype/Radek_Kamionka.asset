@@ -16,11 +16,14 @@ MonoBehaviour:
   clientRace: 6
   designeNotes: 
   clientsTags: 
-  basicClientSprite: {fileID: 0}
-  sadClientSprite: {fileID: 0}
+  npcSpriteSet:
+    headSprite: {fileID: 21300000, guid: 8a0713384531b104f8fd8e759a7c3a35, type: 3}
+    bodySprite: {fileID: 21300000, guid: 113b0f20df36acb4b9118e952a37e47d, type: 3}
+    hairSprite: {fileID: 0}
   clientIllnes: {fileID: 11400000, guid: ecf573d83054ee04c951c97d516375a7, type: 2}
   clientSymptoms:
   - {fileID: 11400000, guid: c3577dd17984a4240adae4026f46aafb, type: 2}
   - {fileID: 11400000, guid: 092899a5070ee2f4e9eaa825104b6a25, type: 2}
-  clientAllergies: []
+  clientAllergies:
+  - {fileID: 11400000, guid: c87c7af31191fab448a34ff1b8f4a0b9, type: 2}
   dialogueKnotName: Radek_Kamionka_Start

@@ -5,5 +5,6 @@ public enum GameState
    DialogueState,
    PotionMaking,
    ResourceManagment,
-   WaitingForClient
+   WaitingForClient,
+   BeginOfTheGame
 }

@@ -7,7 +7,7 @@ public class Potion
     public Ingredient firstIngredient;
     public Ingredient secondIngredient;
 
-    public bool firstAntyAllergicIngredient = false;
-    public bool secondAntyAllergicIngredient = false;
-    public bool thirdAntyAllergicIngredient = false;
+    public int firstAntyAllergicIngredient = 0;
+    public int secondAntyAllergicIngredient = 0;
+    public int thirdAntyAllergicIngredient = 0;
 }

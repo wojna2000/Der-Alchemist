@@ -1,5 +1,5 @@
 === fRODO_Start ===
-[Ozajasz] Co cie tu sprowadza przyjacielu?
+Co cie tu sprowadza przyjacielu?
 [fRODO] Śmierć, khm, khm... ja chyba umieram. Albo zamieniam się w smoka... khm, khm!
 -> fRODO_Menu1
 === fRODO_Menu1 ===
@@ -14,7 +14,8 @@
 
 === fRODO_Menu2 ===
 * Czy jesteś na coś uczulony?
-[fRODO] Jedynie na pszczeli jad khm, khm. Wuj miał pasiekę i jak mnie pogryzły to cały utarg wydał na znachora.
+[fRODO] Jedynie na pszczeli jad khm, khm. Wuj miał pasiekę i jak mnie pogryzły tak spuchłem że cały utarg wydał na znachora.
 -> fRODO_Menu2
-* "Powrót"
+* [Powrót]
+Na ten moment to chyba wszystko.
 -> fRODO_Menu1

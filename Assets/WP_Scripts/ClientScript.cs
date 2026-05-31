@@ -3,6 +3,7 @@ using UnityEngine.Events;
 using UnityEngine.Rendering;
 using System.Threading.Tasks;
 using System.Runtime.InteropServices.WindowsRuntime;
+using System.Collections;
 
 public class ClientScript : MonoBehaviour
 {
@@ -26,10 +27,16 @@ public class ClientScript : MonoBehaviour
 
     int clientSymptomsCuredNum;
 
+    [SerializeField] ClientWindow clientWindow;
+
+    [Header("Client queue setup")]
+    [SerializeField] float clientDelay;
     private void Start()
     {
-       
+        StartNewClientProcedure();
     }
+
+   
     private void OnEnable()
     {
         ClientManager.Instance.clientsEvents.OnNextClientData += GiveClientData;
@@ -176,21 +183,59 @@ public class ClientScript : MonoBehaviour
 
     void AlergiesCheck(Potion potion)
     {
-        foreach (var allergie in clientDataSO.clientAllergies)
+        foreach (var allergy in clientDataSO.clientAllergies)
         {
-            if (allergie.crossIngredient == potion.firstIngredient || allergie.crossIngredient == potion.secondIngredient)
+            foreach (var allergyData in allergy.allergyData)
             {
-                if (allergie.antyAllergen == 1)
+                bool hasFirstIngredient =
+                 potion.firstIngredient == allergyData.ingredientsNeeded.firstIngredient ||
+                 potion.secondIngredient == allergyData.ingredientsNeeded.firstIngredient;
+
+                bool hasSecondIngredient =
+                    potion.firstIngredient == allergyData.ingredientsNeeded.secondIngredient ||
+                    potion.secondIngredient == allergyData.ingredientsNeeded.secondIngredient;
+
+                if (hasFirstIngredient && hasSecondIngredient)
                 {
-                    if (potion.firstAntyAllergicIngredient != true) alergicReaction = true;
-                }
-                if (allergie.antyAllergen == 2)
-                {
-                    if(potion.secondAntyAllergicIngredient != true) alergicReaction = true;
-                }
-                if (allergie.antyAllergen == 3)
-                {
-                    if(potion.thirdAntyAllergicIngredient != true) alergicReaction = true;
+                    switch (allergy.antyAllergensIndex)
+                    {
+                        case 1:
+                            if (potion.firstAntyAllergicIngredient >= allergyData.antyAllergensCount)
+                            {
+                                Debug.Log("Uda³o siê powstrzymaæ reakcjê alergiczn¹ na : " + allergy.allergyName);
+                            }
+                            else
+                            {
+                                Debug.Log("Nie powstrzymano alergi na: " + allergy.allergyName);
+                                alergicReaction = true;
+                            }
+                            break;
+                        case 2:
+                            if (potion.secondAntyAllergicIngredient >= allergyData.antyAllergensCount)
+                            {
+                                Debug.Log("Uda³o siê powstrzymaæ reakcjê alergiczn¹ na : " + allergy.allergyName);
+                            }
+                            else
+                            {
+                                Debug.Log("Nie powstrzymano alergi na: " + allergy.allergyName);
+                                alergicReaction = true;
+                            }
+
+                            break;
+                        case 3:
+                            if (potion.thirdAntyAllergicIngredient >= allergyData.antyAllergensCount)
+                            {
+                                Debug.Log("Uda³o siê powstrzymaæ reakcjê alergiczn¹ na: " + allergy.allergyName);
+                            }
+                            else
+                            {
+                                Debug.Log("Nie powstrzymano alergi na: " + allergy.allergyName);
+                                alergicReaction = true;
+                            }
+
+                            break;
+                    }
+
                 }
             }
         }
@@ -237,5 +282,21 @@ public class ClientScript : MonoBehaviour
     public void StartClientDialogue()
     {
         NarrativeManager.Instance.dialogueEventManager.EnterDialogue(clientDataSO.DialogueKnotName);
+    }
+
+    public void StartNewClientProcedure()
+    {
+        StartCoroutine(ClientProcedure());
+    }
+
+    IEnumerator ClientProcedure()
+    {
+        while (GameStatesManager.GameState != GameState.DialogueState)
+        {
+            yield return null;
+        }
+        yield return new WaitForSeconds(clientDelay);
+        clientWindow.ClientSetUp(clientDataSO);
+        StartClientDialogue();
     }
 }

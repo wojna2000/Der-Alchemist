@@ -1,5 +1,5 @@
 === Grzegorz_Start ===
-[Ozajasz] Co cie tu sprowadza przyjacielu?
+Co cie tu sprowadza przyjacielu?
 [Grzegorz] Szczęść boże nic mi już nie pomoże... no chyba, że masz coś co mi jednak pomoże...
 -> Grzegorz_Menu1
 === Grzegorz_Menu1 ===
@@ -14,7 +14,8 @@
 
 === Grzegorz_Menu2 ===
 * Czy masz jakieś alergie?
-[Grzegorz] Nienawidze tych wstrętnych zdradzieckich kotów. Na ich widok odrazu robię się cały czerwony.
+[Grzegorz] Nienawidze tych wstrętnych zdradzieckich kotów. Na ich widok odrazu kicham i robię się cały czerwony.
 -> Grzegorz_Menu2
-* "Powrót"
+* [Powrót]
+Na ten moment to chyba wszystko.
 -> Grzegorz_Menu1
