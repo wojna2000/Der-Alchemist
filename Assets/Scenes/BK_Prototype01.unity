@@ -7852,12 +7852,20 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 3132885045501952710, guid: d3c66b4d7b6be264fbddc0541f942453, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3132885045501952710, guid: d3c66b4d7b6be264fbddc0541f942453, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3132885045501952710, guid: d3c66b4d7b6be264fbddc0541f942453, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -2
       objectReference: {fileID: 0}
     - target: {fileID: 3132885045501952710, guid: d3c66b4d7b6be264fbddc0541f942453, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.721
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3132885045501952710, guid: d3c66b4d7b6be264fbddc0541f942453, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7909,24 +7917,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 3539729091277184897, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 3539729091277184897, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 3539729091277184897, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3539729091277184897, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.015
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3539729091277184897, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.223
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3539729091277184897, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7960,70 +7956,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3539729091277184897, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: m_ConstrainProportionsScale
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5405762582121034715, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 819066b884488e84db9c61fc57d19a53, type: 3}
-    - target: {fileID: 6551737646856631768, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: m_Size.x
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6551737646856631768, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: m_Size.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6551737646856631768, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 6551737646856631768, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 1.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: testSound.Path
-      value: event:/click
-      objectReference: {fileID: 0}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: testSound.Guid.Data1
-      value: -1447613052
-      objectReference: {fileID: 0}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: testSound.Guid.Data2
-      value: 1079289557
-      objectReference: {fileID: 0}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: testSound.Guid.Data3
-      value: 965130665
-      objectReference: {fileID: 0}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: testSound.Guid.Data4
-      value: -1710647356
-      objectReference: {fileID: 0}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: 'handlerSprites.Array.data[0]'
-      value: 
-      objectReference: {fileID: 21300000, guid: 819066b884488e84db9c61fc57d19a53, type: 3}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: 'handlerSprites.Array.data[1]'
-      value: 
-      objectReference: {fileID: 21300000, guid: 34fe4930cb7362749a22796d5bd60b68, type: 3}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: 'handlerSprites.Array.data[2]'
-      value: 
-      objectReference: {fileID: 21300000, guid: f851d546085170f4aa8a1d498e8dcdd3, type: 3}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: 'handlerSprites.Array.data[3]'
-      value: 
-      objectReference: {fileID: 21300000, guid: bf8a01b386f346649b937873872d5c59, type: 3}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: onDebugNeeded.m_PersistentCalls.m_Calls.Array.size
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: PotionGive.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -8032,29 +7964,9 @@ PrefabInstance:
       propertyPath: onDebugNeeded.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 301194354}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: onDebugNeeded.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: onDebugNeeded.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: SetText
-      objectReference: {fileID: 0}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: onDebugNeeded.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: DebugText, Assembly-CSharp
-      objectReference: {fileID: 0}
-    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: onDebugNeeded.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
     - target: {fileID: 8378815809080818531, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: m_Name
       value: PotionHandler
-      objectReference: {fileID: 0}
-    - target: {fileID: 8378815809080818531, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
-      propertyPath: m_IsActive
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8151,11 +8063,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9013062776590345772, guid: 04daa17e476b35b4cb077a7fea839a24, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.06407
+      value: -2.91
       objectReference: {fileID: 0}
     - target: {fileID: 9013062776590345772, guid: 04daa17e476b35b4cb077a7fea839a24, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.15238
+      value: -1.19
       objectReference: {fileID: 0}
     - target: {fileID: 9013062776590345772, guid: 04daa17e476b35b4cb077a7fea839a24, type: 3}
       propertyPath: m_LocalPosition.z
