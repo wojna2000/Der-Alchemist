@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21f02c5277a169d46898f4b1acf483eb, type: 3}
+  m_Name: Siersc, Kurz
+  m_EditorClassIdentifier: Assembly-CSharp::AllergyV2
+  allergyName: "Sier\u015B\u0107 i kurz - Kichanie i \u0141zawienie"
+  allergyData:
+  - ingredientsNeeded:
+      firstIngredient: {fileID: 11400000, guid: 4b3b4200f5ac6394e8b7a8b72d4070b7, type: 2}
+      secondIngredient: {fileID: 11400000, guid: e44e92d5d4bb4a84e82cf6e3e3c850f8, type: 2}
+    antyAllergensCount: 1
+  - ingredientsNeeded:
+      firstIngredient: {fileID: 11400000, guid: 4b3b4200f5ac6394e8b7a8b72d4070b7, type: 2}
+      secondIngredient: {fileID: 11400000, guid: b473f8f4e8d3d5046a14e83cbf50159f, type: 2}
+    antyAllergensCount: 2
+  - ingredientsNeeded:
+      firstIngredient: {fileID: 11400000, guid: b473f8f4e8d3d5046a14e83cbf50159f, type: 2}
+      secondIngredient: {fileID: 11400000, guid: e44e92d5d4bb4a84e82cf6e3e3c850f8, type: 2}
+    antyAllergensCount: 3
+  - ingredientsNeeded:
+      firstIngredient: {fileID: 11400000, guid: 4446e72f316107646ad1c5748031bc54, type: 2}
+      secondIngredient: {fileID: 11400000, guid: e44e92d5d4bb4a84e82cf6e3e3c850f8, type: 2}
+    antyAllergensCount: 2
+  antyAllergensIndex: 1
