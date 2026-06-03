@@ -15,14 +15,15 @@ MonoBehaviour:
   clientName: Lud Krasny
   clientRace: 5
   designeNotes: 
-  basicClientSprite: {fileID: 0}
-  sadClientSprite: {fileID: 0}
+  clientsTags: 
+  npcSpriteSet:
+    headSprite: {fileID: 0}
+    bodySprite: {fileID: 0}
+    hairSprite: {fileID: 0}
   clientIllnes: {fileID: 0}
   clientSymptoms:
   - {fileID: 11400000, guid: 14a64a42798ae014a9f649aa6a27187f, type: 2}
   - {fileID: 11400000, guid: 36c9500a0fd416a40935838f766c8940, type: 2}
   clientAllergies:
-  - {fileID: 11400000, guid: 199eba5ac65edd0459375837f86bc6b2, type: 2}
-  - {fileID: 11400000, guid: 8d9bc425ec249534587991db2e04e2bc, type: 2}
-  - {fileID: 11400000, guid: c85db00339e8e5345983787f297aae1d, type: 2}
+  - {fileID: 11400000, guid: ce3350bd0c11555448cc5c06d15a4554, type: 2}
   dialogueKnotName: Lud_Krasny_Start
