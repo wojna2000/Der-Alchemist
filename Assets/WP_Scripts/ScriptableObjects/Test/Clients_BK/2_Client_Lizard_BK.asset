@@ -15,15 +15,15 @@ MonoBehaviour:
   clientName: Mortimer
   clientRace: 4
   designeNotes: 
-  basicClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
-  sadClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  clientsTags: 
+  npcSpriteSet:
+    headSprite: {fileID: 0}
+    bodySprite: {fileID: 0}
+    hairSprite: {fileID: 0}
   clientIllnes: {fileID: 0}
   clientSymptoms:
   - {fileID: 11400000, guid: 2e6d518f800d98046851aaf0eaed090c, type: 2}
   - {fileID: 11400000, guid: c3577dd17984a4240adae4026f46aafb, type: 2}
   clientAllergies:
-  - {fileID: 11400000, guid: 575ccfe46c11ca44b90923fb06d55e42, type: 2}
-  - {fileID: 11400000, guid: 0f05ad32366e1d147bc8ca64a1ca0343, type: 2}
-  - {fileID: 11400000, guid: 4620e7334fca4eb4fbcfcd3021bce095, type: 2}
-  - {fileID: 11400000, guid: dc7fb80595e56f34d9afb55974a2381a, type: 2}
+  - {fileID: 11400000, guid: e1f431325b5a4ce429f4ad1f91c1f463, type: 2}
   dialogueKnotName: Mortimer_Start

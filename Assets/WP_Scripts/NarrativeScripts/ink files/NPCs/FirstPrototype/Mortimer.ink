@@ -17,4 +17,4 @@
 -> Mortimer_Menu2
 * [Powrót]
 Na ten moment to chyba wszystko.
--> Mortimer_Menu1
+-> Mortimer_Menu1mer_Menu1

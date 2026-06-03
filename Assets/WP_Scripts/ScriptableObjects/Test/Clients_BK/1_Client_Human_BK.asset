@@ -15,14 +15,15 @@ MonoBehaviour:
   clientName: Grzegorz
   clientRace: 1
   designeNotes: "Szcz\u0119\u015B\u0107 Bo\u017Ce"
-  basicClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
-  sadClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  clientsTags: 
+  npcSpriteSet:
+    headSprite: {fileID: 0}
+    bodySprite: {fileID: 0}
+    hairSprite: {fileID: 0}
   clientIllnes: {fileID: 0}
   clientSymptoms:
   - {fileID: 11400000, guid: 092899a5070ee2f4e9eaa825104b6a25, type: 2}
   - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
   clientAllergies:
-  - {fileID: 11400000, guid: a2c0a38232b483c4c955b55ebd936b1e, type: 2}
-  - {fileID: 11400000, guid: 3982be6b35a1a2846b1b2c8bbda9fd53, type: 2}
-  - {fileID: 11400000, guid: a48a7c509ad92b649848ed12b7b24d88, type: 2}
+  - {fileID: 11400000, guid: 087fa7b4dce32e54e86a17b689ab3151, type: 2}
   dialogueKnotName: Grzegorz_Start
