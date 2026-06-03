@@ -13,7 +13,7 @@
 
 === Mortimer_Menu2 ===
 * Czy jesteś na coś uczulony?
-[Mortimer] Zazwyczaj po orzechach mnie swędzi, dlatego ich unikam.
+[Mortimer] Zazwyczaj po orzechach mnie w grdyce swędzi, dlatego ich unikam.
 -> Mortimer_Menu2
 * [Powrót]
 Na ten moment to chyba wszystko.

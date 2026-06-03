@@ -15,13 +15,15 @@ MonoBehaviour:
   clientName: Kobi Forest
   clientRace: 3
   designeNotes: 
-  basicClientSprite: {fileID: 0}
-  sadClientSprite: {fileID: 0}
+  clientsTags: 
+  npcSpriteSet:
+    headSprite: {fileID: 0}
+    bodySprite: {fileID: 0}
+    hairSprite: {fileID: 0}
   clientIllnes: {fileID: 0}
   clientSymptoms:
   - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
   - {fileID: 11400000, guid: 36c9500a0fd416a40935838f766c8940, type: 2}
   clientAllergies:
-  - {fileID: 11400000, guid: 2ec228d289867c74bb4c3323697cd887, type: 2}
-  - {fileID: 11400000, guid: 27027d0ebe752cf4a830ba43fb25cb88, type: 2}
+  - {fileID: 11400000, guid: 087fa7b4dce32e54e86a17b689ab3151, type: 2}
   dialogueKnotName: Kobi_Forest_Start

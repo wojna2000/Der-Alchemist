@@ -16,11 +16,15 @@ MonoBehaviour:
   clientRace: 3
   designeNotes: "Dajcie mu w dialogu \u017Ce ma alergi\u0119 na truskawki mimo \u017Ce
     wcale jej nie ma tutaj"
-  basicClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
-  sadClientSprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  clientsTags: 
+  npcSpriteSet:
+    headSprite: {fileID: 0}
+    bodySprite: {fileID: 0}
+    hairSprite: {fileID: 0}
   clientIllnes: {fileID: 0}
   clientSymptoms:
   - {fileID: 11400000, guid: 36c9500a0fd416a40935838f766c8940, type: 2}
   - {fileID: 11400000, guid: cf02675c05742904da083c4504e81cf6, type: 2}
-  clientAllergies: []
+  clientAllergies:
+  - {fileID: 11400000, guid: 1a5eaab5961eb7248a897f5731e315e0, type: 2}
   dialogueKnotName: "Legob\xF3r_Start"
