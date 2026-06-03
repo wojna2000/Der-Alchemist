@@ -137,81 +137,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!1 &533724371848241084
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 8901127660563745434}
-  - component: {fileID: 3655714179431979833}
-  - component: {fileID: 3161714813940019107}
-  m_Layer: 5
-  m_Name: Tabela_Alergie_Esencja
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &8901127660563745434
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 533724371848241084}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 299440431585243009}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -311, y: -249}
-  m_SizeDelta: {x: 573.1064, y: 264.5589}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &3655714179431979833
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 533724371848241084}
-  m_CullTransparentMesh: 1
---- !u!114 &3161714813940019107
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 533724371848241084}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: -5785504956508657817, guid: 8d5e081cbde470240b5ef1cb8783951b, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &694731166764696700
 GameObject:
   m_ObjectHideFlags: 0
@@ -520,7 +445,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 552, y: 38}
+  m_AnchoredPosition: {x: -449.18, y: -132.28}
   m_SizeDelta: {x: 573.1064, y: 264.5589}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2663129441141089663
@@ -551,7 +476,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 3536174492761575037, guid: 6d58ffeae6ab2df48906db2435d03dbf, type: 3}
+  m_Sprite: {fileID: 6055443840111968099, guid: ad6b0bf5d38cfae448ace489e6cf0049, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1979,7 +1904,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &299440431585243009
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1994,10 +1919,8 @@ RectTransform:
   m_Children:
   - {fileID: 4714660825266281845}
   - {fileID: 3161299304299816299}
-  - {fileID: 8901127660563745434}
   - {fileID: 3744086917935274972}
   - {fileID: 534309790113165418}
-  - {fileID: 499740654572713658}
   m_Father: {fileID: 6718843335230132235}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -2471,8 +2394,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 276, y: 274}
-  m_SizeDelta: {x: 573.1064, y: 264.5589}
+  m_AnchoredPosition: {x: 430.54504, y: 149.69214}
+  m_SizeDelta: {x: 959.4691, y: 575.3287}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5934419151025185127
 CanvasRenderer:
@@ -2502,7 +2425,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -4828367116198996304, guid: 38b769349adfad340ad46adbdf7c4805, type: 3}
+  m_Sprite: {fileID: 813317493310550588, guid: c497cc8761c82364fa1aff89ec005346, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3091,7 +3014,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &3487773796427250951
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3436,81 +3359,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!1 &5682206822841775814
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 499740654572713658}
-  - component: {fileID: 6298524365113682020}
-  - component: {fileID: 204733833655103440}
-  m_Layer: 5
-  m_Name: Tabela_Alergie_Profenim
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &499740654572713658
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5682206822841775814}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 299440431585243009}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -581, y: -21}
-  m_SizeDelta: {x: 573.1064, y: 264.5589}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &6298524365113682020
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5682206822841775814}
-  m_CullTransparentMesh: 1
---- !u!114 &204733833655103440
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5682206822841775814}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 8995902297468892848, guid: 5c8d84620ba9d5544998788749c4e6cb, type: 3}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &5691129546159714411
 GameObject:
   m_ObjectHideFlags: 0
@@ -4488,13 +4336,14 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "W trakcie wa\u017Cenia eliksir\xF3w niekt\xF3re sk\u0142adniki mog\u0105
-    spowodowa\u0107 krzy\u017Cow\u0105 reakcj\u0119 alergiczn\u0105, doprowadzaj\u0105c
-    w ten spos\xF3b do wyrz\u0105dzenia szkody w organi\u017Amie. Poni\u017Cej za\u0142\u0105czono
-    tabele pokazuj\u0105c\u0105 reakcje alergiczn\u0105 na wybrane sk\u0142adniki
-    w zale\u017Ano\u015Bci od rasy, oraz wyst\u0119powania alergii na dan\u0105 substancj\u0119.
-    Zamieszczona jest r\xF3wnie\u017C informacja, kt\xF3ry z trzech znanych antyalergen\xF3w
-    dzia\u0142a niweluj\u0105co na dane alergie."
+  m_text: "Zrozumienie zjawiska nadwra\u017Cliwo\u015Bci jest kluczowe, by skutecznie
+    leczy\u0107 pacjent\xF3w. Uczulenia na substancje jak: mleko, py\u0142ki czy
+    sier\u015B\u0107, mog\u0105 spowodowa\u0107 niepo\u017C\u0105dane konsekwencje
+    po za\u017Cyciu eliksir\xF3w.\nTabela prezentuje, kt\xF3re alergie wchodz\u0105
+    w niepo\u017C\u0105dan\u0105 reakcj\u0119 z konkretnymi sk\u0142adnikami, oraz
+    niweluj\u0105c\u0105 niepo\u017C\u0105dane efekty ilo\u015B\u0107 dawek antyalergenu.\n\nDost\u0119pne
+    s\u0105 trzy antyalergeny, wyb\xF3r, kt\xF3ry poda\u0107, uzale\u017Cniony jest
+    od reakcji\_ alergicznej pacjenta."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
