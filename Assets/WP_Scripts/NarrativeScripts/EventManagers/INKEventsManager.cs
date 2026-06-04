@@ -4,10 +4,6 @@ using UnityEngine.Events;
 [Serializable]
 public class INKEventsManager
 {
-
-    public UnityEvent<int> OnQuestStart;
-    public UnityEvent<int> OnQuestCheck;
-    public UnityEvent<int> OnQuestFinish;
     [SerializeField] Client clientTestStage2;
     public void TakeINKEvent(string eventName)
     {
@@ -18,19 +14,5 @@ public class INKEventsManager
                 ClientManager.Instance.PutNextClientInQueue(clientTestStage2, 1);
                 break;
         }
-    }
-
-    public void QuestStart (int questID)
-    {
-        OnQuestStart.Invoke(questID);
-    }
-
-    public void QuestCheck(int questID)
-    {
-        OnQuestCheck.Invoke(questID);
-    }
-    public void QuestFinish (int questID)
-    {
-        OnQuestFinish.Invoke(questID);
     }
 }

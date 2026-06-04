@@ -34,29 +34,17 @@ public class ClientScript : MonoBehaviour
     private void Start()
     {
         StartNewClientProcedure();
-
-        
     }
 
    
     private void OnEnable()
     {
         ClientManager.Instance.clientsEvents.OnNextClientData += GiveClientData;
-
-        ClientCured.AddListener(OnClientCuredQuestCheck);
-        ClientHalfCured.AddListener(OnClientHalfCuredQuestCheck);
-        ClientFailed.AddListener(OnClientFailQuestCheck);
-        ClientFatalMistake.AddListener(OnClientFatalQuestCheck);
     }
 
     private void OnDisable()
     {
         ClientManager.Instance.clientsEvents.OnNextClientData -= GiveClientData;
-
-        ClientCured.RemoveListener(OnClientCuredQuestCheck);
-        ClientHalfCured.RemoveListener(OnClientHalfCuredQuestCheck);
-        ClientFailed.RemoveListener(OnClientFailQuestCheck);
-        ClientFatalMistake.RemoveListener(OnClientFatalQuestCheck);
     }
 
 
@@ -308,7 +296,6 @@ public class ClientScript : MonoBehaviour
 
     IEnumerator ClientProcedure()
     {
-        Debug.Log("Start ClientProcedure!");
         while (GameStatesManager.GameState != GameState.DialogueState)
         {
             yield return null;
@@ -317,24 +304,4 @@ public class ClientScript : MonoBehaviour
         clientWindow.ClientSetUp(clientDataSO);
         StartClientDialogue();
     }
-
-    private void OnClientCuredQuestCheck()
-    {
-        NarrativeManager.Instance.questManager.AllQuestsCheck(clientDataSO, HealStates.Cured);
-    }
-
-    private void OnClientHalfCuredQuestCheck()
-    {
-        NarrativeManager.Instance.questManager.AllQuestsCheck(clientDataSO, HealStates.halfCured);
-    }
-    private void OnClientFailQuestCheck()
-    {
-        NarrativeManager.Instance.questManager.AllQuestsCheck(clientDataSO, HealStates.fail);
-    }
-
-    private void OnClientFatalQuestCheck()
-    {
-        NarrativeManager.Instance.questManager.AllQuestsCheck(clientDataSO, HealStates.fatal);
-    }
 }
-
