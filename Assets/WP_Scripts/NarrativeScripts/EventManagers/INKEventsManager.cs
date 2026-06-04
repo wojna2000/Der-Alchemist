@@ -24,15 +24,15 @@ public class INKEventsManager
 
     public void QuestStart (int questID)
     {
-        OnQuestStart.Invoke(questID);
+        OnQuestStart?.Invoke(questID);
     }
 
     public void QuestCheck(int questID)
     {
-        OnQuestCheck.Invoke(questID);
+        OnQuestCheck?.Invoke(questID);
     }
     public void QuestFinish (int questID)
     {
-        OnQuestFinish.Invoke(questID);
+        OnQuestFinish?.Invoke(questID);
     }
 }
