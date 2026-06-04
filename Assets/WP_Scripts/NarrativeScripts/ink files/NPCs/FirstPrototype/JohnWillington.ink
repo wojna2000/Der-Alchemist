@@ -14,7 +14,7 @@ Witaj bracie, czego tu szukasz?
 
 === John_Willington_Menu2 ===
 * Jakieś dodatkowe przypadłości o których powinienem wiedzieć?
-[John Willington] Przez kurz strasznie łzawie. Praca w Archiwum z tym nie pomaga, ciężko mi się od niego uwolnić.
+[John Willington] Przez kurz strasznie łzawię. Praca w Archiwum z tym nie pomaga, ciężko mi się od niego uwolnić.
 -> John_Willington_Menu2
 * [Powrót]
 Na ten moment to chyba wszystko.

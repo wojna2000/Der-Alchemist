@@ -7,7 +7,7 @@ Co cie tu sprowadza przyjacielu?
 [fRODO] Khm, khm... przepraszam, ciągle chodzę do wychodka i khm, khm... strasznie kręci mi się w głowie.
 -> fRODO_Menu2
 * Działo się coś ciekawego w rejonie ostatnio?
-[fRODO] Jeden z klanów orków zdemolował pobliską wioske, khm, khm. Nie znałem nikogo stamtąd, ale smród palonych ciał doleciał aż pod moją chatkę, khm, hkm. Do teraz ciężko mi się po tym pozbierać.
+[fRODO] Jeden z klanów orków zdemolował pobliską wioskę, khm, khm. Nie znałem nikogo stamtąd, ale smród palonych ciał doleciał aż pod moją chatkę, khm, hkm. Do teraz ciężko mi się po tym pozbierać.
 -> fRODO_Menu1
 *Wiem już wszystko. Zabieram się do roboty!
 -> END
