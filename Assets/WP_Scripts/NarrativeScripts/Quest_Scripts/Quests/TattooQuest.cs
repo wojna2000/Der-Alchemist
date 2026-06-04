@@ -4,9 +4,15 @@ using UnityEngine;
 public class TattooQuest : Quest
 {
     int tatooClientCured = 0;
+    [Header("TattoQuest Settings:")]
     [SerializeField] int maxClientCuredToPass;
 
     [SerializeField] ClientsTag tattoTag;
+
+    public override void QuestStart(Client clientData)
+    {
+        
+    }
     public override void QuestCheck(Client clientData, HealStates healState)
     {
         foreach(var tag in clientData.clientsTags)

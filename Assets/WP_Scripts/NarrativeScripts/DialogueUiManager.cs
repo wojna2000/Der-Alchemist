@@ -26,7 +26,7 @@ public class DialogueUiManager : MonoBehaviour
     }
     private void Start()
     {
-        BindINKAcrtions();
+        BindINKActions();
     }
     private void OnEnable()
     {
@@ -141,11 +141,23 @@ public class DialogueUiManager : MonoBehaviour
         proceedingClient = false;
     }
 
-    private void BindINKAcrtions()
+    private void BindINKActions()
     {
         story.BindExternalFunction("StartEvent", (string eventName) =>
         {
             NarrativeManager.Instance.INKEventsManager.TakeINKEvent(eventName);
+        });
+        story.BindExternalFunction("StartQuest", (int questIndex) =>
+        {
+            NarrativeManager.Instance.INKEventsManager.QuestStart(questIndex);
+        });
+        story.BindExternalFunction("CheckQuestStatus", (int questIndex) =>
+        {
+            NarrativeManager.Instance.INKEventsManager.QuestCheck(questIndex);
+        });
+        story.BindExternalFunction("FinishQuest", (int questIndex) =>
+        {
+            NarrativeManager.Instance.INKEventsManager.QuestFinish(questIndex);
         });
     }
   
