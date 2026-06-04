@@ -6672,12 +6672,16 @@ PrefabInstance:
       value: Assembly-CSharp TattooQuest
       objectReference: {fileID: 0}
     - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: managedReferences[7576911747574661192].questID
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: managedReferences[7576911747574661191].tattoTag
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: managedReferences[7576911747574661192].tattoTag
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: managedReferences[7576911747574661191].questActive
