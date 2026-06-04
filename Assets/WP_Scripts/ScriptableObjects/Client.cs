@@ -37,5 +37,6 @@ public class Client : ScriptableObject
 
 public enum ClientsTag
 {
-    noneTag = 0
+    noneTag = 0,
+    tattooTag=1
 }

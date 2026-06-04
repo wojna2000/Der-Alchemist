@@ -5,12 +5,16 @@ public class NarrativeManager : MonoBehaviour
 {
     public static NarrativeManager Instance;
 
+    [Header("Dialouge Tools")]
     public DialogueEventManager dialogueEventManager;
     public INKEventsManager INKEventsManager;
 
+    [Header("Dialouge flags and vars")]
     public INKFlagsTable[] flagsTablesofNPCs;
     public INKVarTable[] varsTablesofNPCs;
 
+    [Header("Quest Tools")]
+    public QuestManager questManager;
     void Awake()
     {
         //singeltone setup

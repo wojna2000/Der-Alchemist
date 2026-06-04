@@ -2,6 +2,7 @@ using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
 using Ink.Runtime;
+using System.Collections;
 
 public class ChoiceButtonsContainer : MonoBehaviour
 {
@@ -44,6 +45,11 @@ public class ChoiceButtonsContainer : MonoBehaviour
             choiceButtons[i].gameObject.SetActive(true);
             buttonsTXTs[i].text = currentChoices[i].text;
         }
+        foreach (var butoon in choiceButtons)
+        {
+            butoon.interactable = false;
+        }
+        StartCoroutine(ChoiceDelay());
     }
 
     public void MakeChoice(int choiceIndex)
@@ -56,6 +62,15 @@ public class ChoiceButtonsContainer : MonoBehaviour
         foreach (var button in choiceButtons)
         {
             button.gameObject.SetActive(false);
+        }
+    }
+
+    IEnumerator ChoiceDelay()
+    {
+        yield return new WaitForSeconds(1);
+        foreach (var butoon in choiceButtons)
+        {
+            butoon.interactable = true;
         }
     }
 }

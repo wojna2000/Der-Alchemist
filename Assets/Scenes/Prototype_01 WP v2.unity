@@ -6647,6 +6647,66 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1548356200}
     m_Modifications:
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: 'managedReferences[-2]'
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: questManager.gameQuests.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: 'questManager.gameQuests.Array.data[0]'
+      value: 7576911747574661192
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: 'questManager.gameQuests.Array.data[1]'
+      value: -2
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: 'managedReferences[7576911747574661191]'
+      value: Assembly-CSharp TattooQuest
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: 'managedReferences[7576911747574661192]'
+      value: Assembly-CSharp TattooQuest
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: managedReferences[7576911747574661192].questID
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: managedReferences[7576911747574661191].tattoTag
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: managedReferences[7576911747574661192].tattoTag
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: managedReferences[7576911747574661191].questActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: managedReferences[7576911747574661192].questActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: managedReferences[7576911747574661191].questFinished
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: managedReferences[7576911747574661192].questFinished
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: managedReferences[7576911747574661191].maxClientCuredToPass
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: managedReferences[7576911747574661192].maxClientCuredToPass
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3701788735871337787, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
