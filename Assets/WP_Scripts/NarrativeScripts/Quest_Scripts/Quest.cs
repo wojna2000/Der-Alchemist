@@ -10,10 +10,18 @@ public abstract class Quest
 
     public int questID;
 
-    public abstract void QuestStart(Client clientData);
+    public virtual void QuestStart(Client clientData)
+    {
+        questActive = true;
+    }
+
     public abstract void QuestCheck(Client clientData, HealStates healState);
 
-    public abstract void QuestComplete(Client clientData);
+    public virtual void QuestComplete(Client clientData)
+    {
+        questActive = false;
+        questFinished = true;
+    }
 
     public abstract bool QuestFailedCheck();
     

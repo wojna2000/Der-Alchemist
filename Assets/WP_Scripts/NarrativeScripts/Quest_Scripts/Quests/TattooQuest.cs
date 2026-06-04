@@ -11,7 +11,7 @@ public class TattooQuest : Quest
 
     public override void QuestStart(Client clientData)
     {
-        questActive = true;
+        base.QuestStart(clientData);
     }
     public override void QuestCheck(Client clientData, HealStates healState)
     {
@@ -27,8 +27,7 @@ public class TattooQuest : Quest
 
     public override void QuestComplete(Client clientData)
     {
-        questActive = false;
-        questFinished = true;
+        base.QuestComplete(clientData);
     }
 
     public override bool QuestFailedCheck()
