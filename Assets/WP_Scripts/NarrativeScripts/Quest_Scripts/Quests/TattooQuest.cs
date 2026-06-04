@@ -36,22 +36,23 @@ public class TattooQuest : Quest
             if (tag == tattoTag && clientHelped)
             {
                 tatooClientCured++;
-            }
-        }
-        foreach (var inkVar in NarrativeManager.Instance.varsTablesofNPCs)
-        {
-            if (inkVar.NPCName == "Herold_KCK")
-            {
-                foreach (var goalVar in inkVar.NPCiNKVars)
+                foreach (var inkVar in NarrativeManager.Instance.varsTablesofNPCs)
                 {
-                    if (goalVar.varName == "Herold_KCK_tatooClientCured")
+                    if (inkVar.NPCName == "Herold_KCK")
                     {
-                        goalVar.varValue = tatooClientCured;
+                        foreach (var goalVar in inkVar.NPCiNKVars)
+                        {
+                            if (goalVar.varName == "Herold_KCK_tatooClientCured_VAR")
+                            {
+                                goalVar.varValue = tatooClientCured;
+                            }
+                        }
                     }
                 }
             }
         }
-        NarrativeManager.Instance.UnityToInk("Herold_KCK");
+        
+        
     }
 
     public override void QuestComplete(Client clientData)

@@ -28,7 +28,7 @@ public class ClientWindow : MonoBehaviour
     
     private void Start()
     {
-        
+        ResetWindow();
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
