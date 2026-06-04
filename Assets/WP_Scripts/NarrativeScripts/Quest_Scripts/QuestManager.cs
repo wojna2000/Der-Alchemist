@@ -5,10 +5,21 @@ using MackySoft.SerializeReferenceExtensions;
 [Serializable]
 public class QuestManager
 {
+    
     [SerializeReference, SubclassSelector]
     public Quest[] gameQuests;
 
 
+   public void StartQuest (int id)
+    {
+        foreach (var quest in gameQuests)
+        {
+            if(quest.questID == id)
+            {
+                quest.QuestStart(ClientScript.clientDataSO);
+            }
+        }
+    }
     public void AllQuestsCheck(Client clientData, HealStates healState)
     {
         Debug.Log("Quest Checking active!");

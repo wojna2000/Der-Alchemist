@@ -34,6 +34,8 @@ public class ClientScript : MonoBehaviour
     private void Start()
     {
         StartNewClientProcedure();
+
+        
     }
 
    
