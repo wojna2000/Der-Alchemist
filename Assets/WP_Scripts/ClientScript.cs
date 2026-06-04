@@ -155,6 +155,11 @@ public class ClientScript : MonoBehaviour
 
     public async void GiveClientData(Client client)
     {
+        if (client == null)
+        {
+            Debug.LogWarning("Brak danych klienta!!!");
+            return;
+        }
         clientDataSO = client;
         Debug.Log("New Client Data has been given.");
         //Poni¿sze funkcje s³u¿¹ jedynie do debugowania w prototypie, musz¹ zrobiæ wyjazd na póŸniejszym etapie produkcji!!!

@@ -29,6 +29,7 @@ public class ClientManager : MonoBehaviour
     private void Start()
     {
         clientsToUsePoolCurrentState = new List<Client>(clientsToUsePool);
+        if (dayClientsLists[dayIndex].dailyClients[clientNumIndex] == null) TakeClientFromPool();
         clientsEvents.NextClientData(dayClientsLists[dayIndex].dailyClients[clientNumIndex]);
     }
 
