@@ -65,7 +65,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Wywar z zi\xF3\u0142 \npe\u0142ni ksi\u0119\u017Cyca"
+  m_text: "<color=red>Wywar</color> z zi\xF3\u0142 \npe\u0142ni ksi\u0119\u017Cyca"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -4339,9 +4339,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: "Zrozumienie zjawiska nadwra\u017Cliwo\u015Bci jest kluczowe, by skutecznie
-    leczy\u0107 pacjent\xF3w. Uczulenia na substancje jak: mleko, py\u0142ki czy
+    leczy\u0107 pacjent\xF3w. <b>Uczulenia na substancje jak: mleko, py\u0142ki czy
     sier\u015B\u0107, mog\u0105 spowodowa\u0107 niepo\u017C\u0105dane konsekwencje
-    po za\u017Cyciu eliksir\xF3w.\nTabela prezentuje, kt\xF3re alergie wchodz\u0105
+    po za\u017Cyciu eliksir\xF3w. </b>\nTabela prezentuje, kt\xF3re alergie wchodz\u0105
     w niepo\u017C\u0105dan\u0105 reakcj\u0119 z konkretnymi sk\u0142adnikami, oraz
     niweluj\u0105c\u0105 niepo\u017C\u0105dane efekty ilo\u015B\u0107 dawek antyalergenu.\n\nDost\u0119pne
     s\u0105 trzy antyalergeny, wyb\xF3r, kt\xF3ry poda\u0107, uzale\u017Cniony jest

@@ -2607,18 +2607,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: JournalManager
       objectReference: {fileID: 0}
-    - target: {fileID: 1750857582005661363, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4539609629972398951, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
-      propertyPath: m_text
-      value: "<color=red>Wywar</color> z zi\xF3\u0142 \npe\u0142ni ksi\u0119\u017Cyca"
-      objectReference: {fileID: 0}
-    - target: {fileID: 4539609629972398951, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
-      propertyPath: m_isRightToLeft
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 6486786232049612321, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_LocalPosition.x
       value: -357.8933
@@ -3217,10 +3205,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: -0.25
+    x: 0
     y: 0
-    width: 0.5
-    height: 0
+    width: 0.33333334
+    height: 0.44444445
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
