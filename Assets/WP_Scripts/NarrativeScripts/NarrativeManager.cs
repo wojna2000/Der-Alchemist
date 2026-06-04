@@ -35,6 +35,14 @@ public class NarrativeManager : MonoBehaviour
     {
         InkToUnityAll();
     }
+    private void OnEnable()
+    {
+        INKEventsManager.OnQuestStart += questManager.StartQuest;
+    }
+    private void OnDisable()
+    {
+        INKEventsManager.OnQuestStart -= questManager.StartQuest;
+    }
 
     public void InkToUnity(string npcName)
     {

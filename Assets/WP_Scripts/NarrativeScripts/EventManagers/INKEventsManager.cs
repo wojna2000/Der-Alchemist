@@ -5,10 +5,12 @@ using UnityEngine.Events;
 public class INKEventsManager
 {
 
-    public UnityEvent<int> OnQuestStart;
-    public UnityEvent<int> OnQuestCheck;
-    public UnityEvent<int> OnQuestFinish;
+    public event Action<int> OnQuestStart;
+    public event Action<int> OnQuestCheck;
+    public event Action<int> OnQuestFinish;
     [SerializeField] Client clientTestStage2;
+    
+    
     public void TakeINKEvent(string eventName)
     {
         Debug.Log("TakeINKEvent dzia³a");

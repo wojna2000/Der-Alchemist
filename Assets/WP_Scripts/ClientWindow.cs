@@ -101,6 +101,13 @@ public class ClientWindow : MonoBehaviour
                     break;
             }
         }
+        foreach (var tag in clientData.clientsTags)
+        {
+            if (tag == ClientsTag.tattooTag)
+            {
+
+            }
+        }
     }
   }
     
