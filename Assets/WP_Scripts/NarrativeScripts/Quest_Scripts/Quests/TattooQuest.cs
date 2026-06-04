@@ -1,4 +1,6 @@
 using System;
+using System.Collections.Generic;
+using UnityEditor.PackageManager;
 using UnityEngine;
 [Serializable]
 public class TattooQuest : Quest
@@ -9,8 +11,21 @@ public class TattooQuest : Quest
 
     [SerializeField] ClientsTag tattoTag;
 
+    [SerializeField] Client thisClientSO;
+    [SerializeField] List<Client> tattooClientsList;
+
+
     public override void QuestStart(Client clientData)
     {
+        Debug.Log("Tattoo Quest Start!!!");
+        for (int i = 0; i< 2; i++)
+        {
+            int random = UnityEngine.Random.Range(0, tattooClientsList.Count);
+            Client client = tattooClientsList[random];
+            ClientManager.Instance.PutNextClientInQueue(client, 1);
+            tattooClientsList.Remove(client);
+        }
+        ClientManager.Instance.PutNextClientInQueue(thisClientSO, 2);
         base.QuestStart(clientData);
     }
     public override void QuestCheck(Client clientData, HealStates healState)
@@ -21,8 +36,23 @@ public class TattooQuest : Quest
             if (tag == tattoTag && clientHelped)
             {
                 tatooClientCured++;
+                foreach (var inkVar in NarrativeManager.Instance.varsTablesofNPCs)
+                {
+                    if (inkVar.NPCName == "Herold_KCK")
+                    {
+                        foreach (var goalVar in inkVar.NPCiNKVars)
+                        {
+                            if (goalVar.varName == "Herold_KCK_tatooClientCured_VAR")
+                            {
+                                goalVar.varValue = tatooClientCured;
+                            }
+                        }
+                    }
+                }
             }
         }
+        
+        
     }
 
     public override void QuestComplete(Client clientData)

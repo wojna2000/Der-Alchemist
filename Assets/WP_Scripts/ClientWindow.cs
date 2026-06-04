@@ -22,12 +22,13 @@ public class ClientWindow : MonoBehaviour
     [SerializeField] Sprite[] DwarfBodySprites;
     [SerializeField] Sprite[] LacertanBodySprites;
 
+    [SerializeField] GameObject placeHolderTattooSprite;
     int positionIndexHead;
     int positionIndexBody;
     
     private void Start()
     {
-        
+        ResetWindow();
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -39,6 +40,8 @@ public class ClientWindow : MonoBehaviour
         headPlace.sprite = null;
         bodyPlace.sprite = null;
         hairPlace.sprite = null;
+
+        placeHolderTattooSprite.SetActive(false);
     }
     public void ClientSetUp(Client clientData)
     {
@@ -99,6 +102,13 @@ public class ClientWindow : MonoBehaviour
                     bodyPlace.sprite = ElvesBodySprites[positionIndexBody];
                     hairPlace.sprite = ElvesHeadSpritesSet[positionIndexHead].hairSprite;
                     break;
+            }
+        }
+        foreach (var tag in clientData.clientsTags)
+        {
+            if (tag == ClientsTag.tattooTag)
+            {
+                placeHolderTattooSprite.SetActive(true);
             }
         }
     }

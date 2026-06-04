@@ -1,4 +1,4 @@
-VAR Herold_KCK_tatooClientCured = 0
+VAR Herold_KCK_tatooClientCured_VAR = 0
 VAR Herold_KCK_askingSameQuestionCount = 0
 VAR Herold_KCK_firstTalk = false
 
@@ -65,17 +65,17 @@ VAR Herold_KCK_firstTalk = false
 
 === Herold_KCK_03 ===
 <b><color=purple>[Herold Klanu Czarnych Kłów] </b> Witaj ponownie Orku.
-{Herold_KCK_tatooClientCured == 0:
+{Herold_KCK_tatooClientCured_VAR == 0:
 <color=purple> Widzę, że mnie posłuchałeś i nie leczyłeś tych obrzydliwych barbarzyńców, bardzo dobrze zrobiłeś.
 <color=purple> Poproszę tę miksturę co ostatnio, Kasztelan dalej źle się czuje.
 -> Herold_KCK_03_menu
 }
-{Herold_KCK_tatooClientCured == 1:
+{Herold_KCK_tatooClientCured_VAR == 1:
 <color=purple> Widzę, że uleczyłeś tylko jednego niegodziwca, cóż można było przewidzieć, że istota twojego pokroju, nie da rady podołać w pełni temu zadaniu.
 <color=purple> Cóż lepsze to niż nic, poproszę jeszcze o tę miksturę co ostatnio, mój Pan wciąż nie domaga.
 -> Herold_KCK_03_menu
 }
-{Herold_KCK_tatooClientCured > 1:
+{Herold_KCK_tatooClientCured_VAR > 1:
 <color=purple> Myślisz, że ujdzie ci to na sucho ostrzegałem cię, teraz poniesiesz konsekwencje swoich bezmyślnych czynów.
 <color=purple> Ale za nim to, dawaj mi miksture zielony obszczańcu, mój Pan dalej jest w ciężkim stanie.
 -> Herold_KCK_03_menu
