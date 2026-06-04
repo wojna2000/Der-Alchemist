@@ -45,9 +45,9 @@ VAR Herold_KCK_firstTalk = false
 === Herold_KCK_02 ===
 <color=purple> Dobrze, to teraz uważ mi proszę miksturę, mojemu Panu w brzuchu się przelewa i okropnie boli go głowa.
 <color=purple> I jeszcze jedno, zapamiętaj, że członkowie przeklętego imperium, noszą na ramieniu wypalony kształt miecza.
+<color=purple> W ten sposób ich najłatwiej rozpoznasz.
 -> Herold_KCK_02_menu
 === Herold_KCK_02_menu ===
-<color=purple> W ten sposób ich najłatwiej rozpoznasz.
 *[Coś jeszcze?]
 <color=\#006400> Powinienem wiedzieć o czymś jeszcze?
 <color=purple> Kasztelan jest okazem zdrowia, trzeba mu pomóc tylko z tą chorobą.
@@ -59,8 +59,8 @@ VAR Herold_KCK_firstTalk = false
 <color=purple> Rób miksturę i nie zadawaj zbędnych pytań!
 -> Herold_KCK_02_menu
 *[Zabieram się do pracy]
-<color=\#006400> Już szykuje pijadło, dla twojego Pana!
 ~ StartQuest(0)
+<color=\#006400> Już szykuje pijadło, dla twojego Pana!
 -> END
 
 === Herold_KCK_03 ===
@@ -87,8 +87,8 @@ VAR Herold_KCK_firstTalk = false
 <color=purple> Ból głowy i mdłości. A teraz zabieraj się za robotę!
 -> Herold_KCK_03_menu
 *[Już się robi]
-<color=\#006400> Pijadło zaraz będzie gotowe.
 ~FinishQuest(0)
+<color=\#006400> Pijadło zaraz będzie gotowe.
 -> END
 
 
