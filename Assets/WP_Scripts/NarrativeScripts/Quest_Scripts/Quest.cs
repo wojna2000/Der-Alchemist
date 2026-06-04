@@ -1,18 +1,16 @@
 using UnityEngine;
 
+
 public abstract class Quest
 {
     public bool questActive;
 
-    public bool questFinished;
-    public virtual void QuestCheck()
-    {
+    public bool questFinished = false;
 
-    }
+    public abstract void QuestCheck(Client clientData, HealStates healState);
 
-    public virtual void QuestComplete()
-    {
+    public abstract void QuestComplete(Client clientData);
 
-    }
-
+    public abstract bool QuestFailedCheck();
+    
 }

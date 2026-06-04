@@ -296,6 +296,7 @@ public class ClientScript : MonoBehaviour
 
     IEnumerator ClientProcedure()
     {
+        Debug.Log("Start ClientProcedure!");
         while (GameStatesManager.GameState != GameState.DialogueState)
         {
             yield return null;
