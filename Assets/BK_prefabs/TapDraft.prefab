@@ -100,14 +100,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 152660734724585313}
     m_Modifications:
-    - target: {fileID: 1319422349205000230, guid: cda8267e1fb7f61458db571a988b11ac, type: 3}
-      propertyPath: looping
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1319422349205000230, guid: cda8267e1fb7f61458db571a988b11ac, type: 3}
-      propertyPath: playOnAwake
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 1772874911641782277, guid: cda8267e1fb7f61458db571a988b11ac, type: 3}
       propertyPath: m_Name
       value: BaseParticles
@@ -158,22 +150,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2651199046754863081, guid: cda8267e1fb7f61458db571a988b11ac, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7460851519350463994, guid: cda8267e1fb7f61458db571a988b11ac, type: 3}
-      propertyPath: looping
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7460851519350463994, guid: cda8267e1fb7f61458db571a988b11ac, type: 3}
-      propertyPath: playOnAwake
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9003623876981076582, guid: cda8267e1fb7f61458db571a988b11ac, type: 3}
-      propertyPath: looping
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9003623876981076582, guid: cda8267e1fb7f61458db571a988b11ac, type: 3}
-      propertyPath: playOnAwake
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
