@@ -94,5 +94,16 @@ public class ClientManager : MonoBehaviour
         }
         dayClientsLists[tempDay].dailyClients.Add(clientData);
     }
+
+    public void Shuffle(int numDays)
+    {
+        int tempDay = dayIndex + numDays;
+        while (tempDay >= dayClientsLists.Length)
+        {
+            tempDay--;
+        }
+        if (tempDay == dayIndex) return;
+        ListTools.Shuffle(dayClientsLists[tempDay].dailyClients);
+    }
    
 }

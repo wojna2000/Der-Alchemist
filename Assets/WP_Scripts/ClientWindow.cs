@@ -22,6 +22,7 @@ public class ClientWindow : MonoBehaviour
     [SerializeField] Sprite[] DwarfBodySprites;
     [SerializeField] Sprite[] LacertanBodySprites;
 
+    [SerializeField] GameObject placeHolderTattooSprite;
     int positionIndexHead;
     int positionIndexBody;
     
@@ -39,6 +40,8 @@ public class ClientWindow : MonoBehaviour
         headPlace.sprite = null;
         bodyPlace.sprite = null;
         hairPlace.sprite = null;
+
+        placeHolderTattooSprite.SetActive(false);
     }
     public void ClientSetUp(Client clientData)
     {
@@ -105,7 +108,7 @@ public class ClientWindow : MonoBehaviour
         {
             if (tag == ClientsTag.tattooTag)
             {
-
+                placeHolderTattooSprite.SetActive(true);
             }
         }
     }

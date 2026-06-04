@@ -4652,6 +4652,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1498158642}
   m_CullTransparentMesh: 1
+--- !u!1 &1524491385 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5487663160154562655, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+  m_PrefabInstance: {fileID: 2852195704580875784}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1548356199
 GameObject:
   m_ObjectHideFlags: 0
@@ -6289,11 +6294,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: dayClientsLists.Array.data[0].dailyClients.Array.size
-      value: 5
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: dayClientsLists.Array.data[1].dailyClients.Array.size
-      value: 5
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[0]'
@@ -6322,7 +6327,7 @@ PrefabInstance:
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[1].dailyClients.Array.data[1]'
       value: 
-      objectReference: {fileID: 11400000, guid: e4b8cc9291d4d2044aeecf4f3d77901c, type: 2}
+      objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
       value: 4
@@ -6652,6 +6657,14 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: varsTablesofNPCs.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: flagsTablesofNPCs.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: questManager.gameQuests.Array.size
       value: 1
       objectReference: {fileID: 0}
@@ -6670,6 +6683,14 @@ PrefabInstance:
     - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: 'managedReferences[7576911747574661192]'
       value: Assembly-CSharp TattooQuest
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: varsTablesofNPCs.Array.data[1].NPCName
+      value: Herold_KCK
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: flagsTablesofNPCs.Array.data[1].NPCName
+      value: Herold_KCK
       objectReference: {fileID: 0}
     - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: managedReferences[7576911747574661192].questID
@@ -6692,6 +6713,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: managedReferences[7576911747574661192].thisClientSO
+      value: 
+      objectReference: {fileID: 11400000, guid: 2bf61516cb85d064aa66392158d88f0f, type: 2}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: managedReferences[7576911747574661191].questFinished
       value: 0
       objectReference: {fileID: 0}
@@ -6700,12 +6725,56 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: varsTablesofNPCs.Array.data[1].NPCiNKVars.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: flagsTablesofNPCs.Array.data[1].NPCiNKFlags.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: managedReferences[7576911747574661191].maxClientCuredToPass
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: managedReferences[7576911747574661192].maxClientCuredToPass
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: varsTablesofNPCs.Array.data[1].NPCiNKVars.Array.data[0].varName
+      value: 'Herold_KCK_tatooClientCured '
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: varsTablesofNPCs.Array.data[1].NPCiNKVars.Array.data[0].varValue
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: INKEventsManager.OnQuestStart.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: flagsTablesofNPCs.Array.data[1].NPCiNKFlags.Array.data[0].flagName
+      value: Herold_KCK_firstTalk
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: managedReferences[7576911747574661192].tattooClientsList.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: 'managedReferences[7576911747574661192].tattooClientsList.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 4364a8eab10b2344980906c5eb56aef3, type: 2}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: 'managedReferences[7576911747574661192].tattooClientsList.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: a5504728449022240a5d855144190b2d, type: 2}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: INKEventsManager.OnQuestStart.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1524491385}
+    - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
+      propertyPath: INKEventsManager.OnQuestStart.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 3701788735871337787, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: m_LocalPosition.x
@@ -7124,42 +7193,66 @@ PrefabInstance:
       objectReference: {fileID: 2047348623}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFatalMistake.m_PersistentCalls.m_Calls.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 123578444}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 2047348623}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 123578444}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 2047348623}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
@@ -7167,7 +7260,15 @@ PrefabInstance:
       value: ShowText
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: ResetWindow
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
@@ -7175,19 +7276,39 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 123578444}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 2047348623}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
       value: ShowText
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: ResetWindow
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFatalMistake.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFatalMistake.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFatalMistake.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 123578444}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFatalMistake.m_PersistentCalls.m_Calls.Array.data[2].m_Target
+      value: 
+      objectReference: {fileID: 2047348623}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
@@ -7195,7 +7316,15 @@ PrefabInstance:
       value: ShowText
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: ResetWindow
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFatalMistake.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFatalMistake.m_PersistentCalls.m_Calls.Array.data[2].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
@@ -7203,15 +7332,31 @@ PrefabInstance:
       value: ShowText
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFatalMistake.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: ResetWindow
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: PrototypeMenu, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: ClientWindow, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: PrototypeMenu, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: ClientWindow, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_StringArgument
+      value: Client Cured
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_StringArgument
       value: Client Cured
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
@@ -7219,7 +7364,15 @@ PrefabInstance:
       value: PrototypeMenu, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: ClientWindow, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_StringArgument
+      value: Client Failed
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_StringArgument
       value: Client Failed
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
@@ -7227,7 +7380,15 @@ PrefabInstance:
       value: PrototypeMenu, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFatalMistake.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: ClientWindow, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_StringArgument
+      value: Client Half Cured
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_StringArgument
       value: Client Half Cured
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
@@ -7235,7 +7396,15 @@ PrefabInstance:
       value: Client Fatal
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFatalMistake.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_StringArgument
+      value: Client Fatal
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
@@ -7243,11 +7412,23 @@ PrefabInstance:
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFatalMistake.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientFatalMistake.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []

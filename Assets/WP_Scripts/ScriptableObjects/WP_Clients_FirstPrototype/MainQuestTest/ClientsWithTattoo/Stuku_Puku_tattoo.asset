@@ -15,7 +15,7 @@ MonoBehaviour:
   clientName: Stuku Puku
   clientRace: 2
   designeNotes: 
-  clientsTags: 
+  clientsTags: 01000000
   npcSpriteSet:
     headSprite: {fileID: 0}
     bodySprite: {fileID: 0}

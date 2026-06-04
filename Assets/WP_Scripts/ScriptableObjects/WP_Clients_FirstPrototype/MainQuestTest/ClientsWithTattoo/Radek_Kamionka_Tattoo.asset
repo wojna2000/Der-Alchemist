@@ -15,7 +15,7 @@ MonoBehaviour:
   clientName: Radek Kamionka
   clientRace: 6
   designeNotes: 
-  clientsTags: 
+  clientsTags: 01000000
   npcSpriteSet:
     headSprite: {fileID: 21300000, guid: 8a0713384531b104f8fd8e759a7c3a35, type: 3}
     bodySprite: {fileID: 21300000, guid: 113b0f20df36acb4b9118e952a37e47d, type: 3}
