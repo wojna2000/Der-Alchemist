@@ -25,27 +25,11 @@ INCLUDE NPCs/FirstPrototype/Legobór.ink
 INCLUDE NPCs/FirstPrototype/Thrall.ink
 INCLUDE NPCs/FirstPrototype/Mortimer.ink
 INCLUDE NPCs/FirstPrototype/RadekKamion.ink
+INCLUDE NPCs/FirstPrototype/Main_Quest_TEST/HeroldKlanuCzarnychKłów.ink
 
 EXTERNAL StartEvent(eventName)
 
-=== NPC_Test ===
-Hi, my stomach hurts, and I am dizzy!
-I need help! Can you help me?
--> menu
-=menu
-* How long have you felt bad?
-    I don't know, maybe two months... ->menu
-* Anything else?
-    No, I don't think so. -> menu
-*Tell me something about you?
-    What do you want to know ->menu2
-* Ok I know everything what I need!!
-Great thank you in advanced. -> END
 
-=menu2
-*How old are you? 
-    33 years old.->menu2
-*What about your sex life? 
-    Wtf?!->menu2
-*That's all.
-    ->menu
+EXTERNAL StartQuest(questIndex)
+EXTERNAL CheckQuestStatus(questIndex)
+EXTERNAL FinishQuest(questIndex)

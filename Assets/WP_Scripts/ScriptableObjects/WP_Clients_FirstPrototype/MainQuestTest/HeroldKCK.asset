@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54503e3e1bd202f45951c2a7f8f6d2e2, type: 3}
+  m_Name: HeroldKCK
+  m_EditorClassIdentifier: Assembly-CSharp::Client
+  clientName: 
+  clientRace: 0
+  designeNotes: 
+  clientsTags: 
+  npcSpriteSet:
+    headSprite: {fileID: 0}
+    bodySprite: {fileID: 0}
+    hairSprite: {fileID: 0}
+  clientIllnes: {fileID: 0}
+  clientSymptoms: []
+  clientAllergies: []
+  dialogueKnotName: 
