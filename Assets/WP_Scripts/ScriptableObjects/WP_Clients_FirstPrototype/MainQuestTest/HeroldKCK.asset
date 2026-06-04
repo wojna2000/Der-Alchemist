@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54503e3e1bd202f45951c2a7f8f6d2e2, type: 3}
   m_Name: HeroldKCK
   m_EditorClassIdentifier: Assembly-CSharp::Client
-  clientName: 
-  clientRace: 0
+  clientName: "Herold Klanu Czarnych K\u0142\xF3w"
+  clientRace: 1
   designeNotes: 
   clientsTags: 
   npcSpriteSet:
@@ -21,6 +21,8 @@ MonoBehaviour:
     bodySprite: {fileID: 0}
     hairSprite: {fileID: 0}
   clientIllnes: {fileID: 0}
-  clientSymptoms: []
+  clientSymptoms:
+  - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
+  - {fileID: 11400000, guid: 2e6d518f800d98046851aaf0eaed090c, type: 2}
   clientAllergies: []
-  dialogueKnotName: 
+  dialogueKnotName: Herold_KCK

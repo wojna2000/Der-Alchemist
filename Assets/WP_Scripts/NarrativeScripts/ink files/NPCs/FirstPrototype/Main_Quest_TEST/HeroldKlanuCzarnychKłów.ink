@@ -12,7 +12,7 @@ VAR Herold_KCK_firstTalk = false
 <b><color=purple>[Herold Klanu Czarnych Kłów] </b> Witaj orku, słyszałem, że leczych w swoim wozie okolicznych chorych.
 <color=purple> Bardzo to szlachetne z twojej strony, ale na pewno rozumiesz, że istnieją na tym świecie kanalie, które tylko marnują tlen.
 *[Zgódź się]
-<color=\#006400> Rozumiem, jest wile niedobrych stworzeń na ziemii.
+<color=\#006400> Rozumiem, jest wiele niedobrych stworzeń na ziemii.
 <color=purple> Cieszę się, że się zgadzam. Musisz w takim razie wiedzieć, że nie powinieneś udzielać pomocy członkom Przeklętego Imperium, są to mordercy i gwałciciele, niezasługujący na niczyją pomoc.
 -> Herold_KCK_01
 *[Zaprotestuj]

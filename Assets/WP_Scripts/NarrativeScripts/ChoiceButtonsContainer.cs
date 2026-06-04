@@ -9,6 +9,8 @@ public class ChoiceButtonsContainer : MonoBehaviour
     [SerializeField] Button[] choiceButtons;
 
     private TMP_Text[] buttonsTXTs;
+
+    bool delayWorked = false;
     private void Start()
     {
         //makeing all buttons inactive on start
@@ -45,6 +47,8 @@ public class ChoiceButtonsContainer : MonoBehaviour
             choiceButtons[i].gameObject.SetActive(true);
             buttonsTXTs[i].text = currentChoices[i].text;
         }
+        if ( delayWorked ) return;
+        delayWorked = true;
         foreach (var butoon in choiceButtons)
         {
             butoon.interactable = false;
@@ -54,6 +58,7 @@ public class ChoiceButtonsContainer : MonoBehaviour
 
     public void MakeChoice(int choiceIndex)
     {
+        delayWorked = false;
         NarrativeManager.Instance.dialogueEventManager.MakeChoice(choiceIndex);
     }
 

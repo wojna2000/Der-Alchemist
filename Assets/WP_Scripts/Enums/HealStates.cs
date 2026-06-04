@@ -4,6 +4,6 @@ public enum HealStates
 {
     Cured,
     halfCured,
-    Failed,
-    Fatal
+    fail,
+    fatal
 }
