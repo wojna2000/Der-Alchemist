@@ -169,7 +169,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 168805189298636514, guid: 9fde64732f17f3843b44730fd462bb6e, type: 3}
       propertyPath: playOnAwake
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4076086700402356083, guid: 9fde64732f17f3843b44730fd462bb6e, type: 3}
       propertyPath: m_Name
