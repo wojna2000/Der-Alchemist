@@ -17,6 +17,8 @@ public class JournalManager : MonoBehaviour
 {
    [SerializeField] GameObject[] recipiesJournalSites;
    [SerializeField] GameObject[] questJournalSites;
+   [SerializeField] GameObject[] modeInstruction;
+
    [SerializeField] int numOfLastRecipePageUnlocked;
    [SerializeField] int numOfLastQuestPageUnlocked;
 
@@ -27,7 +29,7 @@ public class JournalManager : MonoBehaviour
     int lastRecipePageOpened = 0;
     int lastQuestPageOpened = 0;
 
-    [SerializeField] PlayeNotesPage playeNotesPage;
+    [SerializeField] PlayerNotesPage playerNotesPage;
 
     private void OnEnable()
     {
@@ -35,6 +37,11 @@ public class JournalManager : MonoBehaviour
         InputManager.Instance.OnLeftClicked.action.performed += PreviousPage;
 
         InputManager.Instance.OnTABClicked.action.performed += SwitchJournal;
+        InputManager.Instance.OnMKEyClicked.action.performed += ChangeJournalMode;
+
+
+
+        playerNotesPage.OnEnable();
 
     }
 
@@ -44,6 +51,11 @@ public class JournalManager : MonoBehaviour
         InputManager.Instance.OnLeftClicked.action.performed -= PreviousPage;
 
         InputManager.Instance.OnTABClicked.action.performed -= SwitchJournal;
+        InputManager.Instance.OnMKEyClicked.action.performed -= ChangeJournalMode;
+
+
+
+        playerNotesPage.OnDisable();
     }
 
     private void Start()
@@ -56,9 +68,11 @@ public class JournalManager : MonoBehaviour
     }
    public void SwitchJournal(bool journalState)
     {
+        HidePages();
         journalOpen = journalState;
         if (journalOpen)
         {
+            ShowInstructions();
             if (activeJournalMode == JournalMode.Recipe)
             {
                 recipiesJournalSites[lastRecipePageOpened].SetActive(true);
@@ -68,10 +82,7 @@ public class JournalManager : MonoBehaviour
                 questJournalSites[lastQuestPageOpened].SetActive(true);
             }
         }
-        else
-        {
-            HidePages();
-        }
+       
     }
 
     void NextPage(InputAction.CallbackContext context)
@@ -146,6 +157,8 @@ public class JournalManager : MonoBehaviour
                 }
             }
         }
+
+        ShowInstructions();
     }
 
     void HidePages()
@@ -159,10 +172,38 @@ public class JournalManager : MonoBehaviour
         {
             page.SetActive(false);
         }
+        foreach (var instruction in modeInstruction)
+        {
+            instruction.SetActive(false);
+        }
     }
 
     public void ResetNotes()
     {
-        playeNotesPage.ResetNotesPage();
+        playerNotesPage.ResetNotesPage();
+    }
+
+    public void ChangeJournalMode(InputAction.CallbackContext context)
+    {
+        if (!journalOpen) return;
+        Debug.Log("Changeing Journal Mode");
+        if (activeJournalMode == JournalMode.Recipe)
+        {
+            activeJournalMode = JournalMode.Quest;
+            SwitchJournal(true);
+        }
+        else if(activeJournalMode == JournalMode.Quest)
+        {
+            activeJournalMode = JournalMode.Recipe;
+            SwitchJournal(true);
+        }
+    }
+
+    void ShowInstructions()
+    {
+        foreach (var instruction in modeInstruction)
+        {
+            instruction.SetActive(true);
+        }
     }
 }

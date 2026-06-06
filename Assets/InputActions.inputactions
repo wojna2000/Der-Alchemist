@@ -58,7 +58,7 @@
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
-                    "initialStateCheck": false
+                    "initialStateCheck": true
                 }
             ],
             "bindings": [
@@ -142,7 +142,7 @@
                 {
                     "name": "",
                     "id": "7f6d694e-b553-484d-a9d5-4e9189c925be",
-                    "path": "",
+                    "path": "<Keyboard>/#(M)",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
