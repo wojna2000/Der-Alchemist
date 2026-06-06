@@ -17,13 +17,17 @@ public class JournalManager : MonoBehaviour
 {
    [SerializeField] GameObject[] recipiesJournalSites;
    [SerializeField] GameObject[] questJournalSites;
-   [SerializeField] int numOfLastPageUnlocked;
+   [SerializeField] int numOfLastRecipePageUnlocked;
+   [SerializeField] int numOfLastQuestPageUnlocked;
 
    [SerializeField] JournalMode activeJournalMode;
 
     bool journalOpen = false;
 
-    int lastPageOpened = 0;
+    int lastRecipePageOpened = 0;
+    int lastQuestPageOpened = 0;
+
+    [SerializeField] PlayeNotesPage playeNotesPage;
 
     private void OnEnable()
     {
@@ -55,7 +59,14 @@ public class JournalManager : MonoBehaviour
         journalOpen = journalState;
         if (journalOpen)
         {
-            recipiesJournalSites[lastPageOpened].SetActive(true);
+            if (activeJournalMode == JournalMode.Recipe)
+            {
+                recipiesJournalSites[lastRecipePageOpened].SetActive(true);
+            }
+            else if(activeJournalMode == JournalMode.Quest)
+            {
+                questJournalSites[lastQuestPageOpened].SetActive(true);
+            }
         }
         else
         {
@@ -75,30 +86,64 @@ public class JournalManager : MonoBehaviour
     void ChangePage(PageSide pageSide)
     {
         if (!journalOpen) return;
-        if (pageSide == PageSide.Next)
+        if (activeJournalMode == JournalMode.Recipe)
         {
-            lastPageOpened++;
-            if(lastPageOpened > numOfLastPageUnlocked)
+
+            if (pageSide == PageSide.Next)
             {
-                lastPageOpened = numOfLastPageUnlocked;
+                lastRecipePageOpened++;
+                if (lastRecipePageOpened > numOfLastRecipePageUnlocked)
+                {
+                    lastRecipePageOpened = numOfLastRecipePageUnlocked;
+                }
+                else
+                {
+                    HidePages();
+                    recipiesJournalSites[lastRecipePageOpened].SetActive(true);
+                }
             }
             else
             {
-                HidePages();
-                recipiesJournalSites[lastPageOpened].SetActive(true);
+                lastRecipePageOpened--;
+                if (lastRecipePageOpened < 0)
+                {
+                    lastRecipePageOpened = 0;
+                }
+                else
+                {
+                    HidePages();
+                    recipiesJournalSites[lastRecipePageOpened].SetActive(true);
+                }
             }
         }
-        else
+
+        else if (activeJournalMode == JournalMode.Quest)
         {
-             lastPageOpened--;
-            if (lastPageOpened < 0)
+            if (pageSide == PageSide.Next)
             {
-                lastPageOpened = 0;
+                lastQuestPageOpened++;
+                if (lastQuestPageOpened > numOfLastQuestPageUnlocked)
+                {
+                    lastQuestPageOpened = numOfLastQuestPageUnlocked;
+                }
+                else
+                {
+                    HidePages();
+                    questJournalSites[lastQuestPageOpened].SetActive(true);
+                }
             }
-            else 
+            else
             {
-                HidePages();
-                recipiesJournalSites[lastPageOpened].SetActive(true);
+                lastQuestPageOpened--;
+                if (lastQuestPageOpened < 0)
+                {
+                    lastQuestPageOpened = 0;
+                }
+                else
+                {
+                    HidePages();
+                    questJournalSites[lastQuestPageOpened].SetActive(true);
+                }
             }
         }
     }
@@ -114,5 +159,10 @@ public class JournalManager : MonoBehaviour
         {
             page.SetActive(false);
         }
+    }
+
+    public void ResetNotes()
+    {
+        playeNotesPage.ResetNotesPage();
     }
 }

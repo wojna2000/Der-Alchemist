@@ -159,6 +159,12 @@ public class DialogueUiManager : MonoBehaviour
         {
             NarrativeManager.Instance.INKEventsManager.QuestFinish(questIndex);
         });
+
+        story.BindExternalFunction("UnlockNote", (int noteIndex) =>
+        {
+            NarrativeManager.Instance.INKEventsManager.NoteUnlocked(noteIndex);
+        });
+        
     }
   
 }

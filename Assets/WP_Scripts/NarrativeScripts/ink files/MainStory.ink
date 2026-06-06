@@ -33,3 +33,5 @@ EXTERNAL StartEvent(eventName)
 EXTERNAL StartQuest(questIndex)
 EXTERNAL CheckQuestStatus(questIndex)
 EXTERNAL FinishQuest(questIndex)
+
+EXTERNAL UnlockNote(noteIndex)

@@ -8,6 +8,8 @@ public class INKEventsManager
     public event Action<int> OnQuestStart;
     public event Action<int> OnQuestCheck;
     public event Action<int> OnQuestFinish;
+
+    public event Action<int> OnNoteUnlocked;
     [SerializeField] Client clientTestStage2;
     
     
@@ -34,5 +36,10 @@ public class INKEventsManager
     public void QuestFinish (int questID)
     {
         OnQuestFinish?.Invoke(questID);
+    }
+
+    public void NoteUnlocked(int noteID)
+    {
+        OnNoteUnlocked?.Invoke(noteID);
     }
 }
