@@ -14,6 +14,8 @@ public class ClientScript : MonoBehaviour
     public UnityEvent ClientHalfCured;
     public UnityEvent ClientFatalMistake;
 
+    public UnityEvent ClientFinished;
+
     [SerializeField] int partialCureMarginOfError = 1;
 
     [SerializeField] LiquidBase defaultBase;
@@ -129,6 +131,7 @@ public class ClientScript : MonoBehaviour
         if (clientDataSO.clientSymptoms.Length == 0) allSymptomesCured = true;
 
         ClientOutcome();
+        ClientFinished?.Invoke();
     }
 
     void ClientOutcome()

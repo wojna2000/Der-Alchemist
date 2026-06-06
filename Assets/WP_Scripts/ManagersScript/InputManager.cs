@@ -13,6 +13,8 @@ public class InputManager : MonoBehaviour
     public InputActionReference OnRightClicked;
 
     public InputActionReference OnLeftClicked;
+
+    public InputActionReference OnMKEyClicked;
     void Awake()
     {
         if (Instance == null)

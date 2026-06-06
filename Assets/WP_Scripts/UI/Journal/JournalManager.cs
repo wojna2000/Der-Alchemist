@@ -7,10 +7,19 @@ public enum PageSide
 {
     Next, Previous
 }
+
+public enum JournalMode
+{
+    Recipe,
+    Quest
+}
 public class JournalManager : MonoBehaviour
 {
-   [SerializeField] GameObject[] journalSites;
+   [SerializeField] GameObject[] recipiesJournalSites;
+   [SerializeField] GameObject[] questJournalSites;
    [SerializeField] int numOfLastPageUnlocked;
+
+   [SerializeField] JournalMode activeJournalMode;
 
     bool journalOpen = false;
 
@@ -46,7 +55,7 @@ public class JournalManager : MonoBehaviour
         journalOpen = journalState;
         if (journalOpen)
         {
-            journalSites[lastPageOpened].SetActive(true);
+            recipiesJournalSites[lastPageOpened].SetActive(true);
         }
         else
         {
@@ -76,7 +85,7 @@ public class JournalManager : MonoBehaviour
             else
             {
                 HidePages();
-                journalSites[lastPageOpened].SetActive(true);
+                recipiesJournalSites[lastPageOpened].SetActive(true);
             }
         }
         else
@@ -89,14 +98,19 @@ public class JournalManager : MonoBehaviour
             else 
             {
                 HidePages();
-                journalSites[lastPageOpened].SetActive(true);
+                recipiesJournalSites[lastPageOpened].SetActive(true);
             }
         }
     }
 
     void HidePages()
     {
-        foreach(var page in journalSites)
+        foreach(var page in recipiesJournalSites)
+        {
+            page.SetActive(false);
+        }
+
+        foreach (var page in questJournalSites)
         {
             page.SetActive(false);
         }
