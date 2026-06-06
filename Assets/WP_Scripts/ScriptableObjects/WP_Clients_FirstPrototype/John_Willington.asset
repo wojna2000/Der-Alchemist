@@ -27,3 +27,4 @@ MonoBehaviour:
   clientAllergies:
   - {fileID: 11400000, guid: 087fa7b4dce32e54e86a17b689ab3151, type: 2}
   dialogueKnotName: John_Willington_Start
+  journalNotes: []

@@ -21,6 +21,8 @@ public class Client : ScriptableObject
     [Header("Informacje Narracyjne")]
     [SerializeField] string dialogueKnotName;
 
+    [SerializeField] TextAsset[] journalNotes;
+
 
     //tworzenie wersji public do odczytu w innych skryptach
     public string DialogueKnotName => dialogueKnotName;
