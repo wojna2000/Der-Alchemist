@@ -10,6 +10,10 @@ public class ClientWindow : MonoBehaviour
     [SerializeField] SpriteRenderer highBodyPlace;
     [SerializeField] SpriteRenderer highHairPlace;
 
+    [SerializeField] SpriteRenderer orcHeadPlace;
+    [SerializeField] SpriteRenderer orcBodyPlace;
+    [SerializeField] SpriteRenderer orcHairPlace;
+
     [SerializeField] SpriteRenderer lowHeadPlace;
     [SerializeField] SpriteRenderer lowBodyPlace;
     [SerializeField] SpriteRenderer lowHairPlace;
@@ -52,6 +56,10 @@ public class ClientWindow : MonoBehaviour
         lowHeadPlace.sprite = null;
         lowBodyPlace.sprite = null;
         lowHairPlace.sprite = null;
+
+        orcHeadPlace.sprite = null;
+        orcBodyPlace.sprite = null;
+        orcHairPlace.sprite = null;
 
         placeHolderTattooSprite.SetActive(false);
     }
@@ -127,11 +135,17 @@ public class ClientWindow : MonoBehaviour
     }
     private void ChooseSpriteRenderers(Client clientData)
     {
-        if (clientData.clientRace == RacesEnum.Elf || clientData.clientRace == RacesEnum.Lizard || clientData.clientRace == RacesEnum.Human || clientData.clientRace == RacesEnum.Orc)
+        if (clientData.clientRace == RacesEnum.Elf || clientData.clientRace == RacesEnum.Lizard || clientData.clientRace == RacesEnum.Human)
         {
             headPlaceCurrent = highHeadPlace;
             bodyPlaceCurrent = highBodyPlace;
             hairPlaceCurrent = highHairPlace;
+        }
+        else if (clientData.clientRace == RacesEnum.Orc)
+        {
+            headPlaceCurrent = orcHeadPlace;
+            bodyPlaceCurrent = orcBodyPlace;
+            hairPlaceCurrent = orcHairPlace;
         }
         else
         {
