@@ -20,6 +20,10 @@ public class PotionObject : MonoBehaviour
 
     public void RefreshSprite()
     {
+        if (potionObjectSpriteRenderer == null)
+        {
+            potionObjectSpriteRenderer = gameObject.GetComponent<SpriteRenderer>();
+        }
         potionObjectSpriteRenderer.sprite = potionSprites[activeSpriteIndex];
     }
 }

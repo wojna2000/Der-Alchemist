@@ -20,6 +20,7 @@ public class PotionHandler : MonoBehaviour
 
     SpriteRenderer handlerSpriteRenderer;
     [Header("Potion Creation Events")]
+    public UnityEvent onPotionCreation;
     public UnityEvent onFirstIngredientAdded;
     public UnityEvent onSecondIngredientAdded;
 
@@ -56,6 +57,7 @@ public class PotionHandler : MonoBehaviour
             onDebugNeeded.Invoke("Ju¿ zacz¹³eœ zrobiæ inn¹ miksturê!");
             return;
         }
+        onPotionCreation?.Invoke();
         currentPotion = new Potion();
         currentPotion.liquidBase = defaultBase;
         currentPotion.firstIngredient = defaultIngredient;
@@ -204,12 +206,16 @@ public class PotionHandler : MonoBehaviour
 
     public void ReleasePotion()
     {
+        if (!potionIn) return;
         GameObject gameObjectPotion = Instantiate(potionObjectPrefab);
         potionObject = gameObjectPotion.GetComponent<PotionObject>();
         gameObjectPotion.transform.position = gameObject.transform.position;
         potionObject.GivePotionHandler(this);
 
         potionObject.activeSpriteIndex = activeSpriteIndex;
+        potionObject.RefreshSprite();
+        activeSpriteIndex = 0;
+        handlerSpriteRenderer.sprite = handlerSprites[activeSpriteIndex];
 
         potionIn = false;
     }
