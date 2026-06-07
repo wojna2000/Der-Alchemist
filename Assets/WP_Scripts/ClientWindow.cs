@@ -69,6 +69,14 @@ public class ClientWindow : MonoBehaviour
         orcBodyPlace.sprite = null;
         orcHairPlace.sprite = null;
 
+        elfHeadPlace.sprite= null;
+        elfBodyPlace.sprite = null;
+        elfHairPlace.sprite = null;
+
+        lacertanHeadPlace.sprite = null;
+        lacertanBodyPlace.sprite = null;
+        lacertanHairPlace.sprite= null;
+
         placeHolderTattooSprite.SetActive(false);
     }
     public void ClientSetUp(Client clientData)
