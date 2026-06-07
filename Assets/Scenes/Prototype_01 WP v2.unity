@@ -9270,6 +9270,10 @@ PrefabInstance:
       value: event:/click
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: potionObjectPrefab
+      value: 
+      objectReference: {fileID: 4575155471834243683, guid: 6c279a90c6923cd489f877f6e7380575, type: 3}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: testSound.Guid.Data1
       value: -1447613052
       objectReference: {fileID: 0}

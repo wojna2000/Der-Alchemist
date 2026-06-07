@@ -12,7 +12,7 @@ public class ResourcesManager : MonoBehaviour
 
     public UnityEvent<int> onMoneyChange;
 
-    PotionObject potionObject;
+    
     private void Awake()
     {
        if (Instance == null)

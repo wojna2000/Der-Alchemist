@@ -3,12 +3,23 @@ using UnityEngine;
 public class PotionObject : MonoBehaviour
 {
     [SerializeField] Sprite[] potionSprites;
+    SpriteRenderer potionObjectSpriteRenderer;
 
     public PotionHandler potionHandler;
 
+    public int activeSpriteIndex;
 
+    private void Start()
+    {
+        potionObjectSpriteRenderer = gameObject.GetComponent<SpriteRenderer>();
+    }
     public void GivePotionHandler(PotionHandler newPotionHandler)
     {
         potionHandler = newPotionHandler;
+    }
+
+    public void RefreshSprite()
+    {
+        potionObjectSpriteRenderer.sprite = potionSprites[activeSpriteIndex];
     }
 }

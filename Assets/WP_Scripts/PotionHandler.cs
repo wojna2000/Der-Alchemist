@@ -30,10 +30,16 @@ public class PotionHandler : MonoBehaviour
 
     public UnityEvent<string> onDebugNeeded;
 
+    PotionObject potionObject;
+    bool potionIn = true;
+    [SerializeField] GameObject potionObjectPrefab;
+
+    int activeSpriteIndex;
     private void Start()
     {
         handlerSpriteRenderer = GetComponent<SpriteRenderer>();
-        handlerSpriteRenderer.sprite = handlerSprites[0];
+        activeSpriteIndex = 0;
+        handlerSpriteRenderer.sprite = handlerSprites[activeSpriteIndex];
     }
 
     public void CreatPotion()
@@ -54,7 +60,8 @@ public class PotionHandler : MonoBehaviour
         currentPotion.liquidBase = defaultBase;
         currentPotion.firstIngredient = defaultIngredient;
         currentPotion.secondIngredient = defaultIngredient;
-        handlerSpriteRenderer.sprite = handlerSprites[1];
+        activeSpriteIndex = 1;
+        handlerSpriteRenderer.sprite = handlerSprites[activeSpriteIndex];
         Debug.Log("new potion created");
     }
 
@@ -89,7 +96,8 @@ public class PotionHandler : MonoBehaviour
         else if ( currentPotion.secondIngredient == defaultIngredient )
         {
             currentPotion.secondIngredient = newIngredient;
-            handlerSpriteRenderer.sprite = handlerSprites[3];
+            activeSpriteIndex = 3;
+            handlerSpriteRenderer.sprite = handlerSprites[activeSpriteIndex];
             onSecondIngredientAdded?.Invoke();
         }
         Debug.Log("Ingredient added");
@@ -129,6 +137,8 @@ public class PotionHandler : MonoBehaviour
             Destroy(ingredientObject.gameObject);
             AudioManager.Instance.PlayOneShotSFX(testSound);
         }
+
+
     }
 
     public void GiveBaseToPotion(LiquidBase newBase)
@@ -151,7 +161,8 @@ public class PotionHandler : MonoBehaviour
         }
         currentPotion.liquidBase = newBase;
         onDebugNeeded.Invoke("Dodano bazê " + newBase.baseName);
-        handlerSpriteRenderer.sprite = handlerSprites[2];
+        activeSpriteIndex = 2;
+        handlerSpriteRenderer.sprite = handlerSprites[activeSpriteIndex];
     }
 
     public void GiveAntyAlergic(int index)
@@ -189,5 +200,28 @@ public class PotionHandler : MonoBehaviour
             onDebugNeeded.Invoke("Dodano trzeci AntyAlergen!");
         }
         onAntyAllergenAdded?.Invoke();
+    }
+
+    public void ReleasePotion()
+    {
+        GameObject gameObjectPotion = Instantiate(potionObjectPrefab);
+        potionObject = gameObjectPotion.GetComponent<PotionObject>();
+        gameObjectPotion.transform.position = gameObject.transform.position;
+        potionObject.GivePotionHandler(this);
+
+        potionObject.activeSpriteIndex = activeSpriteIndex;
+
+        potionIn = false;
+    }
+
+    public void ReturnPotion(GameObject gameObject)
+    {
+        activeSpriteIndex = potionObject.activeSpriteIndex;
+
+        handlerSpriteRenderer.sprite = handlerSprites[activeSpriteIndex];
+
+        Destroy(gameObject);
+
+        potionIn = true;
     }
 }
