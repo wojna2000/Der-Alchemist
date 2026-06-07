@@ -70,12 +70,14 @@ public class PotionHandler : MonoBehaviour
         {
             Debug.Log("There is not base in potion!!!");
             onDebugNeeded.Invoke("Najpierw wybierz bazê!");
+            ResourcesManager.Instance.ReturnIngredient(newIngredient);
             return;
         }
         if (currentPotion == null || (currentPotion.firstIngredient != defaultIngredient && currentPotion.secondIngredient != defaultIngredient))
         {
             Debug.Log("No potion or potion full");
             onDebugNeeded.Invoke("Brak misktury, lub misktura pe³na");
+            ResourcesManager.Instance.ReturnIngredient(newIngredient);
             return;
         }
 

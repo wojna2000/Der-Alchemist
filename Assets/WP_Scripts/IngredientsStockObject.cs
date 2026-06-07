@@ -28,6 +28,7 @@ public class IngredientsStockObject : MonoBehaviour
                 if (stock.currentStockAmount > 0)
                 {
                     stock.currentStockAmount--;
+                    stock.RefreshUI();
                     return true;
                 }
             }

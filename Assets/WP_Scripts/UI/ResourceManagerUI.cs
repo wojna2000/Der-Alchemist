@@ -24,5 +24,6 @@ public class ResourceManagerUI : MonoBehaviour
     {
         yield return new WaitForSeconds(delayTime);
         UIPanel.SetActive(true);
+        ResourcesManager.Instance.RefreshUI();
     }
 }

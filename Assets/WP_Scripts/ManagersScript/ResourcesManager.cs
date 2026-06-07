@@ -45,6 +45,18 @@ public class ResourcesManager : MonoBehaviour
         }
     }
 
+    public void ReturnIngredient(Ingredient ingredient)
+    {
+        foreach (var stock in ingredientStocks)
+        {
+            if (stock.ingredient == ingredient)
+            {
+                stock.currentStockAmount++;
+                RefreshUI();
+            }
+        }
+    }
+
     public void RefreshUI()
     {
         foreach(var stock in ingredientStocks)
