@@ -15,6 +15,7 @@ public class ClientScript : MonoBehaviour
     public UnityEvent ClientFatalMistake;
 
     public UnityEvent ClientFinished;
+    public UnityEvent<int> ClientPay;
 
     [SerializeField] int partialCureMarginOfError = 1;
 
@@ -143,10 +144,12 @@ public class ClientScript : MonoBehaviour
         else if (allSymptomesCured && !alergicReaction)
         {
             ClientCured.Invoke();
+            ClientPay.Invoke(clientDataSO.moneyForCure);
         }
         else if ((allSymptomesCured && alergicReaction) || partialCured)
         {
             ClientHalfCured.Invoke();
+            ClientPay.Invoke(clientDataSO.moneyForHalfCure);
         }
         else
         {

@@ -8469,6 +8469,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2047348623}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientPay.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.size
       value: 3
       objectReference: {fileID: 0}
@@ -8496,6 +8500,10 @@ PrefabInstance:
       propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientPay.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 666174299}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFailed.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
       value: 5
@@ -8525,12 +8533,20 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientPay.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
       value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientHalfCured.m_PersistentCalls.m_Calls.Array.data[2].m_Mode
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientPay.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: AddMoney
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
@@ -8633,6 +8649,10 @@ PrefabInstance:
       value: ResetWindow
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientPay.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: ResourcesManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: PrototypeMenu, Assembly-CSharp
       objectReference: {fileID: 0}
@@ -8699,6 +8719,10 @@ PrefabInstance:
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientFatalMistake.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_StringArgument
       value: Client Fatal
+      objectReference: {fileID: 0}
+    - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
+      propertyPath: ClientPay.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 8176235229771486458, guid: 35bec65132d3e9a4d91c22c754a8214c, type: 3}
       propertyPath: ClientCured.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName

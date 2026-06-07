@@ -66,4 +66,9 @@ public class ResourcesManager : MonoBehaviour
             stock.RefreshUI();
         }
     }
+
+    public void AddMoney(int amount)
+    {
+        playerMoney += amount;
+    }
 }

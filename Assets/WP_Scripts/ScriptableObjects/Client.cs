@@ -18,6 +18,9 @@ public class Client : ScriptableObject
     public Symptom[] clientSymptoms;
     public AllergyV2[] clientAllergies;
 
+    [Header("Informacje o zarobkach z klienta")]
+    public int moneyForCure;
+    public int moneyForHalfCure;
     [Header("Informacje Narracyjne")]
     [SerializeField] string dialogueKnotName;
 
