@@ -40,9 +40,11 @@ public class ResourcesManager : MonoBehaviour
                 if (stock.ingredient ==  ingredient)
                 {
                     stock.currentStockAmount++;
+                    stock.RefreshUI();
                 }
             }
         }
+       
     }
 
     public void ReturnIngredient(Ingredient ingredient)
