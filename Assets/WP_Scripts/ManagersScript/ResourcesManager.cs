@@ -44,4 +44,12 @@ public class ResourcesManager : MonoBehaviour
             }
         }
     }
+
+    public void RefreshUI()
+    {
+        foreach(var stock in ingredientStocks)
+        {
+            stock.RefreshUI();
+        }
+    }
 }
