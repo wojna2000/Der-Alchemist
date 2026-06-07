@@ -25,6 +25,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c3577dd17984a4240adae4026f46aafb, type: 2}
   - {fileID: 11400000, guid: 092899a5070ee2f4e9eaa825104b6a25, type: 2}
   clientAllergies: []
+  moneyForCure: 5
+  moneyForHalfCure: 2
   dialogueKnotName: Radek_Kamionka_Start
   journalNotes:
   - {fileID: 4900000, guid: 6d9aa417ff6e49748a98e84f8c1474c8, type: 3}
