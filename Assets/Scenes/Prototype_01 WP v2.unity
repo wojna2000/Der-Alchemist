@@ -2613,11 +2613,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6486786232049612321, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -357.8933
+      value: 336
       objectReference: {fileID: 0}
     - target: {fileID: 6486786232049612321, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -229.20227
+      value: 208
       objectReference: {fileID: 0}
     - target: {fileID: 6486786232049612321, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6632,14 +6632,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: ClientWindow
       objectReference: {fileID: 0}
-    - target: {fileID: 4373946743369817228, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 914472f0aa2a8c746b36bd16a3b2d1a0, type: 3}
-    - target: {fileID: 5163037070152914462, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: abf7b72790535d049a853a7a6ba581c6, type: 3}
     - target: {fileID: 7778403911243678803, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.933

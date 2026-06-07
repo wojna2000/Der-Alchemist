@@ -6,13 +6,21 @@ public class ClientWindow : MonoBehaviour
     SpriteRenderer bodyPlaceCurrent;
     SpriteRenderer hairPlaceCurrent;
 
-    [SerializeField] SpriteRenderer highHeadPlace;
-    [SerializeField] SpriteRenderer highBodyPlace;
-    [SerializeField] SpriteRenderer highHairPlace;
+    [SerializeField] SpriteRenderer humanHeadPlace;
+    [SerializeField] SpriteRenderer humanBodyPlace;
+    [SerializeField] SpriteRenderer humanHairPlace;
 
     [SerializeField] SpriteRenderer orcHeadPlace;
     [SerializeField] SpriteRenderer orcBodyPlace;
     [SerializeField] SpriteRenderer orcHairPlace;
+
+    [SerializeField] SpriteRenderer elfHeadPlace;
+    [SerializeField] SpriteRenderer elfBodyPlace;
+    [SerializeField] SpriteRenderer elfHairPlace;
+
+    [SerializeField] SpriteRenderer lacertanHeadPlace;
+    [SerializeField] SpriteRenderer lacertanBodyPlace;
+    [SerializeField] SpriteRenderer lacertanHairPlace;
 
     [SerializeField] SpriteRenderer lowHeadPlace;
     [SerializeField] SpriteRenderer lowBodyPlace;
@@ -49,9 +57,9 @@ public class ClientWindow : MonoBehaviour
     }
     public void ResetWindow()
     {
-        highHeadPlace.sprite = null;
-        highBodyPlace.sprite = null;
-        highHairPlace.sprite = null;
+        humanHeadPlace.sprite = null;
+        humanBodyPlace.sprite = null;
+        humanHairPlace.sprite = null;
 
         lowHeadPlace.sprite = null;
         lowBodyPlace.sprite = null;
@@ -135,17 +143,29 @@ public class ClientWindow : MonoBehaviour
     }
     private void ChooseSpriteRenderers(Client clientData)
     {
-        if (clientData.clientRace == RacesEnum.Elf || clientData.clientRace == RacesEnum.Lizard || clientData.clientRace == RacesEnum.Human)
+        if (clientData.clientRace == RacesEnum.Lizard || clientData.clientRace == RacesEnum.Human)
         {
-            headPlaceCurrent = highHeadPlace;
-            bodyPlaceCurrent = highBodyPlace;
-            hairPlaceCurrent = highHairPlace;
+            headPlaceCurrent = humanHeadPlace;
+            bodyPlaceCurrent = humanBodyPlace;
+            hairPlaceCurrent = humanHairPlace;
         }
         else if (clientData.clientRace == RacesEnum.Orc)
         {
             headPlaceCurrent = orcHeadPlace;
             bodyPlaceCurrent = orcBodyPlace;
             hairPlaceCurrent = orcHairPlace;
+        }
+        else if(clientData.clientRace == RacesEnum.Elf)
+        {
+            headPlaceCurrent = elfHeadPlace;
+            bodyPlaceCurrent = elfBodyPlace;
+            hairPlaceCurrent = elfHairPlace;
+        }
+        else if(clientData.clientRace == RacesEnum.Lizard)
+        {
+            headPlaceCurrent = lacertanHeadPlace;
+            bodyPlaceCurrent = lacertanBodyPlace;
+            hairPlaceCurrent = lacertanHairPlace;
         }
         else
         {
