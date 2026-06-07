@@ -3178,6 +3178,7 @@ GameObject:
   - component: {fileID: 1186954823}
   - component: {fileID: 1186954826}
   - component: {fileID: 1186954827}
+  - component: {fileID: 1186954828}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -3327,6 +3328,20 @@ MonoBehaviour:
   m_CropFrameX: 0
   m_CropFrameY: 0
   m_StretchFill: 0
+--- !u!114 &1186954828
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1186954822}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioListener
+  nonRigidbodyVelocity: 0
+  attenuationObject: {fileID: 0}
 --- !u!1 &1222518910
 GameObject:
   m_ObjectHideFlags: 0
@@ -7704,27 +7719,139 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionGiven.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onAntyAllergenAdded.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: PotionGive.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 385520464}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onFirstIngredientAdded.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionGiven.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onSecondIngredientAdded.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onDebugNeeded.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 301194354}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionGiven.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1360025841}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onDebugNeeded.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionGiven.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onAntyAllergenAdded.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onDebugNeeded.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetText
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionGiven.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: StopParticle
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onAntyAllergenAdded.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1360025841}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onFirstIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onSecondIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onAntyAllergenAdded.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onFirstIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1686518112}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onAntyAllergenAdded.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: StartParticle
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onSecondIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1686518112}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onFirstIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onFirstIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: StartParticle
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onSecondIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onSecondIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: StartParticle
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onDebugNeeded.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: DebugText, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionGiven.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: ParticleTool, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onAntyAllergenAdded.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: ParticleTool, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onFirstIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: ParticleTool, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onSecondIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: ParticleTool, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onDebugNeeded.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionGiven.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onAntyAllergenAdded.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onFirstIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onSecondIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 8378815809080818531, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}

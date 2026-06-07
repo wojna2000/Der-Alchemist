@@ -19,8 +19,13 @@ public class PotionHandler : MonoBehaviour
     [SerializeField] EventReference testSound;
 
     SpriteRenderer handlerSpriteRenderer;
+    [Header("Potion Creation Events")]
+    public UnityEvent onFirstIngredientAdded;
+    public UnityEvent onSecondIngredientAdded;
 
+    public UnityEvent onAntyAllergenAdded;
 
+    public UnityEvent onPotionGiven;
     [Header("DebugEvents - zwracaj¹ String")]
 
     public UnityEvent<string> onDebugNeeded;
@@ -77,11 +82,13 @@ public class PotionHandler : MonoBehaviour
         if (currentPotion.firstIngredient == defaultIngredient )
         {
             currentPotion.firstIngredient = newIngredient;
+            onFirstIngredientAdded?.Invoke();
         }
         else if ( currentPotion.secondIngredient == defaultIngredient )
         {
             currentPotion.secondIngredient = newIngredient;
             handlerSpriteRenderer.sprite = handlerSprites[3];
+            onSecondIngredientAdded?.Invoke();
         }
         Debug.Log("Ingredient added");
         onDebugNeeded.Invoke("Sk³adnik dodany");
@@ -91,6 +98,7 @@ public class PotionHandler : MonoBehaviour
         currentPotion = null;
         handlerSpriteRenderer.sprite = handlerSprites[0];
         Debug.Log("Potion Used");
+        onPotionGiven?.Invoke();
     }
 
     public void GivePotion()
@@ -178,5 +186,6 @@ public class PotionHandler : MonoBehaviour
             currentPotion.thirdAntyAllergicIngredient++;
             onDebugNeeded.Invoke("Dodano trzeci AntyAlergen!");
         }
+        onAntyAllergenAdded?.Invoke();
     }
 }

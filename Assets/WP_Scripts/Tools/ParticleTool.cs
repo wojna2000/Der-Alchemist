@@ -6,9 +6,9 @@ public class ParticleTool : MonoBehaviour
 
     private void Start()
     {
-        if (gameObject.GetComponent<ParticleSystem>() != null)
+        if (gameObject.GetComponent<ParticleSystem>() == null)
         {
-            Debug.Log(gameObject.name + " nie znaleziono particle system, a jest tool dodany!!!");
+            Debug.LogError(gameObject.name + " nie znaleziono particle system, a jest tool dodany!!!");
 
         }
         else
