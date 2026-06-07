@@ -6632,6 +6632,54 @@ PrefabInstance:
       propertyPath: m_Name
       value: ClientWindow
       objectReference: {fileID: 0}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: ElvesBodySprites.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: 'ElvesBodySprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 915312e757d561943aa8bd5e3bf25c2f, type: 3}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: 'ElvesBodySprites.Array.data[1]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 914472f0aa2a8c746b36bd16a3b2d1a0, type: 3}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: ElvesHeadSpritesSet.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: LacertanBodySprites.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: 'LacertanBodySprites.Array.data[0]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 1f96fdc683bd18240a3e8b09b60f2a8b, type: 3}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: 'LacertanBodySprites.Array.data[1]'
+      value: 
+      objectReference: {fileID: 21300000, guid: 24c2d600e5160794892be2c254f0c06c, type: 3}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: LacertanHeadSpritesSet.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: ElvesHeadSpritesSet.Array.data[0].headSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: abf7b72790535d049a853a7a6ba581c6, type: 3}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: ElvesHeadSpritesSet.Array.data[1].headSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: ef6e79984665a0049ad73b8014707c2b, type: 3}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: LacertanHeadSpritesSet.Array.data[0].headSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 9851699deb5f69e448e685b9e1d2f564, type: 3}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: LacertanHeadSpritesSet.Array.data[1].headSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: a3eb9417046955c4584690569d3c0877, type: 3}
     - target: {fileID: 7778403911243678803, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.933
