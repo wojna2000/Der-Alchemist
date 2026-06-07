@@ -77,7 +77,6 @@ public class PotionHandler : MonoBehaviour
         if (currentPotion.firstIngredient == defaultIngredient )
         {
             currentPotion.firstIngredient = newIngredient;
-            handlerSpriteRenderer.sprite = handlerSprites[2];
         }
         else if ( currentPotion.secondIngredient == defaultIngredient )
         {
@@ -142,6 +141,7 @@ public class PotionHandler : MonoBehaviour
         }
         currentPotion.liquidBase = newBase;
         onDebugNeeded.Invoke("Dodano bazê " + newBase.baseName);
+        handlerSpriteRenderer.sprite = handlerSprites[2];
     }
 
     public void GiveAntyAlergic(int index)
