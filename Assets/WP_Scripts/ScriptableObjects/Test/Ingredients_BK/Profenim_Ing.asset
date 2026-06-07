@@ -13,5 +13,6 @@ MonoBehaviour:
   m_Name: Profenim_Ing
   m_EditorClassIdentifier: Assembly-CSharp::Ingredient
   ingredientName: 1
+  currentPrize: 1
   ingredientDescription: {fileID: 0}
   designNotes: 

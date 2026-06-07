@@ -1,13 +1,16 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 public class ResourcesManager : MonoBehaviour
 {
     public static ResourcesManager Instance;
 
     [SerializeField] private int playerMoneyOnStart;
-    [HideInInspector] public int playerMoney;
+    public int playerMoney;
 
     public IngredientStock[] ingredientStocks;
+
+    public UnityEvent<int> onMoneyChange;
     private void Awake()
     {
        if (Instance == null)
@@ -28,6 +31,7 @@ public class ResourcesManager : MonoBehaviour
         {
             stock.SetAmount();
         }
+        RefreshUI();
     }
 
     public void BuyIngredient(Ingredient ingredient)
@@ -41,6 +45,7 @@ public class ResourcesManager : MonoBehaviour
                 {
                     stock.currentStockAmount++;
                     stock.RefreshUI();
+                    onMoneyChange.Invoke(playerMoney);
                 }
             }
         }
@@ -65,10 +70,12 @@ public class ResourcesManager : MonoBehaviour
         {
             stock.RefreshUI();
         }
+        onMoneyChange.Invoke(playerMoney);
     }
 
     public void AddMoney(int amount)
     {
         playerMoney += amount;
+        onMoneyChange.Invoke(playerMoney);
     }
 }

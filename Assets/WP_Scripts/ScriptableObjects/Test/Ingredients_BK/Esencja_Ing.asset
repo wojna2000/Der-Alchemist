@@ -13,5 +13,6 @@ MonoBehaviour:
   m_Name: Esencja_Ing
   m_EditorClassIdentifier: Assembly-CSharp::Ingredient
   ingredientName: 2
+  currentPrize: 1
   ingredientDescription: {fileID: 0}
   designNotes: 

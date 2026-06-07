@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Krwawnik_ing
   m_EditorClassIdentifier: Assembly-CSharp::Ingredient
   ingredientName: 3
-  startingPrize: 0
+  currentPrize: 1
   ingredientDescription: {fileID: 0}
   designNotes: 
