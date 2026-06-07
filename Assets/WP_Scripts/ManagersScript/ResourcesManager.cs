@@ -11,6 +11,8 @@ public class ResourcesManager : MonoBehaviour
     public IngredientStock[] ingredientStocks;
 
     public UnityEvent<int> onMoneyChange;
+
+    PotionObject potionObject;
     private void Awake()
     {
        if (Instance == null)
