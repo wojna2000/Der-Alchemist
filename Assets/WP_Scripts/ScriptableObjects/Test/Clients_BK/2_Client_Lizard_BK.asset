@@ -26,4 +26,10 @@ MonoBehaviour:
   - {fileID: 11400000, guid: c3577dd17984a4240adae4026f46aafb, type: 2}
   clientAllergies:
   - {fileID: 11400000, guid: e1f431325b5a4ce429f4ad1f91c1f463, type: 2}
+  moneyForCure: 0
+  moneyForHalfCure: 0
   dialogueKnotName: Mortimer_Start
+  journalNotes:
+  - {fileID: 4900000, guid: 9606ac17825614941b0eacca2470b46a, type: 3}
+  - {fileID: 4900000, guid: a509db8002fd8244d96c9be6cb4b104d, type: 3}
+  - {fileID: 4900000, guid: 7fc8893a0ab254543b2319d3ccbf0df6, type: 3}
