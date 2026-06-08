@@ -26,4 +26,11 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 092899a5070ee2f4e9eaa825104b6a25, type: 2}
   clientAllergies:
   - {fileID: 11400000, guid: 6755367db91ae9f40b8c8970d5e02cd4, type: 2}
+  moneyForCure: 0
+  moneyForHalfCure: 0
   dialogueKnotName: Uruk_Hui_Start
+  journalNotes:
+  - {fileID: 4900000, guid: 71d34df42c3206b4fb9a1773b6c08adb, type: 3}
+  - {fileID: 4900000, guid: 9f51a7e504c3fd1428522fac09a568b6, type: 3}
+  - {fileID: 4900000, guid: 65eb67e9111d5ab498625b6b88f7af8b, type: 3}
+  - {fileID: 4900000, guid: 0acd418af9ffa2b428e81b786aba6c05, type: 3}
