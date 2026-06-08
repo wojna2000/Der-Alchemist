@@ -26,4 +26,11 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 36c9500a0fd416a40935838f766c8940, type: 2}
   clientAllergies:
   - {fileID: 11400000, guid: ce3350bd0c11555448cc5c06d15a4554, type: 2}
+  moneyForCure: 0
+  moneyForHalfCure: 0
   dialogueKnotName: Lud_Krasny_Start
+  journalNotes:
+  - {fileID: 4900000, guid: 675fe525d1b0c764e81b3c219e37f7e7, type: 3}
+  - {fileID: 4900000, guid: 6075894971c06964abd5ed5c52e121e9, type: 3}
+  - {fileID: 4900000, guid: 83c82b85d3be8634a9183b350750ad49, type: 3}
+  - {fileID: 4900000, guid: 0d0ad1dd6dbc2cc41add8a06b11449b8, type: 3}

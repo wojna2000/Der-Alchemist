@@ -15,11 +15,21 @@ MonoBehaviour:
   clientName: Krasno Lud
   clientRace: 5
   designeNotes: 
-  basicClientSprite: {fileID: 0}
-  sadClientSprite: {fileID: 0}
+  clientsTags: 
+  npcSpriteSet:
+    headSprite: {fileID: 0}
+    bodySprite: {fileID: 0}
+    hairSprite: {fileID: 0}
   clientIllnes: {fileID: 0}
   clientSymptoms:
   - {fileID: 11400000, guid: cf02675c05742904da083c4504e81cf6, type: 2}
   - {fileID: 11400000, guid: 2e6d518f800d98046851aaf0eaed090c, type: 2}
   clientAllergies: []
+  moneyForCure: 0
+  moneyForHalfCure: 0
   dialogueKnotName: Krasno_Lud_Start
+  journalNotes:
+  - {fileID: 4900000, guid: 252a931a820be9c458fcf4a3fd3b3b88, type: 3}
+  - {fileID: 4900000, guid: 88a869800393f25479219c131a5533fc, type: 3}
+  - {fileID: 4900000, guid: ed985db703e73ac4f9de6924f1918585, type: 3}
+  - {fileID: 4900000, guid: 83857528b8555c241a2cc18c6ae33357, type: 3}
