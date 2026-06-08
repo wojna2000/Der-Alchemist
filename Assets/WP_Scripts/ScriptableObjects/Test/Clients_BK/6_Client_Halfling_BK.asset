@@ -26,4 +26,11 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 092899a5070ee2f4e9eaa825104b6a25, type: 2}
   clientAllergies:
   - {fileID: 11400000, guid: 32e54aeaa2de705489678771ad54c03b, type: 2}
+  moneyForCure: 0
+  moneyForHalfCure: 0
   dialogueKnotName: fRODO_Start
+  journalNotes:
+  - {fileID: 4900000, guid: 0608bcace6cff0643a4ed69402de566c, type: 3}
+  - {fileID: 4900000, guid: 46c9ae2ebe5849542b9059f974df356e, type: 3}
+  - {fileID: 4900000, guid: 98482e082bbd4294aa83d95a6068090d, type: 3}
+  - {fileID: 4900000, guid: ec08ab4bdad623347bf173f99b453d15, type: 3}
