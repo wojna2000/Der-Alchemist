@@ -26,4 +26,11 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 36c9500a0fd416a40935838f766c8940, type: 2}
   clientAllergies:
   - {fileID: 11400000, guid: 087fa7b4dce32e54e86a17b689ab3151, type: 2}
+  moneyForCure: 5
+  moneyForHalfCure: 2
   dialogueKnotName: Stuku_Puku_Start
+  journalNotes:
+  - {fileID: 4900000, guid: aef076106f1c15a4e9182133c30672a0, type: 3}
+  - {fileID: 4900000, guid: 2b0952bbd8610064f80570b1d61d70ca, type: 3}
+  - {fileID: 4900000, guid: d62ddf5a2b19f4248aa651c7ae848443, type: 3}
+  - {fileID: 4900000, guid: 0aed9e80e7f3d42488c370638cd0e7ac, type: 3}
