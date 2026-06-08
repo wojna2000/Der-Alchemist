@@ -189,7 +189,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2189984976849111222, guid: 76ea2167c8d7e684c9ea3e8f605ecef7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -122.20819
+      value: 899
       objectReference: {fileID: 0}
     - target: {fileID: 2189984976849111222, guid: 76ea2167c8d7e684c9ea3e8f605ecef7, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -217,11 +217,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7263749800439835874, guid: 76ea2167c8d7e684c9ea3e8f605ecef7, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -696.03046
+      value: 18
       objectReference: {fileID: 0}
     - target: {fileID: 7263749800439835874, guid: 76ea2167c8d7e684c9ea3e8f605ecef7, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 88.759
+      value: 288
       objectReference: {fileID: 0}
     - target: {fileID: 8138410485489381733, guid: 76ea2167c8d7e684c9ea3e8f605ecef7, type: 3}
       propertyPath: m_Name
@@ -8368,7 +8368,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: dayClientsLists.Array.data[0].dailyClients.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: dayClientsLists.Array.data[1].dailyClients.Array.size
@@ -8381,11 +8381,11 @@ PrefabInstance:
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[1]'
       value: 
-      objectReference: {fileID: 11400000, guid: 2bf61516cb85d064aa66392158d88f0f, type: 2}
+      objectReference: {fileID: 11400000, guid: 419e6d90511870549966a70b97801ca3, type: 2}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[2]'
       value: 
-      objectReference: {fileID: 11400000, guid: 020a21b25191471429119d677cc6a2a1, type: 2}
+      objectReference: {fileID: 11400000, guid: 2bf61516cb85d064aa66392158d88f0f, type: 2}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[3]'
       value: 
