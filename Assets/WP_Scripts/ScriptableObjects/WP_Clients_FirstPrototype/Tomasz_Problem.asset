@@ -15,11 +15,20 @@ MonoBehaviour:
   clientName: Tomasz Problem
   clientRace: 1
   designeNotes: 
-  basicClientSprite: {fileID: 0}
-  sadClientSprite: {fileID: 0}
+  clientsTags: 
+  npcSpriteSet:
+    headSprite: {fileID: 0}
+    bodySprite: {fileID: 0}
+    hairSprite: {fileID: 0}
   clientIllnes: {fileID: 0}
   clientSymptoms:
   - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
   - {fileID: 11400000, guid: 14a64a42798ae014a9f649aa6a27187f, type: 2}
   clientAllergies: []
+  moneyForCure: 0
+  moneyForHalfCure: 0
   dialogueKnotName: Tomasz_Problem_Start
+  journalNotes:
+  - {fileID: 4900000, guid: 1fc1edbe98102b14099ab80e648cf736, type: 3}
+  - {fileID: 4900000, guid: a0c3dd426dce6784d85d3843e405a607, type: 3}
+  - {fileID: 4900000, guid: a523abbe9ab25f8418cc874dc03c4a38, type: 3}
