@@ -26,8 +26,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 36c9500a0fd416a40935838f766c8940, type: 2}
   clientAllergies:
   - {fileID: 11400000, guid: 087fa7b4dce32e54e86a17b689ab3151, type: 2}
-  moneyForCure: 0
-  moneyForHalfCure: 0
+  moneyForCure: 5
+  moneyForHalfCure: 2
   dialogueKnotName: Kobi_Forest_Start
   journalNotes:
   - {fileID: 4900000, guid: dc764c497dd0c15428429d9fee0640fd, type: 3}

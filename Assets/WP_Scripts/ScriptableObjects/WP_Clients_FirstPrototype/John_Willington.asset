@@ -26,8 +26,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 092899a5070ee2f4e9eaa825104b6a25, type: 2}
   clientAllergies:
   - {fileID: 11400000, guid: 087fa7b4dce32e54e86a17b689ab3151, type: 2}
-  moneyForCure: 0
-  moneyForHalfCure: 0
+  moneyForCure: 5
+  moneyForHalfCure: 2
   dialogueKnotName: John_Willington_Start
   journalNotes:
   - {fileID: 4900000, guid: d6500824178d0bf459aa480744a976de, type: 3}

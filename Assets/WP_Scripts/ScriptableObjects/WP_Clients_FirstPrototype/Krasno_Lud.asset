@@ -25,8 +25,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: cf02675c05742904da083c4504e81cf6, type: 2}
   - {fileID: 11400000, guid: 2e6d518f800d98046851aaf0eaed090c, type: 2}
   clientAllergies: []
-  moneyForCure: 0
-  moneyForHalfCure: 0
+  moneyForCure: 5
+  moneyForHalfCure: 2
   dialogueKnotName: Krasno_Lud_Start
   journalNotes:
   - {fileID: 4900000, guid: 252a931a820be9c458fcf4a3fd3b3b88, type: 3}

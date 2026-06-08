@@ -26,8 +26,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: cf02675c05742904da083c4504e81cf6, type: 2}
   clientAllergies:
   - {fileID: 11400000, guid: e1f431325b5a4ce429f4ad1f91c1f463, type: 2}
-  moneyForCure: 0
-  moneyForHalfCure: 0
+  moneyForCure: 5
+  moneyForHalfCure: 2
   dialogueKnotName: Szczur_Start
   journalNotes:
   - {fileID: 4900000, guid: 88d1dfd4e2baa894e93c03df822c8ff3, type: 3}

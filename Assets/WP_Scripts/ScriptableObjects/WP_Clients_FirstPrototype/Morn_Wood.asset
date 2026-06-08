@@ -25,8 +25,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 092899a5070ee2f4e9eaa825104b6a25, type: 2}
   - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
   clientAllergies: []
-  moneyForCure: 0
-  moneyForHalfCure: 0
+  moneyForCure: 5
+  moneyForHalfCure: 2
   dialogueKnotName: Morn_Wood_Start
   journalNotes:
   - {fileID: 4900000, guid: d1c404830ae170b4aa84ac227ccfbca3, type: 3}

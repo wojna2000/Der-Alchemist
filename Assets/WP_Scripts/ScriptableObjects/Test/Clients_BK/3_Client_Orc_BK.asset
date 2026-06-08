@@ -25,8 +25,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: bec5e3994a9a5f94582a4832ee7f4a80, type: 2}
   - {fileID: 11400000, guid: 36c9500a0fd416a40935838f766c8940, type: 2}
   clientAllergies: []
-  moneyForCure: 0
-  moneyForHalfCure: 0
+  moneyForCure: 5
+  moneyForHalfCure: 2
   dialogueKnotName: Thrall_Start
   journalNotes:
   - {fileID: 4900000, guid: 01477124e73d9c04c8f6bcd8100a020e, type: 3}

@@ -27,8 +27,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: cf02675c05742904da083c4504e81cf6, type: 2}
   clientAllergies:
   - {fileID: 11400000, guid: 1a5eaab5961eb7248a897f5731e315e0, type: 2}
-  moneyForCure: 0
-  moneyForHalfCure: 0
+  moneyForCure: 5
+  moneyForHalfCure: 2
   dialogueKnotName: "Legob\xF3r_Start"
   journalNotes:
   - {fileID: 4900000, guid: f26498459a7dcdc488aab3a171c0cb75, type: 3}
