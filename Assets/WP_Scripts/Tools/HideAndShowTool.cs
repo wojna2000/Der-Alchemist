@@ -3,21 +3,22 @@ using UnityEngine;
 public class HideAndShowTool : MonoBehaviour
 {
     [SerializeField] bool hideOnStart = false;
+    [SerializeField] GameObject gameObjectToHide;
     void Start()
     {
         if(hideOnStart)
         {
-            gameObject.SetActive(false);
+            gameObjectToHide.SetActive(false);
         }
     }
 
     public void HideObject()
     {
-        gameObject.SetActive(false);
+        gameObjectToHide.SetActive(false);
     }
 
     public void ShowObject()
     {
-        gameObject.SetActive(true);
+        gameObjectToHide.SetActive(true);
     }
 }

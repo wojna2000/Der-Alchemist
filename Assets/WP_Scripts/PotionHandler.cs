@@ -27,6 +27,9 @@ public class PotionHandler : MonoBehaviour
     public UnityEvent onAntyAllergenAdded;
 
     public UnityEvent onPotionGiven;
+
+    public UnityEvent onPotionRelease;
+    public UnityEvent onPotionReturn;
     [Header("DebugEvents - zwracaj¹ String")]
 
     public UnityEvent<string> onDebugNeeded;
@@ -163,7 +166,7 @@ public class PotionHandler : MonoBehaviour
         }
         currentPotion.liquidBase = newBase;
         onDebugNeeded.Invoke("Dodano bazê " + newBase.baseName);
-        activeSpriteIndex = 2;
+        if (potionIn) activeSpriteIndex = 2;
         handlerSpriteRenderer.sprite = handlerSprites[activeSpriteIndex];
     }
 
@@ -218,16 +221,18 @@ public class PotionHandler : MonoBehaviour
         handlerSpriteRenderer.sprite = handlerSprites[activeSpriteIndex];
 
         potionIn = false;
+        onPotionRelease?.Invoke();
     }
 
-    public void ReturnPotion(GameObject gameObject)
+    public void ReturnPotion()
     {
         activeSpriteIndex = potionObject.activeSpriteIndex;
 
         handlerSpriteRenderer.sprite = handlerSprites[activeSpriteIndex];
 
-        Destroy(gameObject);
+        Destroy(potionObject);
 
         potionIn = true;
+        onPotionReturn?.Invoke();
     }
 }
