@@ -133,6 +133,7 @@ public class PotionHandler : MonoBehaviour
         }
         PotionGive.Invoke(currentPotion);
         Debug.Log("Potion Given");
+        potionIn = true;
         PotionUsed();
     }
 
@@ -241,5 +242,15 @@ public class PotionHandler : MonoBehaviour
 
         potionIn = true;
         onPotionReturn?.Invoke();
+    }
+
+    public void CheckClientArea(Collider2D collider, int index)
+    {
+        if (collider.GetComponent<PotionObject>() != null)
+        {
+            Destroy(collider.gameObject);
+            GivePotion();
+            
+        }
     }
 }
