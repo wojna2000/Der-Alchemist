@@ -151,6 +151,13 @@ public class PotionHandler : MonoBehaviour
             AudioManager.Instance.PlayOneShotSFX(testSound);
         }
 
+        AAPillObject pill = collision.GetComponent<AAPillObject>();
+        if (pill != null)
+        {
+            GiveAntyAlergic(pill.pillIndex);
+            Destroy(pill.gameObject);
+            AudioManager.Instance.PlayOneShotSFX(testSound);
+        }
 
     }
 
@@ -191,6 +198,13 @@ public class PotionHandler : MonoBehaviour
             Debug.Log("There is not base in potion!!!");
             onDebugNeeded.Invoke("Najpierw dodaj bazê");
             return;
+        }
+        if (!potionIn)
+        {
+            Debug.Log("Potion out handler!");
+            onDebugNeeded.Invoke("Mikstura po za palnikiem");
+            return;
+
         }
         if (index > 3 || index < 1)
         {
