@@ -3,7 +3,12 @@ using UnityEngine;
 public class ReturnPotionButton : MonoBehaviour
 {
     [SerializeField] GameObject button;
-    public void ObjectInTrigger(Collider2D collider)
+
+    private void Start()
+    {
+        button.SetActive(false);
+    }
+    public void ObjectInTrigger(Collider2D collider, int index)
     {
         if (collider.GetComponent<PotionObject>() != null)
         {
@@ -11,11 +16,11 @@ public class ReturnPotionButton : MonoBehaviour
         }
     }
 
-    public void ObjectOutTrigger(Collider2D collider)
+    public void ObjectOutTrigger(Collider2D collider, int index)
     {
         if (collider.GetComponent<PotionObject>() != null)
         {
-            gameObject.SetActive(false);
+            button.SetActive(false);
         }
     }
 }

@@ -85,6 +85,13 @@ public class PotionHandler : MonoBehaviour
             ResourcesManager.Instance.ReturnIngredient(newIngredient);
             return;
         }
+        if (!potionIn)
+        {
+            Debug.Log("Potion out of handller");
+            onDebugNeeded.Invoke("Mikstura po za palnikiem!");
+            ResourcesManager.Instance.ReturnIngredient(newIngredient);
+            return;
+        }
         if (currentPotion == null || (currentPotion.firstIngredient != defaultIngredient && currentPotion.secondIngredient != defaultIngredient))
         {
             Debug.Log("No potion or potion full");
@@ -230,7 +237,7 @@ public class PotionHandler : MonoBehaviour
 
         handlerSpriteRenderer.sprite = handlerSprites[activeSpriteIndex];
 
-        Destroy(potionObject);
+        Destroy(potionObject.gameObject);
 
         potionIn = true;
         onPotionReturn?.Invoke();
