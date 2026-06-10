@@ -34,7 +34,7 @@ public class PotionHandler : MonoBehaviour
 
     public UnityEvent<string> onDebugNeeded;
 
-    PotionObject potionObject;
+    public PotionObject potionObject;
     bool potionIn = true;
     [SerializeField] GameObject potionObjectPrefab;
 

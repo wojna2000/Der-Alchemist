@@ -9,6 +9,8 @@ public class PotionObject : MonoBehaviour
 
     public int activeSpriteIndex;
 
+    public ParticleSystem potionSteamParticleSystem;
+
     private void Start()
     {
         potionObjectSpriteRenderer = gameObject.GetComponent<SpriteRenderer>();
