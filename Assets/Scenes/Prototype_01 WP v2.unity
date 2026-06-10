@@ -2543,6 +2543,34 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: BuyIngredient
       objectReference: {fileID: 0}
+    - target: {fileID: 4164521250499209155, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4164521250499209155, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4164521250499209155, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 1707296059}
+    - target: {fileID: 4164521250499209155, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4164521250499209155, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: ChangeGameState
+      objectReference: {fileID: 0}
+    - target: {fileID: 4164521250499209155, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: GameStatesManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 4164521250499209155, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 4319035511833180422, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
       propertyPath: m_LocalScale.x
       value: 2
@@ -6670,7 +6698,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3781589104512229098, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
   m_PrefabInstance: {fileID: 5044805435304999972}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1360025841
+--- !u!114 &1360025845
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -6679,9 +6707,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1360025837}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5e70ab10c72a0ce48be7714967b0c06a, type: 3}
+  m_Script: {fileID: 11500000, guid: ffa705903c8445c4485486f5ffee07cf, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ParticleTool
+  m_EditorClassIdentifier: Assembly-CSharp::SteamParticleTool
+  potionHandler: {fileID: 1798329656}
 --- !u!1 &1363321571
 GameObject:
   m_ObjectHideFlags: 0
@@ -9546,7 +9575,7 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: 4788223d9e749c644a9839a26e17cb80, type: 2}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: onNextClient.m_PersistentCalls.m_Calls.Array.size
@@ -9602,10 +9631,18 @@ PrefabInstance:
       objectReference: {fileID: 11400000, guid: e4b8cc9291d4d2044aeecf4f3d77901c, type: 2}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1707296059}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 542303172}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
@@ -9629,7 +9666,15 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ChangeGameState
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
       value: ShowResourceUI
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
@@ -9650,7 +9695,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: GameStatesManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: ResourceManagerUI, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: onNextClient.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
@@ -9665,7 +9718,15 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_FloatArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: onNextDay.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
@@ -11261,11 +11322,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionReturn.m_PersistentCalls.m_Calls.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionRelease.m_PersistentCalls.m_Calls.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionCreation.m_PersistentCalls.m_Calls.Array.size
@@ -11300,13 +11361,17 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionReturn.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onDebugNeeded.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 301194354}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionGiven.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 1360025841}
+      objectReference: {fileID: 1360025845}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionGiven.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
@@ -11316,17 +11381,29 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionRelease.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionCreation.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionReturn.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
+      objectReference: {fileID: 1360025845}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionReturn.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
       objectReference: {fileID: 686449357}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionRelease.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 686449357}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionRelease.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 1360025845}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onDebugNeeded.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -11364,17 +11441,29 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionReturn.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionRelease.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionRelease.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionReturn.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: CheckParticlePlayingOnRetrutning
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionReturn.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
       value: ShowObject
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onAntyAllergenAdded.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 1360025841}
+      objectReference: {fileID: 1360025845}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionCreation.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -11382,6 +11471,10 @@ PrefabInstance:
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionRelease.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: HideObject
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionRelease.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: CheckParticlePlayingOnReleasing
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onFirstIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
@@ -11433,7 +11526,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionGiven.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: ParticleTool, Assembly-CSharp
+      value: SteamParticleTool, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionGiven.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
@@ -11441,6 +11534,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionReturn.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: SteamParticleTool, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionReturn.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: HideAndShowTool, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
@@ -11448,12 +11545,16 @@ PrefabInstance:
       value: HideAndShowTool, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionRelease.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: SteamParticleTool, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionCreation.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: HideAndShowTool, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onAntyAllergenAdded.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: ParticleTool, Assembly-CSharp
+      value: SteamParticleTool, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onFirstIngredientAdded.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
@@ -11480,7 +11581,15 @@ PrefabInstance:
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionReturn.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       propertyPath: onPotionRelease.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      propertyPath: onPotionRelease.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7384330958535683373, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
@@ -11515,7 +11624,7 @@ PrefabInstance:
       addedObject: {fileID: 1686518112}
     - targetCorrespondingSourceObject: {fileID: 3781589104512229098, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1360025841}
+      addedObject: {fileID: 1360025845}
   m_SourcePrefab: {fileID: 100100000, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
 --- !u!1001 &5800725135489530951
 PrefabInstance:
