@@ -25,7 +25,8 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
   - {fileID: 11400000, guid: 2e6d518f800d98046851aaf0eaed090c, type: 2}
   clientAllergies: []
-  moneyForCure: 0
-  moneyForHalfCure: 0
+  moneyForCure: 5
+  moneyForHalfCure: 2
   dialogueKnotName: Herold_KCK
-  journalNotes: []
+  journalNotes:
+  - {fileID: 4900000, guid: 78a352b99548ed449bcd74efdafd13f7, type: 3}

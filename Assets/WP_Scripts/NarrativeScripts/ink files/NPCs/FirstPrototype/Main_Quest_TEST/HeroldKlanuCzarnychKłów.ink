@@ -46,6 +46,7 @@ VAR Herold_KCK_firstTalk = false
 <color=purple>Dobrze, to teraz uważ mi proszę miksturę, mojemu Panu w brzuchu się przelewa i okropnie boli go głowa.
 <color=purple>I jeszcze jedno, zapamiętaj, że członkowie przeklętego imperium, noszą na ramieniu wypalony kształt miecza.
 <color=purple>To znajmie jest najprostszym sposobem na ich rozpoznanie.
+~UnlockNote(0)
 -> Herold_KCK_02_menu
 === Herold_KCK_02_menu ===
 *[Coś jeszcze?]
