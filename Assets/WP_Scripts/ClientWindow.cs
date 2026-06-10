@@ -86,7 +86,7 @@ public class ClientWindow : MonoBehaviour
         {
             headPlaceCurrent.sprite = clientData.npcSpriteSet.headSprite;
             bodyPlaceCurrent.sprite = clientData.npcSpriteSet.bodySprite;
-            hairPlaceCurrent.sprite = clientData.npcSpriteSet.bodySprite;
+            hairPlaceCurrent.sprite = clientData.npcSpriteSet.hairSprite;
         }
         else
         {
