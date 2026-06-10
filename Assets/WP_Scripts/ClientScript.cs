@@ -131,7 +131,7 @@ public class ClientScript : MonoBehaviour
         }
         if (clientDataSO.clientSymptoms.Length == 0) allSymptomesCured = true;
 
-        ClientFinished?.Invoke();
+       
         ClientOutcome();
         
     }
@@ -140,20 +140,24 @@ public class ClientScript : MonoBehaviour
     {
         if (fatalMistake)
         {
+            ClientFinished?.Invoke();
             ClientFatalMistake.Invoke();
         }
         else if (allSymptomesCured && !alergicReaction)
         {
+            ClientFinished?.Invoke();
             ClientCured.Invoke();
             ClientPay.Invoke(clientDataSO.moneyForCure);
         }
         else if ((allSymptomesCured && alergicReaction) || partialCured)
         {
+            ClientFinished?.Invoke();
             ClientHalfCured.Invoke();
             ClientPay.Invoke(clientDataSO.moneyForHalfCure);
         }
         else
         {
+            ClientFinished?.Invoke();
             ClientFailed.Invoke();
         }
         ClientManager.Instance.clientsEvents.ClientFinished();
