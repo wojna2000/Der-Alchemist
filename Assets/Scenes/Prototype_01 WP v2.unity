@@ -10078,6 +10078,10 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: OrcHeadSpritesSet.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: 'ElvesBodySprites.Array.data[0]'
       value: 
       objectReference: {fileID: 21300000, guid: 915312e757d561943aa8bd5e3bf25c2f, type: 3}
@@ -10105,6 +10109,10 @@ PrefabInstance:
       propertyPath: LacertanHeadSpritesSet.Array.size
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: OrcHeadSpritesSet.Array.data[1].headSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 564923d3b7eae8a4994bf82b8e8bb7ad, type: 3}
     - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: ElvesHeadSpritesSet.Array.data[0].headSprite
       value: 
