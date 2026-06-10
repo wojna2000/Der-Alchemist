@@ -9,6 +9,7 @@
 -> Gimli_Menu2
 * Co słychać tam na dole?
 [Gimli] Chędożony begard się znalazł... wróć proszę do robienia mikstury, dostatecznie dużo już wycierpiałem.
+
 -> Gimli_Menu1
 *Wiem już wszystko. Zabieram się do roboty!
 -> END
