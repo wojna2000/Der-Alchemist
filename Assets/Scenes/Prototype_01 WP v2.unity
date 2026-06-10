@@ -10082,6 +10082,10 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: DwarfHeadSpritesSet.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: 'ElvesBodySprites.Array.data[0]'
       value: 
       objectReference: {fileID: 21300000, guid: 915312e757d561943aa8bd5e3bf25c2f, type: 3}
@@ -10113,6 +10117,14 @@ PrefabInstance:
       propertyPath: OrcHeadSpritesSet.Array.data[1].headSprite
       value: 
       objectReference: {fileID: 21300000, guid: 564923d3b7eae8a4994bf82b8e8bb7ad, type: 3}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: DwarfHeadSpritesSet.Array.data[2].hairSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 28b84732c023fd44db4207fdd4e0085e, type: 3}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: DwarfHeadSpritesSet.Array.data[2].headSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 3267a1038003ab545a96681f6f64410e, type: 3}
     - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: ElvesHeadSpritesSet.Array.data[0].headSprite
       value: 
