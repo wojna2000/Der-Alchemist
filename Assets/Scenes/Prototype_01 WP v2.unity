@@ -2576,7 +2576,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5686270656415849660, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5992488872236794353, guid: f4818b77690209d4188c3b9b6ab56d97, type: 3}
       propertyPath: m_Pivot.x
@@ -4475,7 +4475,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1750857582005661363, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6486786232049612321, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
       propertyPath: m_LocalPosition.x
@@ -9489,15 +9489,15 @@ PrefabInstance:
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[0]'
       value: 
-      objectReference: {fileID: 11400000, guid: 4788223d9e749c644a9839a26e17cb80, type: 2}
+      objectReference: {fileID: 11400000, guid: eacf2f3f8e2e27b4d998b67cd1bca1d6, type: 2}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[1]'
       value: 
-      objectReference: {fileID: 11400000, guid: 2bf61516cb85d064aa66392158d88f0f, type: 2}
+      objectReference: {fileID: 11400000, guid: 4788223d9e749c644a9839a26e17cb80, type: 2}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[2]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 11400000, guid: 2bf61516cb85d064aa66392158d88f0f, type: 2}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[0].dailyClients.Array.data[3]'
       value: 
