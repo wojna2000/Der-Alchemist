@@ -16,7 +16,7 @@ Oj, nie wyglądasz dobrze, bracie.
 
 === Thrall_Menu2 ===
 * Czy masz jakieś alergie?
-[Thrall] Przez jaja kaszle, szkoda, bo wyglądają apetycznie...
+[Thrall] Jak pyli to strasznie kicham i łzawię.
 ~UnlockNote(2)
 -> Thrall_Menu2
 * [Powrót]

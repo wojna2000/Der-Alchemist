@@ -455,7 +455,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TypeWriterTool
   typingFinished: 1
-  normalPace: 0.0005
+  normalPace: 0.005
   fastPace: 0.0001
   dialogueTXT: {fileID: 1222518912}
 --- !u!1 &123578439

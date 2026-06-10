@@ -24,7 +24,8 @@ MonoBehaviour:
   clientSymptoms:
   - {fileID: 11400000, guid: bec5e3994a9a5f94582a4832ee7f4a80, type: 2}
   - {fileID: 11400000, guid: 36c9500a0fd416a40935838f766c8940, type: 2}
-  clientAllergies: []
+  clientAllergies:
+  - {fileID: 11400000, guid: 6755367db91ae9f40b8c8970d5e02cd4, type: 2}
   moneyForCure: 5
   moneyForHalfCure: 2
   dialogueKnotName: Thrall_Start
