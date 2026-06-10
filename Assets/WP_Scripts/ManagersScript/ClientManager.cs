@@ -46,6 +46,7 @@ public class ClientManager : MonoBehaviour
     {
         clientNumIndex++;
         if (clientNumIndex >= dayClientsLists[dayIndex].dailyClients.Count) NextDay();
+        else GameStatesManager.instance.ChangeGameState(0);
         if (dayClientsLists[dayIndex].dailyClients[clientNumIndex] == null) TakeClientFromPool();
         clientsEvents.NextClientData(dayClientsLists[dayIndex].dailyClients[clientNumIndex]);
         onNextClient.Invoke();
