@@ -34,6 +34,7 @@ public class NarrativeManager : MonoBehaviour
     private void Start()
     {
         InkToUnityAll();
+        questManager.QuestsStart();
     }
     private void OnEnable()
     {

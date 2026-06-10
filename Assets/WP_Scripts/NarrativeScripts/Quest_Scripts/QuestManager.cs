@@ -9,6 +9,13 @@ public class QuestManager
     [SerializeReference, SubclassSelector]
     public Quest[] gameQuests;
 
+    public void QuestsStart()
+    {
+        foreach (Quest quest in gameQuests)
+        {
+            quest.Start();
+        }
+    }
 
    public void StartQuest (int id)
     {

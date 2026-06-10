@@ -10,6 +10,11 @@ public abstract class Quest
 
     public int questID;
 
+
+    public virtual void Start()
+    {
+
+    }
     public virtual void QuestStart(Client clientData)
     {
         questActive = true;
