@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class ParticleTool : MonoBehaviour
 {
-    ParticleSystem thisSystem;
+    protected ParticleSystem thisSystem;
 
     private void Start()
     {
@@ -17,12 +17,12 @@ public class ParticleTool : MonoBehaviour
         }
     }
 
-    public void StartParticle()
+    public virtual void StartParticle()
     {
         thisSystem.Play();
     }
 
-    public void StopParticle()
+    public virtual void StopParticle()
     {
         thisSystem.Stop();
     }
