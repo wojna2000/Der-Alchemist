@@ -116,6 +116,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 6e7d2f55dae09f444bcacaf00f6d748c, type: 3}
   potionHandler: {fileID: 0}
   activeSpriteIndex: 0
+  potionSteamParticleSystem: {fileID: 2584211874600163157}
 --- !u!70 &8898319025889500950
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -322,5 +323,10 @@ PrefabInstance:
 --- !u!4 &1887860079117947128 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5691493564203227008, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
+  m_PrefabInstance: {fileID: 6111166444483250040}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &2584211874600163157 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 8580428775619399725, guid: c57065295066bb94fb196e9c8c4772c9, type: 3}
   m_PrefabInstance: {fileID: 6111166444483250040}
   m_PrefabAsset: {fileID: 0}

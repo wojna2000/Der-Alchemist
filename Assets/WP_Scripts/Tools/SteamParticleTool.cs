@@ -7,7 +7,15 @@ public class SteamParticleTool : ParticleTool
     {
         if(thisSystem.isPlaying)
         {
-
+            thisSystem.Stop();
+            potionHandler.potionObject.potionSteamParticleSystem.Play();
+        }
+    }
+    public void CheckParticlePlayingOnRetrutning()
+    {
+        if(potionHandler.potionObject.potionSteamParticleSystem.isPlaying)
+        {
+            thisSystem.Play();
         }
     }
 }
