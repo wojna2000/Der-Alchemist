@@ -182,7 +182,7 @@ public class ClientScript : MonoBehaviour
         Debug.Log("New Client Data has been given.");
         //Poni¿sze funkcje s³u¿¹ jedynie do debugowania w prototypie, musz¹ zrobiæ wyjazd na póŸniejszym etapie produkcji!!!
         await Task.Delay(3000);
-        PrototypeMenu.Instance.ShowText("New Clients is a " + clientDataSO.clientRace);
+        PrototypeMenu.Instance.ShowText("New Client: " + clientDataSO.clientRace);
     }
 
     private bool BaseCheck(Potion potion)
