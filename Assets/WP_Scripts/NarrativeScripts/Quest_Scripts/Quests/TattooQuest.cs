@@ -14,10 +14,15 @@ public class TattooQuest : Quest
     [SerializeField] Client thisClientSO;
     [SerializeField] List<Client> tattooClientsList;
 
-
+    [SerializeField] GameObject questPage;
+    public override void Start()
+    {
+        questPage.SetActive(false);
+    }
     public override void QuestStart(Client clientData)
     {
         Debug.Log("Tattoo Quest Start!!!");
+        questPage.SetActive(true);
         for (int i = 0; i< 2; i++)
         {
             int random = UnityEngine.Random.Range(0, tattooClientsList.Count);
