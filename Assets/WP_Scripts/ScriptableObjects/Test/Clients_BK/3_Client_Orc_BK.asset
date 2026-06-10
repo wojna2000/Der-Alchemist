@@ -17,7 +17,7 @@ MonoBehaviour:
   designeNotes: 
   clientsTags: 
   npcSpriteSet:
-    headSprite: {fileID: 0}
+    headSprite: {fileID: 21300000, guid: 564923d3b7eae8a4994bf82b8e8bb7ad, type: 3}
     bodySprite: {fileID: 0}
     hairSprite: {fileID: 0}
   clientIllnes: {fileID: 11400000, guid: 12a15dda628221b43b2b8058ee44a3fb, type: 2}

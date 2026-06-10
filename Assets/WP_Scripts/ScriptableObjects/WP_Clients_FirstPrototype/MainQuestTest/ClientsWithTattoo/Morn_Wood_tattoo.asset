@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 54503e3e1bd202f45951c2a7f8f6d2e2, type: 3}
+  m_Name: Morn_Wood_tattoo
+  m_EditorClassIdentifier: Assembly-CSharp::Client
+  clientName: Morn Wood
+  clientRace: 3
+  designeNotes: 
+  clientsTags: 01000000
+  npcSpriteSet:
+    headSprite: {fileID: 0}
+    bodySprite: {fileID: 0}
+    hairSprite: {fileID: 0}
+  clientIllnes: {fileID: 0}
+  clientSymptoms:
+  - {fileID: 11400000, guid: 092899a5070ee2f4e9eaa825104b6a25, type: 2}
+  - {fileID: 11400000, guid: 5f8351b44859ec64095e5a7d399d0052, type: 2}
+  clientAllergies: []
+  moneyForCure: 5
+  moneyForHalfCure: 2
+  dialogueKnotName: Morn_Wood_Start
+  journalNotes:
+  - {fileID: 4900000, guid: d1c404830ae170b4aa84ac227ccfbca3, type: 3}
+  - {fileID: 4900000, guid: a66a2f55c96034a4bb07c4238e8ffcad, type: 3}
+  - {fileID: 4900000, guid: 44b0e71efb014ff4fad62f1d89f6a217, type: 3}
