@@ -10059,19 +10059,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 398383326262888889, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_Size.x
-      value: 2.3611243
+      value: 2.0573297
       objectReference: {fileID: 0}
     - target: {fileID: 398383326262888889, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_Size.y
-      value: 2.3306994
+      value: 2.0308194
       objectReference: {fileID: 0}
     - target: {fileID: 398383326262888889, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_Offset.x
-      value: -0.108337045
+      value: 0.043560326
       objectReference: {fileID: 0}
     - target: {fileID: 398383326262888889, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_Offset.y
-      value: 0.16534978
+      value: 0.16534972
       objectReference: {fileID: 0}
     - target: {fileID: 398383326262888889, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_IsTrigger
