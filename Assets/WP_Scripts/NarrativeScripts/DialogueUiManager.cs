@@ -59,6 +59,11 @@ public class DialogueUiManager : MonoBehaviour
         {
             return;
         }
+        if(GameStatesManager.GameState != GameState.DialogueState)
+        {
+            StartCoroutine(WaitForDialogueState());
+            return;
+        }
         activeNPCKnot = knotName;
         NarrativeManager.Instance.UnityToInk(activeNPCKnot);
         GameStatesManager.GameState = GameState.DialogueState;
@@ -166,5 +171,12 @@ public class DialogueUiManager : MonoBehaviour
         });
         
     }
-  
+    IEnumerator WaitForDialogueState()
+    {
+        while (GameStatesManager.GameState != GameState.DialogueState)
+        {
+            yield return new WaitForEndOfFrame();
+        }
+        EnterDialogue(ClientScript.clientDataSO.DialogueKnotName);
+    }
 }
