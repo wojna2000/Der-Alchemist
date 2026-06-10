@@ -14,7 +14,7 @@
 -> END
 
 === Gimli_Menu2 ===
-* Czy masz jakieś alergie?
+* Coś jeszcze o czym powinienem wiedzieć?
 [Gimli] Nie, raczej nie, jestem prawie pewny, że nie.
 ~UnlockNote(2)
 -> Gimli_Menu2
