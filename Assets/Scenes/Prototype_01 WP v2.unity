@@ -10217,19 +10217,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 398383326262888889, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_Size.x
-      value: 2.3611243
+      value: 1.9210078
       objectReference: {fileID: 0}
     - target: {fileID: 398383326262888889, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_Size.y
-      value: 2.3306994
+      value: 1.8962542
       objectReference: {fileID: 0}
     - target: {fileID: 398383326262888889, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_Offset.x
-      value: -0.108337045
+      value: 0.11172122
       objectReference: {fileID: 0}
     - target: {fileID: 398383326262888889, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_Offset.y
-      value: 0.16534978
+      value: 0.16534966
       objectReference: {fileID: 0}
     - target: {fileID: 398383326262888889, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_IsTrigger
@@ -10309,7 +10309,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7778403911243678803, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.501
+      value: 1.52
       objectReference: {fileID: 0}
     - target: {fileID: 7778403911243678803, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_LocalPosition.z
@@ -10470,11 +10470,11 @@ PrefabInstance:
     - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: 'managedReferences[7576911747574661192].tattooClientsList.Array.data[0]'
       value: 
-      objectReference: {fileID: 11400000, guid: 4364a8eab10b2344980906c5eb56aef3, type: 2}
+      objectReference: {fileID: 11400000, guid: f45751d9b8447b6429c5d67ef946c6d8, type: 2}
     - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: 'managedReferences[7576911747574661192].tattooClientsList.Array.data[1]'
       value: 
-      objectReference: {fileID: 11400000, guid: a5504728449022240a5d855144190b2d, type: 2}
+      objectReference: {fileID: 11400000, guid: 925320e437e75cd49b9d76397d4efca8, type: 2}
     - target: {fileID: 560478657935466657, guid: fa7a2c856ff1bc24fa09c6296d123e43, type: 3}
       propertyPath: INKEventsManager.OnQuestStart.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
