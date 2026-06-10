@@ -131,8 +131,9 @@ public class ClientScript : MonoBehaviour
         }
         if (clientDataSO.clientSymptoms.Length == 0) allSymptomesCured = true;
 
-        ClientOutcome();
         ClientFinished?.Invoke();
+        ClientOutcome();
+        
     }
 
     void ClientOutcome()
