@@ -16,7 +16,7 @@ Oj, nie wyglądasz dobrze, bracie.
 
 === Thrall_Menu2 ===
 * Czy masz jakieś alergie?
-[Thrall] Jak pyli to strasznie kicham i łzawię.
+[Thrall] Jak pyli pęcznięję jak orczyca w ciąży.
 ~UnlockNote(2)
 -> Thrall_Menu2
 * [Powrót]
