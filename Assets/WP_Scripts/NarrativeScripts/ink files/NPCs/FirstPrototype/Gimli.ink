@@ -17,7 +17,6 @@
 === Gimli_Menu2 ===
 * Coś jeszcze o czym powinienem wiedzieć?
 [Gimli] Nie, raczej nie, jestem prawie pewny, że nie.
-~UnlockNote(2)
 -> Gimli_Menu2
 * [Powrót]
 Na ten moment to chyba wszystko.
