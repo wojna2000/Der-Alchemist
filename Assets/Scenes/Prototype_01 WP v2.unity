@@ -9519,6 +9519,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 0}
     - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
+      propertyPath: 'dayClientsLists.Array.data[1].dailyClients.Array.data[2]'
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 6299958470491164111, guid: 10e1dee85ec056e4086cad3568733b96, type: 3}
       propertyPath: 'dayClientsLists.Array.data[2].dailyClients.Array.data[0]'
       value: 
       objectReference: {fileID: 11400000, guid: e4b8cc9291d4d2044aeecf4f3d77901c, type: 2}
