@@ -1,6 +1,5 @@
 using System;
 using UnityEngine;
-using MackySoft.SerializeReferenceExtensions;
 
 [Serializable]
 public class QuestManager
