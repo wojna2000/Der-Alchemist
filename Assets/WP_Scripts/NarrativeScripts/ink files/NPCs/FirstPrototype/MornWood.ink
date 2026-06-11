@@ -11,11 +11,13 @@ Witam, co cię tu sprowadza?
 ~UnlockNote(1)
 
 -> Morn_Wood_Menu2
+
 * Dzieje się tu coś ostatnio wartego uwagi?
 [Morn Wood] W ruinach niedaleko znaleziono stare laboratorium jakiegoś gnoma.
 ~UnlockNote(2)
 
 -> Morn_Wood_Menu1
+
 *Wiem już wszystko. Zabieram się do roboty!
 -> END
 

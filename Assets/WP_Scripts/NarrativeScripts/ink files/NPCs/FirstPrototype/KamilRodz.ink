@@ -4,17 +4,20 @@ Witam, co słychać tam na dole?
 ~UnlockNote(0)
 
 -> Kamil_Rodz_Menu1
+
 === Kamil_Rodz_Menu1 ===
 * A o co dokładnie chodzi?
 [Kamil Rodz] Jak już mówiłem, strasznie kręci mi się w głowie.
 ~UnlockNote(1)
 
 -> Kamil_Rodz_Menu2
+
 * Dzieje się tu coś ostatnio wartego uwagi?
 [Kamil Rodz] Karawany z południa przywożą ostatnio bardzo silne i dziwne choroby.
 ~UnlockNote(3)
 
 -> Kamil_Rodz_Menu1
+
 *Wiem już wszystko. Zabieram się do roboty!
 -> END
 
@@ -25,6 +28,7 @@ Witam, co słychać tam na dole?
 ~UnlockNote(2)
 
 -> Kamil_Rodz_Menu2
+
 * [Powrót]
 Na ten moment to chyba wszystko.
 -> Kamil_Rodz_Menu1
