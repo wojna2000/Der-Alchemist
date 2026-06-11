@@ -5423,6 +5423,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: AudioManager
       objectReference: {fileID: 0}
+    - target: {fileID: 4894207272335802087, guid: 74e35b8f74a23e349a3c996ef1dca708, type: 3}
+      propertyPath: mainMenuMusic.Path
+      value: event:/MainMenuMusic
+      objectReference: {fileID: 0}
+    - target: {fileID: 4894207272335802087, guid: 74e35b8f74a23e349a3c996ef1dca708, type: 3}
+      propertyPath: mainMenuMusic.Guid.Data1
+      value: -654384718
+      objectReference: {fileID: 0}
+    - target: {fileID: 4894207272335802087, guid: 74e35b8f74a23e349a3c996ef1dca708, type: 3}
+      propertyPath: mainMenuMusic.Guid.Data2
+      value: 1156584029
+      objectReference: {fileID: 0}
+    - target: {fileID: 4894207272335802087, guid: 74e35b8f74a23e349a3c996ef1dca708, type: 3}
+      propertyPath: mainMenuMusic.Guid.Data3
+      value: 770058421
+      objectReference: {fileID: 0}
+    - target: {fileID: 4894207272335802087, guid: 74e35b8f74a23e349a3c996ef1dca708, type: 3}
+      propertyPath: mainMenuMusic.Guid.Data4
+      value: -700379235
+      objectReference: {fileID: 0}
     - target: {fileID: 9013902559524590700, guid: 74e35b8f74a23e349a3c996ef1dca708, type: 3}
       propertyPath: m_LocalPosition.x
       value: -18.524902
