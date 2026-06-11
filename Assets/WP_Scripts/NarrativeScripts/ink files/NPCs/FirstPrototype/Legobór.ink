@@ -14,9 +14,13 @@ Witam w czym mogę pomóc?
 
 * Coś ciekawego słychać w okolicy?
 [Legobór] Oprócz orka alchemika to chyba nic ciekawego nie słyszałem.
+~Pause()
+
 -> Legobór_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
+
 -> END
 
 === Legobór_Menu2 ===
@@ -28,4 +32,6 @@ Witam w czym mogę pomóc?
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
+
 -> Legobór_Menu1

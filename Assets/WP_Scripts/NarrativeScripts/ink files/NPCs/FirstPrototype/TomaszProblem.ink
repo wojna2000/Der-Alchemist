@@ -4,6 +4,8 @@ Witajcie, w czym mogę Panu pomóc?
 ~UnlockNote(0)
 
 Żaden tam ze mnie kleryk, ale zrobię co mogę by ci ulżyć.
+~Pause()
+
 -> Tomasz_Problem_Menu1
 
 === Tomasz_Problem_Menu1 ===
@@ -25,8 +27,12 @@ Witajcie, w czym mogę Panu pomóc?
 === Tomasz_Problem_Menu2 ===
 *Coś jeszcze o czym powinienem wiedzieć?
 [Tomasz Problem] Nieee, pospiesz się, czuję, że zaraz rozsadzi mnie od środka.
+~Pause()
+
 -> Tomasz_Problem_Menu2
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
+
 -> Tomasz_Problem_Menu1

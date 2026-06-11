@@ -14,9 +14,13 @@ Oj, nie wyglądasz dobrze, bracie.
 
 * Co u ciebie słychać?
 [Thrall] Oprócz tego, że cały się świecę i wyglądam jak gówno w zielone kropki, to nic ciekawego.
+~Pause()
+
 -> Thrall_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
+
 -> END
 
 === Thrall_Menu2 ===
@@ -28,4 +32,6 @@ Oj, nie wyglądasz dobrze, bracie.
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
+
 -> Thrall_Menu1

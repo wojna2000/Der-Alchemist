@@ -25,6 +25,8 @@ pomocy.
 -> Radek_Kamionka_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
+
 -> END
 
 === Radek_Kamionka_Menu2 ===
@@ -37,4 +39,6 @@ ciężko, mistrzu.
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
+
 -> Radek_Kamionka_Menu1

@@ -14,9 +14,13 @@ Witam w czym mogę pomóc?
 
 * Co u ciebie słychać?
 [Kobi Forest] Nie odzywaj się już i daj mi to lekarstwo.
+~Pause()
+
 -> Kobi_Forest_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
+
 -> END
 
 === Kobi_Forest_Menu2 ===
@@ -28,4 +32,6 @@ Witam w czym mogę pomóc?
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
+
 -> Kobi_Forest_Menu1

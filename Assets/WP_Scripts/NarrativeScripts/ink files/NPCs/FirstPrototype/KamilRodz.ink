@@ -19,6 +19,8 @@ Witam, co słychać tam na dole?
 -> Kamil_Rodz_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
+
 -> END
 
 
@@ -31,4 +33,6 @@ Witam, co słychać tam na dole?
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
+
 -> Kamil_Rodz_Menu1

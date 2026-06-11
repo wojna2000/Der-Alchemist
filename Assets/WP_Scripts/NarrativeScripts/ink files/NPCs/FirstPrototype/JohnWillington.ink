@@ -19,6 +19,8 @@ Witaj bracie, czego tu szukasz?
 -> John_Willington_Menu1
 
 *To już wszystko czego potrzebuje. Zabieram się do roboty!
+~Pause()
+
 -> END
 
 === John_Willington_Menu2 ===
@@ -30,4 +32,6 @@ Witaj bracie, czego tu szukasz?
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
+
 -> John_Willington_Menu1
