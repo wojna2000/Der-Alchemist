@@ -2,15 +2,19 @@
 Witam, co cię tu sprowadza?
 [Morn Wood] Zobaczymy, czy twoja wiedza okaże się dziś użyteczna.
 ~UnlockNote(0)
+
 -> Morn_Wood_Menu1
+
 === Morn_Wood_Menu1 ===
 * To w czym mogę pomóc?
 [Morn Wood] Mam zawroty głowy i mdłości.
 ~UnlockNote(1)
+
 -> Morn_Wood_Menu2
 * Dzieje się tu coś ostatnio wartego uwagi?
 [Morn Wood] W ruinach niedaleko znaleziono stare laboratorium jakiegoś gnoma.
 ~UnlockNote(2)
+
 -> Morn_Wood_Menu1
 *Wiem już wszystko. Zabieram się do roboty!
 -> END
@@ -19,6 +23,7 @@ Witam, co cię tu sprowadza?
 * Coś jeszcze ci przychodzi do głowy?
 [Morn Wood] To wszystko, alchemiku.
 -> Morn_Wood_Menu2
+
 * [Powrót]
 Na ten moment to chyba wszystko.
 -> Morn_Wood_Menu1
