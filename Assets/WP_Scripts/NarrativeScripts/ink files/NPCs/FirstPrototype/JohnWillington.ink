@@ -4,17 +4,20 @@ Witaj bracie, czego tu szukasz?
 ~UnlockNote(0)
 
 -> John_Willington_Menu1
+
 === John_Willington_Menu1 ===
 * Co cię gnębi?
 [John Willington] Od rana czuję się tak jakby ktoś zdzielił mnie po czerepie buzdyganem oraz mam zawroty głowy.
 ~UnlockNote(1)
 
 -> John_Willington_Menu2
+
 * Skąd do mnie przybywasz i co słychać w twoich stronach?
 [John Willington] Mieszkam w stolicy Imperium, ostatnio żyje się coraz ciężej. W mieście aż roi się od poborców. Imperium znowu podniosło podatki.
 ~UnlockNote(3)
 
 -> John_Willington_Menu1
+
 *To już wszystko czego potrzebuje. Zabieram się do roboty!
 -> END
 
@@ -24,6 +27,7 @@ Witaj bracie, czego tu szukasz?
 ~UnlockNote(2)
 
 -> John_Willington_Menu2
+
 * [Powrót]
 Na ten moment to chyba wszystko.
 -> John_Willington_Menu1

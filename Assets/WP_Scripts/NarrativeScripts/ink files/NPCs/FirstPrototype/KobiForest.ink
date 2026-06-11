@@ -4,15 +4,18 @@ Witam w czym mogę pomóc?
 ~UnlockNote(0)
 
 -> Kobi_Forest_Menu1
+
 === Kobi_Forest_Menu1 ===
 * Czy coś ci dolega?
 [Kobi Forest] Jest mi niedobrze i mam gorączkę.
 ~UnlockNote(1)
 
 -> Kobi_Forest_Menu2
+
 * Co u ciebie słychać?
 [Kobi Forest] Nie odzywaj się już i daj mi to lekarstwo.
 -> Kobi_Forest_Menu1
+
 *Wiem już wszystko. Zabieram się do roboty!
 -> END
 
@@ -22,6 +25,7 @@ Witam w czym mogę pomóc?
 ~UnlockNote(2)
 
 -> Kobi_Forest_Menu2
+
 * [Powrót]
 Na ten moment to chyba wszystko.
 -> Kobi_Forest_Menu1
