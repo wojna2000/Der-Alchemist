@@ -15,10 +15,30 @@ MonoBehaviour:
   Path: Assets/FMOD/Der Alchemist/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639147051345825942
+  lastModified: 639168093623828543
   FileSizes:
   - Name: Desktop
     Value: 1074
+  Exists: 1
+--- !u!114 &-697739874227840204
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/MUSIC.bank
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorBankRef
+  Path: Assets/FMOD/Der Alchemist/Build/Desktop/MUSIC.bank
+  Name: MUSIC
+  StudioPath: bank:/MUSIC
+  lastModified: 639168093635439969
+  FileSizes:
+  - Name: Desktop
+    Value: 1500544
   Exists: 1
 --- !u!114 &11400000
 MonoBehaviour:
@@ -36,15 +56,17 @@ MonoBehaviour:
   - {fileID: 1432159510001640084}
   - {fileID: -6233810526211881583}
   - {fileID: 1263501608536282159}
+  - {fileID: -697739874227840204}
   EditorEvents:
   - {fileID: 900464981429836795}
+  - {fileID: 1726726076526912435}
   EditorParameters: []
   MasterBanks:
   - {fileID: -6233810526211881583}
   StringsBanks:
   - {fileID: 1432159510001640084}
   cacheVersion: 131859
-  cacheTime: 639147051345835971
+  cacheTime: 639168093635439969
   SerializableEventsDict:
   - key: event:/click
     index: 0
@@ -90,7 +112,7 @@ MonoBehaviour:
   Path: Assets/FMOD/Der Alchemist/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639147051345835971
+  lastModified: 639168093624399829
   FileSizes:
   - Name: Desktop
     Value: 4896
@@ -110,8 +132,35 @@ MonoBehaviour:
   Path: Assets/FMOD/Der Alchemist/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639147051345825942
+  lastModified: 639168093623843597
   FileSizes:
   - Name: Desktop
-    Value: 812
+    Value: 916
   Exists: 1
+--- !u!114 &1726726076526912435
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/MainMenuMusic
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/MainMenuMusic
+  Guid:
+    Data1: -654384718
+    Data2: 1156584029
+    Data3: 770058421
+    Data4: -700379235
+  Banks:
+  - {fileID: -697739874227840204}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 99428
