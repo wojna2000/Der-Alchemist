@@ -19,6 +19,8 @@ Witam, co cię tu sprowadza?
 -> Lud_Krasny_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
+
 -> END
 
 === Lud_Krasny_Menu2 ===
@@ -29,4 +31,6 @@ Witam, co cię tu sprowadza?
 -> Lud_Krasny_Menu2
 
 * [Powrót]
+~Pause()
+
 -> Lud_Krasny_Menu1

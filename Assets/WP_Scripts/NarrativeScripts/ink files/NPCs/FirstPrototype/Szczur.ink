@@ -19,6 +19,8 @@ Witam, co cię tu sprowadza?
 -> Szczur_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
+
 -> END
 
 === Szczur_Menu2 ===
@@ -30,4 +32,6 @@ Witam, co cię tu sprowadza?
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
+
 -> Szczur_Menu1

@@ -19,13 +19,19 @@ Witam, co cię tu sprowadza?
 -> Morn_Wood_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
+
 -> END
 
 === Morn_Wood_Menu2 ===
 * Coś jeszcze ci przychodzi do głowy?
 [Morn Wood] To wszystko, alchemiku.
+~Pause()
+
 -> Morn_Wood_Menu2
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
+
 -> Morn_Wood_Menu1

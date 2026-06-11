@@ -19,6 +19,8 @@ Witam w czym mogę pomóc?
 -> Stuku_Puku_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
+
 -> END
 
 === Stuku_Puku_Menu2 ===
@@ -30,4 +32,6 @@ Witam w czym mogę pomóc?
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
+
 -> Stuku_Puku_Menu1

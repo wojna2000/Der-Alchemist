@@ -14,19 +14,23 @@
 * Co słychać tam na dole?
 [Gimli] Chędożony begard się znalazł... wróć proszę do robienia mikstury, dostatecznie dużo już wycierpiałem.
 ~Pause()
+
 -> Gimli_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
 
 -> END
 
 === Gimli_Menu2 ===
 * Coś jeszcze o czym powinienem wiedzieć?
 [Gimli] Nie, raczej nie, jestem prawie pewny, że nie.
+~Pause()
 
 -> Gimli_Menu2
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
 
 -> Gimli_Menu1

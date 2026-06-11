@@ -19,6 +19,8 @@ Witam w mojej przyczepie, w czym moge pomóc?
 -> Krasno_Lud_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
+
 -> END
 
 === Krasno_Lud_Menu2 ===
@@ -30,4 +32,6 @@ Witam w mojej przyczepie, w czym moge pomóc?
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
+
 -> Krasno_Lud_Menu1

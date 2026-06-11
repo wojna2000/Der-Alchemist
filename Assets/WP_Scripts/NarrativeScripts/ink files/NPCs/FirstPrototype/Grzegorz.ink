@@ -19,6 +19,8 @@ Co cie tu sprowadza przyjacielu?
 -> Grzegorz_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
+
 -> END
 
 === Grzegorz_Menu2 ===
@@ -30,4 +32,6 @@ Co cie tu sprowadza przyjacielu?
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
+
 -> Grzegorz_Menu1

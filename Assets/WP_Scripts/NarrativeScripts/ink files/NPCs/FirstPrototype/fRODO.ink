@@ -19,6 +19,7 @@ Co cie tu sprowadza przyjacielu?
 -> fRODO_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
 
 -> END
 
@@ -31,5 +32,6 @@ Co cie tu sprowadza przyjacielu?
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
 
 -> fRODO_Menu1

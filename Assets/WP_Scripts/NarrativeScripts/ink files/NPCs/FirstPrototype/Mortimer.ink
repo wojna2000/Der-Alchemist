@@ -13,9 +13,13 @@
 
 * Działo się coś ciekawego na mokradłach?
 [Mortimer] Na plotki ci się jeszcze zbiera?!? Kichy mi się skręciły w jakiś pierdolony supeł!
+~Pause()
+
 -> Mortimer_Menu1
 
 *Wiem już wszystko. Zabieram się do roboty!
+~Pause()
+
 -> END
 
 === Mortimer_Menu2 ===
@@ -27,4 +31,6 @@
 
 * [Powrót]
 Na ten moment to chyba wszystko.
+~Pause()
+
 -> Mortimer_Menu1
