@@ -1,11 +1,13 @@
 === Gimli_Start ===
 [Gimli] Ojoj alchemiku... potrzebna mi twa pomoc...
 ~UnlockNote(0)
+
 -> Gimli_Menu1
 === Gimli_Menu1 ===
 * Co się dzieje przyjacielu?
 [Gimli] Mam wysypke na całym ciele, do tego głowa mnie boli, tak jakby przemaszerował po niej imperialny legion.
 ~UnlockNote(1)
+
 -> Gimli_Menu2
 * Co słychać tam na dole?
 [Gimli] Chędożony begard się znalazł... wróć proszę do robienia mikstury, dostatecznie dużo już wycierpiałem.
