@@ -455,7 +455,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TypeWriterTool
   typingFinished: 1
-  normalPace: 0.005
+  normalPace: 0.05
   fastPace: 0.0001
   dialogueTXT: {fileID: 1222518912}
 --- !u!1 &123578439
@@ -597,7 +597,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &127003340
 RectTransform:
   m_ObjectHideFlags: 0

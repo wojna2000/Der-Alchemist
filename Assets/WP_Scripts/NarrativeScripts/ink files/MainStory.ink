@@ -35,3 +35,5 @@ EXTERNAL CheckQuestStatus(questIndex)
 EXTERNAL FinishQuest(questIndex)
 
 EXTERNAL UnlockNote(noteIndex)
+
+EXTERNAL Pause()

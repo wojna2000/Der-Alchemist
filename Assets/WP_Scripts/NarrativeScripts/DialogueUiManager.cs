@@ -169,7 +169,12 @@ public class DialogueUiManager : MonoBehaviour
         {
             NarrativeManager.Instance.INKEventsManager.NoteUnlocked(noteIndex);
         });
-        
+
+        story.BindExternalFunction("Pause", () =>
+        {
+            Debug.Log("Dialogue Break");
+        });
+
     }
     IEnumerator WaitForDialogueState()
     {
