@@ -49,11 +49,13 @@ public class ChoiceButtonsContainer : MonoBehaviour
         }
         if ( delayWorked ) return;
         delayWorked = true;
+        /*
         foreach (var butoon in choiceButtons)
         {
             butoon.interactable = false;
         }
         StartCoroutine(ChoiceDelay());
+        */
     }
 
     public void MakeChoice(int choiceIndex)
