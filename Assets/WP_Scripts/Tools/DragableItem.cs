@@ -60,4 +60,9 @@ public class DragableItem : MonoBehaviour
 
         transform.position = worldPos;
     }
+
+    public void DraggingSwitch(bool newSwitch)
+    {
+        dragging = newSwitch;
+    }
 }

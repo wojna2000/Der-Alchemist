@@ -285,4 +285,15 @@ public class PotionHandler : MonoBehaviour
         }
         else return;
     }
+
+    public void DraggingSwitch(bool newSwitch)
+    {
+        if (potionObject != null)
+        {
+           if( potionObject.GetComponent<DragableItem>() != null)
+            {
+                potionObject.GetComponent<DragableItem>().DraggingSwitch(newSwitch);
+            }
+        }
+    }
 }
