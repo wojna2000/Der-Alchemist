@@ -10791,6 +10791,10 @@ PrefabInstance:
       propertyPath: LacertanHeadSpritesSet.Array.data[1].headSprite
       value: 
       objectReference: {fileID: 21300000, guid: a3eb9417046955c4584690569d3c0877, type: 3}
+    - target: {fileID: 5928384768545946202, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: m_Color.a
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7778403911243678803, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_LocalPosition.x
       value: 2.933
@@ -12200,6 +12204,14 @@ PrefabInstance:
       propertyPath: typeWriterTool
       value: 
       objectReference: {fileID: 118110215}
+    - target: {fileID: 8098133750271529750, guid: 81d16e7bfd47f2c4dbe3668fa451c1e4, type: 3}
+      propertyPath: SkipInkFuctions
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8098133750271529750, guid: 81d16e7bfd47f2c4dbe3668fa451c1e4, type: 3}
+      propertyPath: SkipInkFunctions
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8098133750271529750, guid: 81d16e7bfd47f2c4dbe3668fa451c1e4, type: 3}
       propertyPath: dialogueTXTWindow
       value: 
