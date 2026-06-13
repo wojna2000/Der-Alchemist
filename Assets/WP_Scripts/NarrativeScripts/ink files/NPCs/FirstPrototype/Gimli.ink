@@ -1,12 +1,13 @@
 === Gimli_Start ===
-<color=red><b>[Gimli]<\b> Ojoj alchemiku... potrzebna mi twa pomoc...
+<b><color=red>[Dramlin]<\b> Ojoj alchemiku...
+<color=red>potrzebuje na gwałt twoich medykamentów!
 ~UnlockNote(0)
 
 -> Gimli_Menu1
 
 === Gimli_Menu1 ===
-* Co się dzieje przyjacielu?
-<color=red> Mam wysypke na całym ciele, do tego głowa mnie boli, tak jakby przemaszerował po niej imperialny legion.
+* Co się dzieje?
+<color=red> Wysypało mnie na całym ciele, do tego głowa mi pęka, tak jakby maszerował po niej imperialny legion.
 ~UnlockNote(1)
 
 -> Gimli_Menu2
@@ -24,7 +25,7 @@
 
 === Gimli_Menu2 ===
 * Coś jeszcze o czym powinienem wiedzieć?
-<color=red>Nie, raczej nie, jestem prawie pewny, że nie.
+<color=red>Nic o czym mi wiadomo.
 ~Pause()
 
 -> Gimli_Menu2

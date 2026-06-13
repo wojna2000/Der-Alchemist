@@ -14,6 +14,8 @@ public class InputManager : MonoBehaviour
 
     public InputActionReference OnLeftClicked;
 
+    public InputActionReference OnLeftReleased;
+
     public InputActionReference OnMKEyClicked;
     void Awake()
     {

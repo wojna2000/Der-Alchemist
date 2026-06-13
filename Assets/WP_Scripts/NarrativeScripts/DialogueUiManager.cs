@@ -121,7 +121,10 @@ public class DialogueUiManager : MonoBehaviour
         {
             return;
         }
-        ContinueOrEndStory();
+        if (context.canceled)
+        {
+            ContinueOrEndStory();
+        }
     }
     private void ChoiceInDialogue(int choiceIndex)
     {
