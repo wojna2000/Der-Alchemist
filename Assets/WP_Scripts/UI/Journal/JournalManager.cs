@@ -18,6 +18,8 @@ public class JournalManager : MonoBehaviour
    [SerializeField] GameObject[] recipiesJournalSites;
    [SerializeField] GameObject[] questJournalSites;
    [SerializeField] GameObject[] modeInstruction;
+   [SerializeField] GameObject notesSite;
+   [SerializeField] NotesButton notesButton;
 
    [SerializeField] int numOfLastRecipePageUnlocked;
    [SerializeField] int numOfLastQuestPageUnlocked;
@@ -61,6 +63,9 @@ public class JournalManager : MonoBehaviour
     private void Start()
     {
         HidePages();
+        notesSite.SetActive(false);
+
+        notesButton.GiveNotesPage(notesSite);
     }
     void SwitchJournal(InputAction.CallbackContext context)
     {
@@ -204,6 +209,18 @@ public class JournalManager : MonoBehaviour
         foreach (var instruction in modeInstruction)
         {
             instruction.SetActive(true);
+        }
+    }
+
+    public void NotesSwitch()
+    {
+        if(notesSite.activeSelf)
+        {
+            notesSite.SetActive(false);
+        }
+        else
+        {
+            notesSite.SetActive(true) ;
         }
     }
 }
