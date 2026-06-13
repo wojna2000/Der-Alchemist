@@ -39,6 +39,8 @@ public class PotionHandler : MonoBehaviour
     [SerializeField] GameObject potionObjectPrefab;
 
     int activeSpriteIndex;
+
+    bool potionJustCreated;
     private void Start()
     {
         handlerSpriteRenderer = GetComponent<SpriteRenderer>();
@@ -232,6 +234,8 @@ public class PotionHandler : MonoBehaviour
     public void ReleasePotion()
     {
         if (!potionIn) return;
+        if (currentPotion == null) return;
+        potionJustCreated = true;
         GameObject gameObjectPotion = Instantiate(potionObjectPrefab);
         potionObject = gameObjectPotion.GetComponent<PotionObject>();
         gameObjectPotion.transform.position = gameObject.transform.position;
@@ -245,9 +249,14 @@ public class PotionHandler : MonoBehaviour
         potionIn = false;
         onPotionRelease?.Invoke();
     }
+    public void PotionJustCreatedSwitch(bool newState)
+    {
+        potionJustCreated = newState; 
+    }
 
     public void ReturnPotion()
     {
+        if (potionJustCreated) return;
         activeSpriteIndex = potionObject.activeSpriteIndex;
 
         handlerSpriteRenderer.sprite = handlerSprites[activeSpriteIndex];
@@ -266,5 +275,14 @@ public class PotionHandler : MonoBehaviour
             GivePotion();
             
         }
+    }
+
+    public void ReturnPotionCheck(Collider2D collider, int index)
+    {
+        if (collider.gameObject.GetComponent<PotionObject>() != null)
+        {
+            ReturnPotion();
+        }
+        else return;
     }
 }

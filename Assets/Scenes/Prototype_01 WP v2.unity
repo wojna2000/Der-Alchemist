@@ -5576,7 +5576,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1186954822}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -8813,6 +8813,33 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   triggerIndex: 0
+--- !u!114 &1798329662
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1003175379}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db607a575c700cb45b9c3d247da8de0a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemClicked
+  OnObjectClicked:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1798329656}
+        m_TargetAssemblyTypeName: PotionHandler, Assembly-CSharp
+        m_MethodName: ReleasePotion
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &1808783726
 GameObject:
   m_ObjectHideFlags: 0
@@ -12067,6 +12094,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8378815809080818531, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1798329660}
+    - targetCorrespondingSourceObject: {fileID: 8378815809080818531, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1798329662}
     - targetCorrespondingSourceObject: {fileID: 1465575286414005043, guid: a7cd371398fad7d43bdf9b17f5721cf2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1686518112}
@@ -12154,7 +12184,6 @@ MonoBehaviour:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 1186954825}
   - {fileID: 5044805435304999972}
   - {fileID: 4329419613242207873}
   - {fileID: 123578443}
@@ -12170,3 +12199,4 @@ SceneRoots:
   - {fileID: 1213933043}
   - {fileID: 1647987685}
   - {fileID: 789391125}
+  - {fileID: 1186954825}
