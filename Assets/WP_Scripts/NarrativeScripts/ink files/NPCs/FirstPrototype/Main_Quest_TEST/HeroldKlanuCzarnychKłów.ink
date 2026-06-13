@@ -86,8 +86,7 @@ VAR Herold_KCK_firstTalk = false
 {Herold_KCK_tatooClientCured_VAR == 0:
 <color=purple>Widzę, że mnie posłuchałeś i nie leczyłeś tych obrzydliwych barbarzyńców, bardzo dobrze zrobiłeś.
 <color=purple>Poproszę tę miksturę co ostatnio, Kasztelan dalej źle się czuje.
-~UnlockNote(0)
-~UnlockNote(1)
+
 
 -> Herold_KCK_03_menu
 
@@ -113,7 +112,8 @@ VAR Herold_KCK_firstTalk = false
 *[Przypomnij mi co mu dolega?]
 <color=\#006400>Co dolega temu Panu?
 <color=purple>Ból głowy i mdłości. A teraz zabieraj się za robotę!
-~Pause()
+~UnlockNote(0)
+~UnlockNote(1)
 
 -> Herold_KCK_03_menu
 

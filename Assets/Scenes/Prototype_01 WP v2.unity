@@ -4209,6 +4209,10 @@ PrefabInstance:
       propertyPath: playerNotesPage.notesTxt
       value: 
       objectReference: {fileID: 456022991}
+    - target: {fileID: 6763826877291136779, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
+      propertyPath: playerNotesPage.defaultText
+      value: Brak informacji...
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 3064752767479349447, guid: 3394725a1d7dc3547b51995e765238ff, type: 3}
