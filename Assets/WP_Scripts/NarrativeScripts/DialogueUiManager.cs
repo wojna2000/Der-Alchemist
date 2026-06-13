@@ -36,7 +36,7 @@ public class DialogueUiManager : MonoBehaviour
 
         ClientManager.Instance.clientsEvents.OnClientFinished += ClientEnded;
 
-        InputManager.Instance.OnLMBClicked.action.performed += ContiniueStoryClick;
+        InputManager.Instance.OnLMBClicked.action.canceled += ContiniueStoryClick;
 
 
     }
@@ -121,10 +121,8 @@ public class DialogueUiManager : MonoBehaviour
         {
             return;
         }
-        if (context.canceled)
-        {
-            ContinueOrEndStory();
-        }
+        ContinueOrEndStory();
+        
     }
     private void ChoiceInDialogue(int choiceIndex)
     {
