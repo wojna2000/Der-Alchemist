@@ -51,7 +51,7 @@ VAR Herold_KCK_firstTalk = false
 === Herold_KCK_02 ===
 <color=purple>Dobrze, to teraz uważ mi proszę miksturę, mojemu Panu w brzuchu się przelewa i okropnie boli go głowa.
 <color=purple>I jeszcze jedno, zapamiętaj, że członkowie przeklętego imperium, noszą na ramieniu wypalony kształt miecza.
-<color=purple>To znajmie jest najprostszym sposobem na ich rozpoznanie.
+<color=purple>To znamie jest najprostszym sposobem na ich rozpoznanie.
 ~UnlockNote(0)
 
 -> Herold_KCK_02_menu
@@ -82,7 +82,7 @@ VAR Herold_KCK_firstTalk = false
 -> END
 
 === Herold_KCK_03 ===
-<b><color=purple>[Herold Klanu Czarnych Kłów] </b>Witaj ponownie Orku.
+<b><color=purple>[Herold Klanu Czarnych Kłów]</b>Witaj ponownie Orku.
 {Herold_KCK_tatooClientCured_VAR == 0:
 <color=purple>Widzę, że mnie posłuchałeś i nie leczyłeś tych obrzydliwych barbarzyńców, bardzo dobrze zrobiłeś.
 <color=purple>Poproszę tę miksturę co ostatnio, Kasztelan dalej źle się czuje.
