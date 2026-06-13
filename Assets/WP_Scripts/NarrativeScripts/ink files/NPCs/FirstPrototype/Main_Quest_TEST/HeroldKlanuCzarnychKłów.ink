@@ -59,8 +59,8 @@ VAR Herold_KCK_firstTalk = false
 === Herold_KCK_02_menu ===
 *[Coś jeszcze?]
 <color=\#006400>Powinienem wiedzieć o czymś jeszcze?
-<color=purple>Kasztelan jest okazem zdrowia, trzeba mu pomóc tylko z tą chorobą.
-~Pause()
+<color=purple>Kasztelan jest człowiekiem zdrowym jak tur, trzeba mu pomóc tylko z tą chorobą.
+~UnlockNote(1)
 
 -> Herold_KCK_02_menu
 
@@ -86,7 +86,8 @@ VAR Herold_KCK_firstTalk = false
 {Herold_KCK_tatooClientCured_VAR == 0:
 <color=purple>Widzę, że mnie posłuchałeś i nie leczyłeś tych obrzydliwych barbarzyńców, bardzo dobrze zrobiłeś.
 <color=purple>Poproszę tę miksturę co ostatnio, Kasztelan dalej źle się czuje.
-~Pause()
+~UnlockNote(0)
+~UnlockNote(1)
 
 -> Herold_KCK_03_menu
 

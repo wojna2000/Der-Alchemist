@@ -30,3 +30,4 @@ MonoBehaviour:
   dialogueKnotName: Herold_KCK
   journalNotes:
   - {fileID: 4900000, guid: 78a352b99548ed449bcd74efdafd13f7, type: 3}
+  - {fileID: 4900000, guid: b0896feaedfa9a544bc7b870a0706de4, type: 3}
