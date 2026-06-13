@@ -10,7 +10,7 @@ public class TypeWriterTool: MonoBehaviour
     [SerializeField] float normalPace;
     [SerializeField] float fastPace;
 
-    [SerializeField] TextMeshProUGUI dialogueTXT;
+    public TextMeshProUGUI dialogueTXT;
 
     private float currentPace;
     

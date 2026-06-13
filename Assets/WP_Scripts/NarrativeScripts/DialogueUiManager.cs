@@ -20,6 +20,7 @@ public class DialogueUiManager : MonoBehaviour
     private bool proceedingDialogue = false;
     private bool proceedingClient = false;
 
+
     private void Awake()
     {
         story = new Story(inkJson.text);
@@ -37,6 +38,7 @@ public class DialogueUiManager : MonoBehaviour
         ClientManager.Instance.clientsEvents.OnClientFinished += ClientEnded;
 
         InputManager.Instance.OnLMBClicked.action.canceled += ContiniueStoryClick;
+
 
 
     }
@@ -108,11 +110,16 @@ public class DialogueUiManager : MonoBehaviour
 
             NarrativeManager.Instance.dialogueEventManager.ChoiceDialogue(choices);
         }
+
+
+
         if(story.canContinue == false && story.currentChoices.Count <= 0)
         {
             GameStatesManager.GameState = GameState.PotionMaking;
             StartCoroutine(WaitForPotionGive());
         }
+
+       
     }
 
     private void ContiniueStoryClick(InputAction.CallbackContext context)
@@ -174,6 +181,7 @@ public class DialogueUiManager : MonoBehaviour
         story.BindExternalFunction("Pause", () =>
         {
             Debug.Log("Dialogue Break");
+
         });
 
     }
