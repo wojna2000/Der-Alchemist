@@ -7,13 +7,13 @@
 
 === John_Willington_Menu1 ===
 * Co cię gnębi?
-<b><color=grey>[John Willington]</b>Od rana czuję się tak jakby ktoś zdzielił mnie po czerepie buzdyganem oraz mam zawroty głowy.
+<color=grey>Od rana czuję się tak jakby ktoś zdzielił mnie po czerepie buzdyganem oraz mam zawroty głowy.
 ~UnlockNote(1)
 
 -> John_Willington_Menu2
 
 * Skąd do mnie przybywasz i co słychać w twoich stronach?
-<b><color=grey>[John Willington]</b> Mieszkam w stolicy Imperium, ostatnio żyje się coraz ciężej. W mieście aż roi się od poborców. Imperium znowu podniosło podatki.
+<color=grey>Koszty wojny powodują, że poborcy zdzierają z mieszkańców ostatnie groszę. Spakowałem swój dobytek i uciekłem tutaj, ciekawe ile zajmie Imperium podbicie również tej krainy.
 ~UnlockNote(3)
 
 -> John_Willington_Menu1
@@ -25,7 +25,7 @@
 
 === John_Willington_Menu2 ===
 * Jakieś dodatkowe przypadłości o których powinienem wiedzieć?
-<b><color=grey>[John Willington]</b> Przez kurz strasznie łzawię. Praca w Archiwum z tym nie pomaga, ciężko mi się od niego uwolnić.
+<color=grey>Przez kurz strasznie łzawię. Praca w Archiwum z tym nie pomaga, ciężko mi się od niego uwolnić.
 ~UnlockNote(2)
 
 -> John_Willington_Menu2

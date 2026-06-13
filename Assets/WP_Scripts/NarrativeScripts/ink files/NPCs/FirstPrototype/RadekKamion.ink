@@ -9,7 +9,7 @@
 
 === Radek_Kamionka_Menu1 ===
 * Spokojnie, powiedz proszę, co ci dolega?
-<b><color=blue>[Radek Kamionka]</b> Świat cały...
+<color=blue>Świat cały...
 <color=blue>wiruje i...
 <color=blue>straszna...
 <color=blue>biegunka.
@@ -18,7 +18,7 @@
 -> Radek_Kamionka_Menu2
 
 * Dzieje się tu coś ostatnio wartego uwagi?
-<b><color=blue>[Radek Kamionka]</b> Błagam...
+<color=blue>Błagam...
 <color=blue>pomocy.
 ~UnlockNote(2)
 
@@ -31,7 +31,7 @@
 
 === Radek_Kamionka_Menu2 ===
 * Coś jeszcze ci przychodzi do głowy?
-<b><color=blue>[Radek Kamionka]</b> Oddychać...
+<color=blue>Oddychać...
 <color=blue>ciężko, mistrzu.
 ~UnlockNote(3)
 
