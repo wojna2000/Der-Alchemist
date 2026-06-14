@@ -8,7 +8,7 @@ VAR Herold_KCK_firstTalk = false
 -> Herold_KCK_03
 
 }
-<b><color=\#006400>[Ozajasz]</b>Dobry dzień, czego tu szukasz?
+<b><color=\#006400>[Ozajasz]</b> Dobry dzień, czego tu szukasz?
 <b><color=purple>[Herold Klanu Czarnych Kłów]</b> Witaj orku, słyszałem, że leczych w swoim wozie okolicznych chorych.
 <color=purple>Bardzo to szlachetne z twojej strony, ale na pewno rozumiesz, że istnieją na tym świecie kanalie, które marnują tylko tlen.
 *[Zgódź się]

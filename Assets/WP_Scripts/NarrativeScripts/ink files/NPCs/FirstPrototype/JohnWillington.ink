@@ -1,6 +1,6 @@
 === John_Willington_Start ===
-<b><color=\#006400>[Ozajasz]</b>Witaj bracie, czego tu szukasz?
-<b><color=grey>[John Willington]</b>Potrzebuję czegoś co postawi mnie do pionu.
+<b><color=\#006400>[Ozajasz]</b> Witaj bracie, czego tu szukasz?
+<b><color=grey>[John Willington]</b> Potrzebuję czegoś co postawi mnie do pionu.
 ~UnlockNote(0)
 
 -> John_Willington_Menu1

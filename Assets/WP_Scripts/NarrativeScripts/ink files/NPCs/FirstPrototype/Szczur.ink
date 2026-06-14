@@ -1,20 +1,20 @@
 === Szczur_Start ===
-Witam, co cię tu sprowadza?
-<color=purple>[Szczur] Moje ciało potrzebuje remedium, by moja dusza zaznała spokoju.
+<b><color=\#006400>[Ozajasz]<\b> Witam, co cię tu sprowadza?
+<b><color=\#35063e>[Szczur]<\b> Moje ciało potrzebuje remedium, by moja dusza zaznała spokoju.
 ~UnlockNote(0)
 
 -> Szczur_Menu1
 
 === Szczur_Menu1 ===
 * A o co dokładnie chodzi?
-<color=purple>Gorąco ogarnia me ciało i dręczy straszny kaszel.
+<color=\#35063e>Gorąco ogarnia me ciało i dręczy straszny kaszel.
 ~UnlockNote(1)
 
 -> Szczur_Menu2
 
 * Co słychać w waszych stronach?
-<color=purple> Ehhh... Wiele problemów, nasze bagna są nękane przez obcych, których ciężko przepędzić.
-<color=purple> Robimy co możemy, ale są z nimi pełne ręce roboty.
+<color=\#35063e>Ehhh... Wiele problemów, nasze bagna są nękane przez obcych, których ciężko przepędzić.
+<color=\#35063e> Robimy co możemy, ale są z nimi pełne ręce roboty.
 ~UnlockNote(3)
 -> Szczur_Menu1
 
@@ -25,7 +25,7 @@ Witam, co cię tu sprowadza?
 
 === Szczur_Menu2 ===
 * Coś więcej?
-<color=purple>Mleko dziwnie wpływa, strasznie ogon swędzi.
+<color=\#35063e>Mleko dziwnie wpływa, strasznie ogon swędzi.
 ~UnlockNote(2)
 
 -> Szczur_Menu2

@@ -1,13 +1,13 @@
 === Gimli_Start ===
 <b><color=red>[Dramlin]<\b> Ojoj alchemiku...
-<color=red>potrzebuje na gwałt twoich medykamentów!
+<color=red>Potrzebuje na gwałt twoich medykamentów!
 ~UnlockNote(0)
 
 -> Gimli_Menu1
 
 === Gimli_Menu1 ===
 * Co się dzieje?
-<color=red> Wysypało mnie na całym ciele, do tego głowa mi pęka, tak jakby maszerował po niej imperialny legion.
+<color=red>Wysypało mnie na całym ciele, do tego głowa mi pęka, tak jakby maszerował po niej imperialny legion.
 ~UnlockNote(1)
 
 -> Gimli_Menu2
