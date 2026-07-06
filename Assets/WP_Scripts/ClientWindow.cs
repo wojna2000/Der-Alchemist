@@ -26,7 +26,16 @@ public class ClientWindow : MonoBehaviour
     [SerializeField] SpriteRenderer lowBodyPlace;
     [SerializeField] SpriteRenderer lowHairPlace;
 
-    [Header("Heads anf Hairs of Npcs:")]
+
+    [Header("OLD Heads and Hairs of Npcs:")]
+    [SerializeField] HeadSet[] humansHeadSets;
+    [SerializeField] HeadSet[] elvesHeadSets;
+    [SerializeField] HeadSet[] halflingsHeadSets;
+    [SerializeField] HeadSet[] orcsHeadSets;
+    [SerializeField] HeadSet[] dwarfsHeadSets;
+    [SerializeField] HeadSet[] lacertansHeadSets;
+
+    [Header("OLD Heads and Hairs of Npcs:")]
     [SerializeField] NPCHeadSpriteSet[] HumanHeadSpritesSet;
     [SerializeField] NPCHeadSpriteSet[] ElvesHeadSpritesSet;
     [SerializeField] NPCHeadSpriteSet[] HalflingHeadSpritesSet;
@@ -43,6 +52,8 @@ public class ClientWindow : MonoBehaviour
     [SerializeField] Sprite[] LacertanBodySprites;
 
     [SerializeField] GameObject placeHolderTattooSprite;
+
+    private HeadSet currentHeadSet;
     int positionIndexHead;
     int positionIndexBody;
     
@@ -78,11 +89,21 @@ public class ClientWindow : MonoBehaviour
         lacertanHairPlace.sprite= null;
 
         placeHolderTattooSprite.SetActive(false);
+
+        currentHeadSet = null;
     }
     public void ClientSetUp(Client clientData)
     {
         ChooseSpriteRenderers(clientData);
-        if (clientData.npcSpriteSet.headSprite != null && clientData.npcSpriteSet.bodySprite != null)
+        if (clientData.npcSpriteSet.headSet != null && clientData.npcSpriteSet.bodySprite != null)
+        {
+            currentHeadSet = clientData.npcSpriteSet.headSet;
+            headPlaceCurrent.sprite = currentHeadSet.neutralHead;
+            hairPlaceCurrent.sprite = currentHeadSet.hairSprite;
+            bodyPlaceCurrent.sprite = clientData.npcSpriteSet.bodySprite;
+        }
+        //Old method, it will be deleted in the future!!!
+        else if (clientData.npcSpriteSet.headSprite != null && clientData.npcSpriteSet.bodySprite != null)
         {
             headPlaceCurrent.sprite = clientData.npcSpriteSet.headSprite;
             bodyPlaceCurrent.sprite = clientData.npcSpriteSet.bodySprite;
@@ -180,6 +201,26 @@ public class ClientWindow : MonoBehaviour
             headPlaceCurrent = lowHeadPlace;
             bodyPlaceCurrent = lowBodyPlace;
             hairPlaceCurrent = lowHairPlace;
+        }
+    }
+
+    public void ChangeClientEmotions(int clientEmotionsIndex)
+    {
+        if(currentHeadSet == null) return;
+        switch (clientEmotionsIndex)
+        {
+            case 0:
+                headPlaceCurrent.sprite = currentHeadSet.neutralHead;
+                break;
+            case 1:
+                headPlaceCurrent.sprite = currentHeadSet.happyHead;
+                break;
+            case 2:
+                headPlaceCurrent.sprite = currentHeadSet.sadHead;
+                break;
+            case 3:
+                headPlaceCurrent.sprite = currentHeadSet.angryHead;
+                break;
         }
     }
   }
