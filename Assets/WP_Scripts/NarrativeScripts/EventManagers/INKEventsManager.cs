@@ -10,6 +10,8 @@ public class INKEventsManager
     public event Action<int> OnQuestFinish;
 
     public event Action<int> OnNoteUnlocked;
+
+    public event Action<int> OnEmotionChange;
     [SerializeField] Client clientTestStage2;
     
     
@@ -41,5 +43,9 @@ public class INKEventsManager
     public void NoteUnlocked(int noteID)
     {
         OnNoteUnlocked?.Invoke(noteID);
+    }
+    public void EmotionChange (int emotionID)
+    {
+        OnEmotionChange?.Invoke(emotionID);
     }
 }

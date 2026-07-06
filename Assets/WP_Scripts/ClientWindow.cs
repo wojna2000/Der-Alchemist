@@ -62,9 +62,14 @@ public class ClientWindow : MonoBehaviour
         ResetWindow();
     }
 
-    private void OnTriggerEnter2D(Collider2D collision)
+    private void OnEnable()
     {
-        
+        NarrativeManager.Instance.INKEventsManager.OnEmotionChange += ChangeClientEmotions;
+    }
+
+    private void OnDisable()
+    {
+        NarrativeManager.Instance.INKEventsManager.OnEmotionChange -= ChangeClientEmotions;
     }
     public void ResetWindow()
     {

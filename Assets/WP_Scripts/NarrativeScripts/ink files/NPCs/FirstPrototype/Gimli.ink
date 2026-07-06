@@ -13,8 +13,9 @@
 -> Gimli_Menu2
 
 * Co słychać tam na dole?
+~EmotionChange(2)
 <color=red>Chędożony begard się znalazł... wróć proszę do robienia mikstury, dostatecznie dużo już wycierpiałem.
-~Pause()
+~EmotionChange(0)
 
 -> Gimli_Menu1
 

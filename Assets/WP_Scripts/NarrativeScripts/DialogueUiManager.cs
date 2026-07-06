@@ -183,6 +183,11 @@ public class DialogueUiManager : MonoBehaviour
             Debug.Log("Dialogue Break");
 
         });
+        story.BindExternalFunction("EmotionChange", (int emotionIndex) =>
+        {
+            NarrativeManager.Instance.INKEventsManager.EmotionChange(emotionIndex);
+
+        });
 
     }
     IEnumerator WaitForDialogueState()

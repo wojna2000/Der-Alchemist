@@ -17,6 +17,14 @@ MonoBehaviour:
   designeNotes: 
   clientsTags: 
   npcSpriteSet:
+    headSet:
+      neutralHead: {fileID: 21300000, guid: 3267a1038003ab545a96681f6f64410e, type: 3}
+      sadHead: {fileID: 21300000, guid: c5d22ae0195b3744a9da2bb39b71e08f, type: 3}
+      angryHead: {fileID: 21300000, guid: c5d22ae0195b3744a9da2bb39b71e08f, type: 3}
+      happyHead: {fileID: 21300000, guid: ba5254f2a44b7b14fbe872492ca51352, type: 3}
+      hairSprite: {fileID: 21300000, guid: 28b84732c023fd44db4207fdd4e0085e, type: 3}
+      beardSprite: {fileID: 0}
+      additionalSprite: {fileID: 0}
     headSprite: {fileID: 21300000, guid: 3267a1038003ab545a96681f6f64410e, type: 3}
     bodySprite: {fileID: 21300000, guid: fcee51951decccb42969a5bf95e69f67, type: 3}
     hairSprite: {fileID: 21300000, guid: 28b84732c023fd44db4207fdd4e0085e, type: 3}

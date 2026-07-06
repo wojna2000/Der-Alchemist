@@ -37,3 +37,5 @@ EXTERNAL FinishQuest(questIndex)
 EXTERNAL UnlockNote(noteIndex)
 
 EXTERNAL Pause()
+
+EXTERNAL EmotionChange(emotionIndex)
