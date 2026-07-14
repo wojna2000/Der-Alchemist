@@ -10,8 +10,8 @@ public class HeadSet
     public Sprite angryHead;
     public Sprite happyHead;
 
-    public Sprite hairSprite;
-    public Sprite beardSprite;
+    public Sprite backHairSprite;
+    public Sprite frontHairSprite;
 
     public Sprite additionalSprite;
 }

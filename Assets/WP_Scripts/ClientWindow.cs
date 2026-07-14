@@ -4,15 +4,15 @@ public class ClientWindow : MonoBehaviour
 {
     SpriteRenderer headPlaceCurrent;
     SpriteRenderer bodyPlaceCurrent;
-    SpriteRenderer hairPlaceCurrent;
+    SpriteRenderer backHairPlaceCurrent;
 
     [SerializeField] SpriteRenderer humanHeadPlace;
     [SerializeField] SpriteRenderer humanBodyPlace;
-    [SerializeField] SpriteRenderer humanHairPlace;
+    [SerializeField] SpriteRenderer humanBackHairPlace;
 
     [SerializeField] SpriteRenderer orcHeadPlace;
     [SerializeField] SpriteRenderer orcBodyPlace;
-    [SerializeField] SpriteRenderer orcHairPlace;
+    [SerializeField] SpriteRenderer orcBackHairPlace;
 
     [SerializeField] SpriteRenderer elfHeadPlace;
     [SerializeField] SpriteRenderer elfBodyPlace;
@@ -24,10 +24,10 @@ public class ClientWindow : MonoBehaviour
 
     [SerializeField] SpriteRenderer lowHeadPlace;
     [SerializeField] SpriteRenderer lowBodyPlace;
-    [SerializeField] SpriteRenderer lowHairPlace;
+    [SerializeField] SpriteRenderer lowBackHairPlace;
 
 
-    [Header("OLD Heads and Hairs of Npcs:")]
+    [Header("NEW Heads and Hairs of Npcs:")]
     [SerializeField] HeadSet[] humansHeadSets;
     [SerializeField] HeadSet[] elvesHeadSets;
     [SerializeField] HeadSet[] halflingsHeadSets;
@@ -75,15 +75,15 @@ public class ClientWindow : MonoBehaviour
     {
         humanHeadPlace.sprite = null;
         humanBodyPlace.sprite = null;
-        humanHairPlace.sprite = null;
+        humanBackHairPlace.sprite = null;
 
         lowHeadPlace.sprite = null;
         lowBodyPlace.sprite = null;
-        lowHairPlace.sprite = null;
+        lowBackHairPlace.sprite = null;
 
         orcHeadPlace.sprite = null;
         orcBodyPlace.sprite = null;
-        orcHairPlace.sprite = null;
+        orcBackHairPlace.sprite = null;
 
         elfHeadPlace.sprite= null;
         elfBodyPlace.sprite = null;
@@ -104,7 +104,7 @@ public class ClientWindow : MonoBehaviour
         {
             currentHeadSet = clientData.npcSpriteSet.headSet;
             headPlaceCurrent.sprite = currentHeadSet.neutralHead;
-            hairPlaceCurrent.sprite = currentHeadSet.hairSprite;
+            backHairPlaceCurrent.sprite = currentHeadSet.backHairSprite;
             bodyPlaceCurrent.sprite = clientData.npcSpriteSet.bodySprite;
         }
         //Old method, it will be deleted in the future!!!
@@ -112,7 +112,7 @@ public class ClientWindow : MonoBehaviour
         {
             headPlaceCurrent.sprite = clientData.npcSpriteSet.headSprite;
             bodyPlaceCurrent.sprite = clientData.npcSpriteSet.bodySprite;
-            hairPlaceCurrent.sprite = clientData.npcSpriteSet.hairSprite;
+            backHairPlaceCurrent.sprite = clientData.npcSpriteSet.hairSprite;
         }
         else
         {
@@ -123,7 +123,7 @@ public class ClientWindow : MonoBehaviour
                     positionIndexBody = Random.Range(0, OrcBodySprites.Length);
                     headPlaceCurrent.sprite = OrcHeadSpritesSet[positionIndexHead].headSprite;
                     bodyPlaceCurrent.sprite = OrcBodySprites[positionIndexBody];
-                    hairPlaceCurrent.sprite = OrcHeadSpritesSet[positionIndexHead].hairSprite;
+                    backHairPlaceCurrent.sprite = OrcHeadSpritesSet[positionIndexHead].hairSprite;
                     break;
 
                 case RacesEnum.Human:
@@ -131,7 +131,7 @@ public class ClientWindow : MonoBehaviour
                     positionIndexBody = Random.Range(0, HumanBodySprites.Length);
                     headPlaceCurrent.sprite = HumanHeadSpritesSet[positionIndexHead].headSprite;
                     bodyPlaceCurrent.sprite = HumanBodySprites[positionIndexBody];
-                    hairPlaceCurrent.sprite = HumanHeadSpritesSet[positionIndexHead].hairSprite;
+                    backHairPlaceCurrent.sprite = HumanHeadSpritesSet[positionIndexHead].hairSprite;
                     break;
 
                 case RacesEnum.Dwarf:
@@ -139,7 +139,7 @@ public class ClientWindow : MonoBehaviour
                     positionIndexBody = Random.Range(0, DwarfBodySprites.Length);
                     headPlaceCurrent.sprite = DwarfHeadSpritesSet[positionIndexHead].headSprite;
                     bodyPlaceCurrent.sprite = DwarfBodySprites[positionIndexBody];
-                    hairPlaceCurrent.sprite = DwarfHeadSpritesSet[positionIndexHead].hairSprite;
+                    backHairPlaceCurrent.sprite = DwarfHeadSpritesSet[positionIndexHead].hairSprite;
                     break;
 
                 case RacesEnum.Halfling:
@@ -147,7 +147,7 @@ public class ClientWindow : MonoBehaviour
                     positionIndexBody = Random.Range(0, HalflingBodySprites.Length);
                     headPlaceCurrent.sprite = HalflingHeadSpritesSet[positionIndexHead].headSprite;
                     bodyPlaceCurrent.sprite = HalflingBodySprites[positionIndexBody];
-                    hairPlaceCurrent.sprite = HalflingHeadSpritesSet[positionIndexHead].hairSprite;
+                    backHairPlaceCurrent.sprite = HalflingHeadSpritesSet[positionIndexHead].hairSprite;
                     break;
 
                 case RacesEnum.Lizard:
@@ -155,7 +155,7 @@ public class ClientWindow : MonoBehaviour
                     positionIndexBody = Random.Range(0, LacertanBodySprites.Length);
                     headPlaceCurrent.sprite = LacertanHeadSpritesSet[positionIndexHead].headSprite;
                     bodyPlaceCurrent.sprite = LacertanBodySprites[positionIndexBody];
-                    hairPlaceCurrent.sprite = LacertanHeadSpritesSet[positionIndexHead].hairSprite;
+                    backHairPlaceCurrent.sprite = LacertanHeadSpritesSet[positionIndexHead].hairSprite;
                     break;
 
                 case RacesEnum.Elf:
@@ -163,7 +163,7 @@ public class ClientWindow : MonoBehaviour
                     positionIndexBody = Random.Range(0, ElvesBodySprites.Length);
                     headPlaceCurrent.sprite = ElvesHeadSpritesSet[positionIndexHead].headSprite;
                     bodyPlaceCurrent.sprite = ElvesBodySprites[positionIndexBody];
-                    hairPlaceCurrent.sprite = ElvesHeadSpritesSet[positionIndexHead].hairSprite;
+                    backHairPlaceCurrent.sprite = ElvesHeadSpritesSet[positionIndexHead].hairSprite;
                     break;
             }
         }
@@ -181,31 +181,31 @@ public class ClientWindow : MonoBehaviour
         {
             headPlaceCurrent = humanHeadPlace;
             bodyPlaceCurrent = humanBodyPlace;
-            hairPlaceCurrent = humanHairPlace;
+            backHairPlaceCurrent = humanBackHairPlace;
         }
         else if (clientData.clientRace == RacesEnum.Orc)
         {
             headPlaceCurrent = orcHeadPlace;
             bodyPlaceCurrent = orcBodyPlace;
-            hairPlaceCurrent = orcHairPlace;
+            backHairPlaceCurrent = orcBackHairPlace;
         }
         else if(clientData.clientRace == RacesEnum.Elf)
         {
             headPlaceCurrent = elfHeadPlace;
             bodyPlaceCurrent = elfBodyPlace;
-            hairPlaceCurrent = elfHairPlace;
+            backHairPlaceCurrent = elfHairPlace;
         }
         else if(clientData.clientRace == RacesEnum.Lizard)
         {
             headPlaceCurrent = lacertanHeadPlace;
             bodyPlaceCurrent = lacertanBodyPlace;
-            hairPlaceCurrent = lacertanHairPlace;
+            backHairPlaceCurrent = lacertanHairPlace;
         }
         else
         {
             headPlaceCurrent = lowHeadPlace;
             bodyPlaceCurrent = lowBodyPlace;
-            hairPlaceCurrent = lowHairPlace;
+            backHairPlaceCurrent = lowBackHairPlace;
         }
     }
 
