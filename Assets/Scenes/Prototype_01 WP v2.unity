@@ -5181,10 +5181,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0
+    x: -0.25
     y: 0
-    width: 1
-    height: 1
+    width: 0.5
+    height: 0
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -10725,6 +10725,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 398383326262888889, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: humansHeadSets.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
