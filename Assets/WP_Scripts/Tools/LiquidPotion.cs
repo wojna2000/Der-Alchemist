@@ -1,0 +1,62 @@
+using UnityEngine;
+using UnityEngine.Events;
+
+public class LiquidPotion : MonoBehaviour
+{
+    public float liquidAmount = 0;
+
+    [Header("fluid penalties")]
+    [SerializeField] float smallPouring;
+    [SerializeField] float midPouring;
+    [SerializeField] float largePouring;
+    [Header("angels to activate")]
+    [SerializeField] float smallPouringAngel;
+    [SerializeField] float midPouringAngel;
+    [SerializeField] float largePouringAngel;
+
+    [SerializeField] GameObject potionObject;
+
+    public UnityEvent<float> onLiquidAmountChange;
+
+    private void Start()
+    {
+        if (potionObject == null)
+        {
+            potionObject = gameObject;
+        }
+        onLiquidAmountChange.Invoke(liquidAmount);
+    }
+
+    private void Update()
+    {
+        if (liquidAmount <= 0)
+        {
+            liquidAmount = 0;
+            onLiquidAmountChange.Invoke(liquidAmount);
+            return;
+        }
+        LiquidPouring();
+    }
+
+    void LiquidPouring()
+    {
+        float angle = Mathf.Abs(
+       Mathf.DeltaAngle(0f, potionObject.transform.eulerAngles.z)
+   );
+
+        if (angle >= largePouringAngel)
+        {
+            liquidAmount -= largePouring * Time.deltaTime;
+        }
+        else if (angle >= midPouringAngel)
+        {
+            liquidAmount -= midPouring * Time.deltaTime;
+        }
+        else if (angle >= smallPouringAngel)
+        {
+            liquidAmount -= smallPouring * Time.deltaTime;
+        }
+
+        onLiquidAmountChange.Invoke(liquidAmount);
+    }
+}

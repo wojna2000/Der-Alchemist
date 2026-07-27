@@ -12,4 +12,9 @@ public class NUMtxtTool : MonoBehaviour
     {
         textObject.text = beginBaseText + " " + num.ToString() + " " + endBaseText;
     }
+
+    public void ChangeNumTXT(float num)
+    {
+        textObject.text = beginBaseText + " " + num.ToString() + " " + endBaseText;
+    }
 }
