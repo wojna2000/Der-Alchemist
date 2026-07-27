@@ -10,9 +10,9 @@ public class LiquidPotion : MonoBehaviour
     [SerializeField] float midPouring;
     [SerializeField] float largePouring;
     [Header("angles to activate")]
-    [SerializeField] float smallPouringangle;
-    [SerializeField] float midPouringangle;
-    [SerializeField] float largePouringangle;
+    [SerializeField] float smallPouringAngle;
+    [SerializeField] float midPouringAngle;
+    [SerializeField] float largePouringAngle;
 
     [SerializeField] GameObject potionObject;
 
@@ -44,15 +44,15 @@ public class LiquidPotion : MonoBehaviour
        Mathf.DeltaAngle(0f, potionObject.transform.eulerAngles.z)
    );
 
-        if (angle >= largePouringangle)
+        if (angle >= largePouringAngle)
         {
             liquidAmount -= largePouring * Time.deltaTime;
         }
-        else if (angle >= midPouringangle)
+        else if (angle >= midPouringAngle)
         {
             liquidAmount -= midPouring * Time.deltaTime;
         }
-        else if (angle >= smallPouringangle)
+        else if (angle >= smallPouringAngle)
         {
             liquidAmount -= smallPouring * Time.deltaTime;
         }
