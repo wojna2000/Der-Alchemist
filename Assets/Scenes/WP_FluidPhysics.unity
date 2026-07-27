@@ -793,9 +793,9 @@ MonoBehaviour:
   smallPouring: 10
   midPouring: 20
   largePouring: 30
-  smallPouringAngel: 15
-  midPouringAngel: 60
-  largePouringAngel: 100
+  smallPouringAngle: 5
+  midPouringAngle: 15
+  largePouringAngle: 30
   potionObject: {fileID: 736481703}
   onLiquidAmountChange:
     m_PersistentCalls:
