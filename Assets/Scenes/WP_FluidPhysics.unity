@@ -790,10 +790,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LiquidPotion
   liquidAmount: 100
-  smallPouring: 10
-  midPouring: 20
-  largePouring: 30
-  smallPouringAngle: 5
+  smallPouring: 20
+  midPouring: 30
+  largePouring: 40
+  smallPouringAngle: 10
   midPouringAngle: 15
   largePouringAngle: 30
   potionObject: {fileID: 736481703}
