@@ -4383,6 +4383,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1025456468}
   m_CullTransparentMesh: 1
+--- !u!212 &1037717915 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 115565070963868345, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+  m_PrefabInstance: {fileID: 1802459666679992536}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1041005746
 GameObject:
   m_ObjectHideFlags: 0
@@ -5181,10 +5186,10 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: -0.25
+    x: 0
     y: 0
-    width: 0.5
-    height: 0
+    width: 1
+    height: 1
   near clip plane: 0.3
   far clip plane: 1000
   field of view: 60
@@ -6358,6 +6363,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 9ae79d05d0eea2c419e07f07f5817d68, type: 3}
+--- !u!212 &1308334137 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 4637305441386149684, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+  m_PrefabInstance: {fileID: 1802459666679992536}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1314865262
 GameObject:
   m_ObjectHideFlags: 0
@@ -6504,6 +6514,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 285f11f9294c816449b14ba029a9e526, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NotesButton
+--- !u!212 &1315844195 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 1102135550885158347, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+  m_PrefabInstance: {fileID: 1802459666679992536}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1348695655
 GameObject:
   m_ObjectHideFlags: 0
@@ -10727,6 +10742,18 @@ PrefabInstance:
       propertyPath: m_IsTrigger
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: lowBackHairPlace
+      value: 
+      objectReference: {fileID: 1308334137}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: orcBackHairPlace
+      value: 
+      objectReference: {fileID: 1037717915}
+    - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
+      propertyPath: humanBackHairPlace
+      value: 
+      objectReference: {fileID: 1315844195}
     - target: {fileID: 4196090864850954719, guid: de58ab5f98eaf37418f1b3f6cdd995fd, type: 3}
       propertyPath: humansHeadSets.Array.size
       value: 1

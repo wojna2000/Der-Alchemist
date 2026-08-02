@@ -22,10 +22,34 @@ Słuchaj mnie mój orczy kolego, widzę, że nie jesteś zbyt obytą istotą. Ja
 *[Co Ci dolega?]
 Co się tobie dzieje?
 
+Często muszę chodzić za potrzebą, a moje gówno jest no cóż bardzo wodniste.
+Do tego dochodzą duże zawroty głowy.
+-> Smoczy_Berbec_Menu2
+
+
 *[Jak zostać legendą?]
 Jak mogę zostać Bohaterem Ludu?
 
+*[To już wszystko.]
+To wszystko czego potrzebuje zabieram się do roboty.
 
+=== Smoczy_Berbec_Menu2 ===
++[Coś jeszcze?]
+Na pewno nie masz innych objawów?
 
+Nic, co mogłoby cię zainteresować.
+-> Smoczy_Berbec_Menu3
 
++[Wiem już wszystko]
+To by było na tyle, nic więcej nie trzeba.
+-> Smoczy_Berbec_Menu1
+
+=== Smoczy_Berbec_Menu3 ===
++Jak nie to nie.
+-> Smoczy_Berbec_Menu2
+*[Nie czujesz wewnętrznego ognia?]
+Nie czujesz, że pali cię w środku ogień?
+
+Jedyne żar jaki czuje, to żar smoczego wojownika które wypełnia mi gardło i wstrzymuje mój ognisty dech!
+-> Smoczy_Berbec_Menu2
 ->END
