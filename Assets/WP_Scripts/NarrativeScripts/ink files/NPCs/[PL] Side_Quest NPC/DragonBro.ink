@@ -1,3 +1,6 @@
+
+
+
 [Dovaking] Witaj przyjacielu, ja potężny Smoczy Berbeć przybywam do ciebie w chwili najcięższej próby!
 
 [Ozajasz] Smocze co?
@@ -30,8 +33,18 @@ Do tego dochodzą duże zawroty głowy.
 *[Jak zostać legendą?]
 Jak mogę zostać Bohaterem Ludu?
 
+Ty? Obawiam się, że to niemożliwe. Widzisz by stać się bohaterem musisz mieć pewne wrodzone predyspozycje: charyzmę, siłę i odwagę. Ty mój zielony przyjacielu nie wyglądasz zbyt oględnie.
+
+*[A to nie wystarczy pomagać ludziom?]
+A ja głupi myślałem, że wystarczy pomagać innym.
+*[Aha]
+Aha, czyli nie da rady?
+
+No niestety, ale możesz pomóc mi, to wtedy uczynie cię swoim honorowym giermkiem.
+
 *[To już wszystko.]
 To wszystko czego potrzebuje zabieram się do roboty.
+-> Smoczy_Berbec_TempMenu1
 
 === Smoczy_Berbec_Menu2 ===
 +[Coś jeszcze?]
@@ -52,4 +65,15 @@ Nie czujesz, że pali cię w środku ogień?
 
 Jedyne żar jaki czuje, to żar smoczego wojownika które wypełnia mi gardło i wstrzymuje mój ognisty dech!
 -> Smoczy_Berbec_Menu2
+
+=== Smoczy_Berbec_TempMenu1 ===
+*Ulecz
+
+*Lecz objawowo
+
+*Nie lecz wcale
+
+=== Smoczy_Berbec_Menu4 ===
+
+=== Smoczy_Berbec_MenuUleczony ===
 ->END
