@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{0af42366-4ade-403f-8de7-568411250aa1}">
+		<property name="name">
+			<value>szlifierka</value>
+		</property>
+		<relationship name="folder">
+			<destination>{5a0575a3-6f44-496c-8bb0-d50f9394f175}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{328aa84a-c8d9-4d5b-8528-cad3e8a6da0e}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{328aa84a-c8d9-4d5b-8528-cad3e8a6da0e}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>3</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>Value A</value>
+			<value>Value B</value>
+			<value>Value C</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
