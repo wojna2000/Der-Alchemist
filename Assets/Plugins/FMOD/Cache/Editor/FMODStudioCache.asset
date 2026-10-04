@@ -15,7 +15,7 @@ MonoBehaviour:
   Path: Assets/FMOD/Der Alchemist/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639168093623828543
+  lastModified: 639138562762132908
   FileSizes:
   - Name: Desktop
     Value: 1074
@@ -35,7 +35,7 @@ MonoBehaviour:
   Path: Assets/FMOD/Der Alchemist/Build/Desktop/MUSIC.bank
   Name: MUSIC
   StudioPath: bank:/MUSIC
-  lastModified: 639168106201875780
+  lastModified: 639169325566351638
   FileSizes:
   - Name: Desktop
     Value: 1500544
@@ -66,7 +66,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: 1432159510001640084}
   cacheVersion: 131859
-  cacheTime: 639168106201890825
+  cacheTime: 639169325566379350
   SerializableEventsDict:
   - key: event:/click
     index: 0
@@ -114,7 +114,7 @@ MonoBehaviour:
   Path: Assets/FMOD/Der Alchemist/Build/Desktop/SFX.bank
   Name: SFX
   StudioPath: bank:/SFX
-  lastModified: 639168093624399829
+  lastModified: 639138562762132908
   FileSizes:
   - Name: Desktop
     Value: 4896
@@ -134,7 +134,7 @@ MonoBehaviour:
   Path: Assets/FMOD/Der Alchemist/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639168106201890825
+  lastModified: 639169325566379350
   FileSizes:
   - Name: Desktop
     Value: 916
